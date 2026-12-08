@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T16:21:36+09:00",
+ "generated_at": "2026-12-08T16:29:35+09:00",
  "base_url": "https://raw.githubusercontent.com/JungKyungMo/PayMap-data/main/",
  "app_min_version": "0.9.0",
  "datasets": [
@@ -23,7 +23,7 @@
      "region_name": "서울특별시",
      "path": "packs/seongnam/11.sqlite.gz",
      "bytes": 1023,
-     "sha256": "993ab91710acdadcb485af756272fbf42de352dce12fd84a324427fdf2b96eaa",
+     "sha256": "3bdf07096fb38668d3cc191f6afe612f07be25588a873c957e10cb101081f39b",
      "stores": 2,
      "version": "20261208.641e70a4"
     },
@@ -33,7 +33,7 @@
      "region_name": "경기도",
      "path": "packs/seongnam/41.sqlite.gz",
      "bytes": 1586811,
-     "sha256": "b0f07258131c78dfecf34143732d65c1a3de9b3c591239d68086d04169328db5",
+     "sha256": "6a4616e2351fd6b42ab90aed70e71a85772846c8504ffdd6d7338aafd32c0334",
      "stores": 23908,
      "version": "20261208.641e70a4"
     }
@@ -105,7 +105,7 @@
      "region_name": "경기도",
      "path": "packs/guri/41.sqlite.gz",
      "bytes": 350370,
-     "sha256": "5bd041c8d551ff3cbc3abfea4b4ef7ab7cb2599b7942c9476b07d6045611b35a",
+     "sha256": "b3e7e978cdc076e0de282e544de5ea0d5cca006974577c4068623e8e98f0471d",
      "stores": 6256,
      "version": "20261208.b4ffb4ff"
     }
@@ -137,15 +137,15 @@
    "refresh_days": 7,
    "version": "20261208.05149659",
    "store_count": 5544,
-   "bytes": 338075,
+   "bytes": 338077,
    "packs": [
     {
      "id": "tongkeun-11",
      "region_code": "11",
      "region_name": "서울특별시",
      "path": "packs/tongkeun/11.sqlite.gz",
-     "bytes": 912,
-     "sha256": "528b2be47e0cd6dd0ca13373217300667b57a29cd710e86ada86bd3fccb019c3",
+     "bytes": 913,
+     "sha256": "cc834dda68a98edc7f32cab95703bb1f1049ca7de112b74aa7560017cb0b810f",
      "stores": 1,
      "version": "20261208.05149659"
     },
@@ -154,8 +154,8 @@
      "region_code": "41",
      "region_name": "경기도",
      "path": "packs/tongkeun/41.sqlite.gz",
-     "bytes": 337163,
-     "sha256": "5123e131e1cf9f7e0e14eac889eca327842a127a885a501a6a16007697389336",
+     "bytes": 337164,
+     "sha256": "bcfb474709ab4f6c2fec18472196d0448ce95557b1d46134304f944c72e931a8",
      "stores": 5543,
      "version": "20261208.05149659"
     }
@@ -171,7 +171,7 @@
        "stores": 1
       }
      ],
-     "bytes": 912
+     "bytes": 913
     },
     {
      "code": "41",
@@ -203,7 +203,7 @@
        "stores": 1
       }
      ],
-     "bytes": 337163
+     "bytes": 337164
     }
    ],
    "_problems": []
@@ -219,7 +219,7 @@
    "refresh_days": 90,
    "version": "20261208.e7ce9a20",
    "store_count": 222302,
-   "bytes": 10594026,
+   "bytes": 10594020,
    "packs": [
     {
      "id": "onnuri-11",
@@ -227,7 +227,7 @@
      "region_name": "서울특별시",
      "path": "packs/onnuri/11.sqlite.gz",
      "bytes": 1905611,
-     "sha256": "6e8f48ee11703baaade377833605a1328879e13990e209ea98dede0173651338",
+     "sha256": "ef85b2327b09be395f313e3939de515c41cd118754107cfb9aa70811e15bf61c",
      "stores": 37429,
      "version": "20261208.e7ce9a20"
     },
@@ -237,7 +237,7 @@
      "region_name": "부산광역시",
      "path": "packs/onnuri/26.sqlite.gz",
      "bytes": 450343,
-     "sha256": "e33ee44660aa467a96c52c3b8d8066c8bbd44a8c214f21d10ba699a76143751b",
+     "sha256": "784b46b3a682a370f66fafe079a085e03a1d3a48dc297a6736a694aa015e0569",
      "stores": 10188,
      "version": "20261208.e7ce9a20"
     },
@@ -247,7 +247,7 @@
      "region_name": "대구광역시",
      "path": "packs/onnuri/27.sqlite.gz",
      "bytes": 325918,
-     "sha256": "2c3578a54e125dff46aae0595ea29187c04133128438b8c4c7e69e339249ee62",
+     "sha256": "1ce8e320a37e4f32dfac912c62ba0e14d9d961d13a7cefd6fc6d2f51aee3e440",
      "stores": 7883,
      "version": "20261208.e7ce9a20"
     },
@@ -257,7 +257,7 @@
      "region_name": "인천광역시",
      "path": "packs/onnuri/28.sqlite.gz",
      "bytes": 901122,
-     "sha256": "66928586fb094582784e17ca0ac19fa080bf67bbff67322a8e84d8079828b3a0",
+     "sha256": "5923c70203553f063372dea11a81b40ddfeb89dd7c83a83387bb04e89db3559b",
      "stores": 21303,
      "version": "20261208.e7ce9a20"
     },
@@ -267,7 +267,7 @@
      "region_name": "광주광역시",
      "path": "packs/onnuri/29.sqlite.gz",
      "bytes": 566820,
-     "sha256": "85e39e4a8cfdef695a4e490a5ce1361b524b0c8f62dc4793d8e05d24eb02eb0e",
+     "sha256": "3de162a53da74afc38fdfde5356b885e2cb6e271c405338de7125bda326f7937",
      "stores": 11376,
      "version": "20261208.e7ce9a20"
     },
@@ -277,7 +277,7 @@
      "region_name": "대전광역시",
      "path": "packs/onnuri/30.sqlite.gz",
      "bytes": 278544,
-     "sha256": "0c80b627634d38f6d22eeade0505c71200d759ccc5b929c7e312ee0732ec614d",
+     "sha256": "3754d78760fd0bb0d4f5315e85cee8433973cb813b3f6fbf15fdd5be3160aadb",
      "stores": 6757,
      "version": "20261208.e7ce9a20"
     },
@@ -287,7 +287,7 @@
      "region_name": "울산광역시",
      "path": "packs/onnuri/31.sqlite.gz",
      "bytes": 175357,
-     "sha256": "d2768742ff296b821cb6afff6f7590698ed7914c39b68f1503a3c5d6b945f95f",
+     "sha256": "9dd69676e6aa8fefe23070b94ee9a78103e7b6bc943643f1481a439352c1566d",
      "stores": 4273,
      "version": "20261208.e7ce9a20"
     },
@@ -297,7 +297,7 @@
      "region_name": "세종특별자치시",
      "path": "packs/onnuri/36.sqlite.gz",
      "bytes": 184505,
-     "sha256": "eb7671a0fe5875050891b68eefce3a9e911bf8030692fd742ca24756887a96d0",
+     "sha256": "b988d39f25436ad0efbc123cbe611b3c529ec1a1e0beabc1ab02db74b0220e48",
      "stores": 4553,
      "version": "20261208.e7ce9a20"
     },
@@ -307,7 +307,7 @@
      "region_name": "경기도",
      "path": "packs/onnuri/41.sqlite.gz",
      "bytes": 1825171,
-     "sha256": "265484da0d81bec1f8b5a937d67d7a4cfb0fdcaed84e2c93e9da1722ed4c0a12",
+     "sha256": "17df329bacc5d499035fd74fdae7e288ccd838e9c073715ff3882158ed08ddb0",
      "stores": 33579,
      "version": "20261208.e7ce9a20"
     },
@@ -317,7 +317,7 @@
      "region_name": "강원특별자치도",
      "path": "packs/onnuri/42.sqlite.gz",
      "bytes": 335018,
-     "sha256": "24c7309d8bea7e86a3ad85b94c271d496669da8e5bccf413e94cc7647778834c",
+     "sha256": "74aeb378908f774dc8e2d55ec1460d1f6fd800e7798b1f6ebe932c4f460afc78",
      "stores": 7834,
      "version": "20261208.e7ce9a20"
     },
@@ -327,7 +327,7 @@
      "region_name": "충청북도",
      "path": "packs/onnuri/43.sqlite.gz",
      "bytes": 222768,
-     "sha256": "a1265ffb021b756d2d62f8acd15bc65c4f2b45402cf023c4a49795cebda8d610",
+     "sha256": "4765d655445b77117b1f5623c5261b9923e8fe049f75c38a42039db5a328c300",
      "stores": 5373,
      "version": "20261208.e7ce9a20"
     },
@@ -336,8 +336,8 @@
      "region_code": "44",
      "region_name": "충청남도",
      "path": "packs/onnuri/44.sqlite.gz",
-     "bytes": 390432,
-     "sha256": "b4ed6c254afba745518210f46fe822878fc4eb32354f0efe7e1a6b6ac5e14345",
+     "bytes": 390434,
+     "sha256": "7e8b11ef660a960475e874fca064dffb93745545276ecf0e13ee2d8f2a111339",
      "stores": 8932,
      "version": "20261208.e7ce9a20"
     },
@@ -347,7 +347,7 @@
      "region_name": "전북특별자치도",
      "path": "packs/onnuri/45.sqlite.gz",
      "bytes": 467464,
-     "sha256": "e342a036d6acbd89e934a64f1232e30c1545ab177a3f7f5ed95579fead7c99f6",
+     "sha256": "ec11588059398ac0eacbe1147d035fc6c62fdb01685c625de09357f5e0933fdd",
      "stores": 10463,
      "version": "20261208.e7ce9a20"
     },
@@ -357,7 +357,7 @@
      "region_name": "전남·광주",
      "path": "packs/onnuri/46.sqlite.gz",
      "bytes": 1533216,
-     "sha256": "9cb7219f8aab5416704a8e56a03f64187253dc0d0e736b6d704845a43ffa413b",
+     "sha256": "83b0a99c4670e2e5ae807389895a98179d99338e62069e017f5183160f1706ba",
      "stores": 28079,
      "version": "20261208.e7ce9a20"
     },
@@ -366,8 +366,8 @@
      "region_code": "47",
      "region_name": "경상북도",
      "path": "packs/onnuri/47.sqlite.gz",
-     "bytes": 477508,
-     "sha256": "0393b010da7af302c2bc64d402b49ca18ae082a46844c8ffa661c206cb436ef3",
+     "bytes": 477500,
+     "sha256": "9b59b981fc5fb887db126050e8c323c2e1eb1258bbe57cf7ace1360b48068442",
      "stores": 10685,
      "version": "20261208.e7ce9a20"
     },
@@ -377,7 +377,7 @@
      "region_name": "경상남도",
      "path": "packs/onnuri/48.sqlite.gz",
      "bytes": 428117,
-     "sha256": "493069e429e280cb6158b0b2e1635ec8b4ee402d3f01ea95a1a087ce76afb20b",
+     "sha256": "4077f9e5ba4b24816931380c2b926c9f61e47b41fecd9033f5d562deae70895e",
      "stores": 10229,
      "version": "20261208.e7ce9a20"
     },
@@ -387,7 +387,7 @@
      "region_name": "제주특별자치도",
      "path": "packs/onnuri/50.sqlite.gz",
      "bytes": 126112,
-     "sha256": "5519e5839b6c7cc72008a5d1af56ad46dee5198a1c6e2c3d51dbab476dc02720",
+     "sha256": "8c5220a723465d0b181abf3b6062bcdfc14de7dd7cd94eb3efcc25b1711af648",
      "stores": 3366,
      "version": "20261208.e7ce9a20"
     }
@@ -1179,7 +1179,7 @@
        "stores": 45
       }
      ],
-     "bytes": 390432
+     "bytes": 390434
     },
     {
      "code": "45",
@@ -1463,7 +1463,7 @@
        "stores": 9
       }
      ],
-     "bytes": 477508
+     "bytes": 477500
     },
     {
      "code": "48",
@@ -1579,7 +1579,7 @@
    "refresh_days": 90,
    "version": "20261208.48ddcb95",
    "store_count": 13023,
-   "bytes": 983470,
+   "bytes": 983472,
    "packs": [
     {
      "id": "goodprice-11",
@@ -1587,7 +1587,7 @@
      "region_name": "서울특별시",
      "path": "packs/goodprice/11.sqlite.gz",
      "bytes": 182644,
-     "sha256": "e56720ef54f13b9c4ae476b87e196acf8c7ecb479a2c2d0ff8a90881affffb69",
+     "sha256": "e16545bd467a998beec2d8b94d8740a4672bb797b2fb4b45bc5e26a734b98e50",
      "stores": 2426,
      "version": "20261208.48ddcb95"
     },
@@ -1597,7 +1597,7 @@
      "region_name": "부산광역시",
      "path": "packs/goodprice/26.sqlite.gz",
      "bytes": 78056,
-     "sha256": "b1e06d4276af6a2ef52d6ad1af9ffc7530d6331fd831bf8c3b980e100a66a9c3",
+     "sha256": "46d72af14068dcf1d5c5620afaf93ef1c1b32106949977ea8bc020bc2b921063",
      "stores": 1076,
      "version": "20261208.48ddcb95"
     },
@@ -1607,7 +1607,7 @@
      "region_name": "대구광역시",
      "path": "packs/goodprice/27.sqlite.gz",
      "bytes": 21508,
-     "sha256": "6cdf3aebe02c364b2c319969a0679a05d69ba7b0f26e30cd08581a13247efab8",
+     "sha256": "805ac023c93d5e3e5c3798d6a5a5df64b1217e7a4fb329ec885e8e3bd8a27f06",
      "stores": 279,
      "version": "20261208.48ddcb95"
     },
@@ -1617,7 +1617,7 @@
      "region_name": "인천광역시",
      "path": "packs/goodprice/28.sqlite.gz",
      "bytes": 103620,
-     "sha256": "b9a970fa15a78d373ecd5632b85d99c9b623f0ce958e0fd3ccc9f51928034e53",
+     "sha256": "56732caecd08a09a2532b4f297707434ea0255f562dfab73a3e5fb12ce586c7f",
      "stores": 1461,
      "version": "20261208.48ddcb95"
     },
@@ -1627,7 +1627,7 @@
      "region_name": "대전광역시",
      "path": "packs/goodprice/30.sqlite.gz",
      "bytes": 10819,
-     "sha256": "4e6ea40a0f21ea89796497832413a963d6af9f2dd771011b18f54a1bb4c77153",
+     "sha256": "7dda2063c246595028fd8d4996919d6c498f0e13f095cb0b452247d66ef263a8",
      "stores": 132,
      "version": "20261208.48ddcb95"
     },
@@ -1637,7 +1637,7 @@
      "region_name": "울산광역시",
      "path": "packs/goodprice/31.sqlite.gz",
      "bytes": 13429,
-     "sha256": "3cd00e755a79630208dfe0a4cc0fe9f50663b4767fd2c4ddadef840120e7dbc9",
+     "sha256": "3c139ed739fde243ba4d52f13009b57999be52219a4bd1a8d1de96a784898db1",
      "stores": 177,
      "version": "20261208.48ddcb95"
     },
@@ -1647,7 +1647,7 @@
      "region_name": "세종특별자치시",
      "path": "packs/goodprice/36.sqlite.gz",
      "bytes": 5027,
-     "sha256": "b35f70aff9906192df5d96f0b792ee9a1dd9b2c42a074e2aaf5b21f9cf9a6dda",
+     "sha256": "8628a7e796fb5d287c168ace0af0c4b0611f5d43022d74d0ad8352e427cb27fe",
      "stores": 48,
      "version": "20261208.48ddcb95"
     },
@@ -1656,8 +1656,8 @@
      "region_code": "41",
      "region_name": "경기도",
      "path": "packs/goodprice/41.sqlite.gz",
-     "bytes": 164184,
-     "sha256": "fa49cd83955079e6038d30ef1338da7fdf44186c4d0a80e51f191ecca4a60b54",
+     "bytes": 164185,
+     "sha256": "f0bfe3ab615fd45353093f63eae421628c1ebecbdaede243c6b4aa47c5c9c5d0",
      "stores": 2020,
      "version": "20261208.48ddcb95"
     },
@@ -1667,7 +1667,7 @@
      "region_name": "강원특별자치도",
      "path": "packs/goodprice/42.sqlite.gz",
      "bytes": 54583,
-     "sha256": "62dc774b6b9edbe4ca83c1cc79a255c56cea2e07f9b42b01159bdebd184a9e6c",
+     "sha256": "c74d33110ed26af100fc74605d3dfafcb29ec467e9417b5fa91d6344a4993a78",
      "stores": 747,
      "version": "20261208.48ddcb95"
     },
@@ -1677,7 +1677,7 @@
      "region_name": "충청북도",
      "path": "packs/goodprice/43.sqlite.gz",
      "bytes": 38282,
-     "sha256": "46020c88128c55a4995f02480f85f910bbe68cfbfd57d3cd02f51cfa6b813a76",
+     "sha256": "1224d4c53b752bc57937752f40fbdb80dc9b4affd520c6c6b26e9d3db23a3930",
      "stores": 501,
      "version": "20261208.48ddcb95"
     },
@@ -1687,7 +1687,7 @@
      "region_name": "충청남도",
      "path": "packs/goodprice/44.sqlite.gz",
      "bytes": 43672,
-     "sha256": "fc23b644d44e062389f7b35e49e82bff77b9c47f750332e2644541adf12d2b3f",
+     "sha256": "564ebe52ddb6a4b0c962abb4862b54baa569b26eab4fc3ac389085a4d19f9ac6",
      "stores": 588,
      "version": "20261208.48ddcb95"
     },
@@ -1697,7 +1697,7 @@
      "region_name": "전북특별자치도",
      "path": "packs/goodprice/45.sqlite.gz",
      "bytes": 39336,
-     "sha256": "f2d3ca7b0fcfe3c3b45bb78a7950c941b410d8089725a002281b7ae00308405d",
+     "sha256": "2802ce27a88b17ca2ff1f1a5c6f385380ad103d1ec6c4724e0dd799a0a541817",
      "stores": 530,
      "version": "20261208.48ddcb95"
     },
@@ -1707,7 +1707,7 @@
      "region_name": "전남·광주",
      "path": "packs/goodprice/46.sqlite.gz",
      "bytes": 68175,
-     "sha256": "e940abd59fc58b4249e7fff789ddaa7f0c6905e21394b8a9b03b7745e2e04b3a",
+     "sha256": "ba3be6f2854417e5a76ee02fb670b866aa5315d972105d67edd108c8168c77eb",
      "stores": 930,
      "version": "20261208.48ddcb95"
     },
@@ -1716,8 +1716,8 @@
      "region_code": "47",
      "region_name": "경상북도",
      "path": "packs/goodprice/47.sqlite.gz",
-     "bytes": 57235,
-     "sha256": "b744f800aa3c6b72f1887e740295615799545bfab2bc0dbbca15b8b083349b24",
+     "bytes": 57236,
+     "sha256": "23f8cfa5c8751ae4d36c29f372ef6591eb74293e75c73769146999cca242262a",
      "stores": 789,
      "version": "20261208.48ddcb95"
     },
@@ -1727,7 +1727,7 @@
      "region_name": "경상남도",
      "path": "packs/goodprice/48.sqlite.gz",
      "bytes": 68679,
-     "sha256": "0393ae8c3ecd80b90131f9d73555064ca77c4650fc21c09e38bc3aae5741e881",
+     "sha256": "a2b558da365a76d230c7e208df0a53dd5bbf3742a32051d378915056120d78f1",
      "stores": 887,
      "version": "20261208.48ddcb95"
     },
@@ -1737,7 +1737,7 @@
      "region_name": "제주특별자치도",
      "path": "packs/goodprice/50.sqlite.gz",
      "bytes": 34221,
-     "sha256": "057c17e1d5aac690ec2d6d10653fac73bef109fc85b7461a157c19f70d36aa28",
+     "sha256": "d8f4fdaf0146abfec7859f53c3c6e266eb5a73d17e7f5402bdd0a77043822d06",
      "stores": 432,
      "version": "20261208.48ddcb95"
     }
@@ -2297,7 +2297,7 @@
        "stores": 1
       }
      ],
-     "bytes": 164184
+     "bytes": 164185
     },
     {
      "code": "42",
@@ -2709,7 +2709,7 @@
        "stores": 1
       }
      ],
-     "bytes": 57235
+     "bytes": 57236
     },
     {
      "code": "48",
@@ -2841,7 +2841,7 @@
    "refresh_days": 365,
    "version": "20261208.d34efde8",
    "store_count": 1511,
-   "bytes": 148906,
+   "bytes": 148901,
    "packs": [
     {
      "id": "baeknyeon-11",
@@ -2849,7 +2849,7 @@
      "region_name": "서울특별시",
      "path": "packs/baeknyeon/11.sqlite.gz",
      "bytes": 18319,
-     "sha256": "c230f21c74c76109c1df3de6b5e76557e2c4caf7450de2d48e52d6fc2637af71",
+     "sha256": "613e308559ad1c287d313efbb50563b3328733ffcff5349c126e46ac5ef2b263",
      "stores": 185,
      "version": "20261208.d34efde8"
     },
@@ -2859,7 +2859,7 @@
      "region_name": "부산광역시",
      "path": "packs/baeknyeon/26.sqlite.gz",
      "bytes": 9034,
-     "sha256": "08aa292f1012245437048ea5d8f44067ca200e2e5e0d9e0298299719b1709ea7",
+     "sha256": "001ff6d15e21c5648d203818123293d982d28c59be29e98de0275a74ed7038cf",
      "stores": 90,
      "version": "20261208.d34efde8"
     },
@@ -2869,7 +2869,7 @@
      "region_name": "대구광역시",
      "path": "packs/baeknyeon/27.sqlite.gz",
      "bytes": 8140,
-     "sha256": "9e7a5ef2c6f2d5ba5108e28a04ed57df80f9c60afbbeefddba82b18d032f63f1",
+     "sha256": "5304b65b8cba42b407880a747de8d6c850fc4602235338139c19254e2171bdac",
      "stores": 84,
      "version": "20261208.d34efde8"
     },
@@ -2879,7 +2879,7 @@
      "region_name": "인천광역시",
      "path": "packs/baeknyeon/28.sqlite.gz",
      "bytes": 5672,
-     "sha256": "dfdabc9e29234a20f0917cf0e77cae331d8e8858b680601d876f45baf2f20083",
+     "sha256": "a6f23127fef3219deb306fe1ca8a108ed281a580febb63045a227d5d3f434e52",
      "stores": 54,
      "version": "20261208.d34efde8"
     },
@@ -2889,7 +2889,7 @@
      "region_name": "광주광역시",
      "path": "packs/baeknyeon/29.sqlite.gz",
      "bytes": 6720,
-     "sha256": "ff068e9b9240a745a1c6e8cfa17ba1830d99cb2da4d01bcca24103024d8be3bc",
+     "sha256": "c9822a49ed13bfebf9f7477e9f364c62855a06f401e93f911f73ab0ddece9a15",
      "stores": 69,
      "version": "20261208.d34efde8"
     },
@@ -2899,7 +2899,7 @@
      "region_name": "대전광역시",
      "path": "packs/baeknyeon/30.sqlite.gz",
      "bytes": 5072,
-     "sha256": "3e66a8df25df855d5a988765c570dfbf878e0cbfbc90734d8b8a4cd60383261d",
+     "sha256": "77498d4d6d922caa88b7a15978e5dd2b50efd79f6bbe4a2de2dd866fc53b538d",
      "stores": 48,
      "version": "20261208.d34efde8"
     },
@@ -2909,7 +2909,7 @@
      "region_name": "울산광역시",
      "path": "packs/baeknyeon/31.sqlite.gz",
      "bytes": 3378,
-     "sha256": "e750d5f5256f7754571fa4b06cff42d5328dd764092e7e07a9f54ce30f4d1bfc",
+     "sha256": "ab6417e845b041c8b7fd30812caa1fc3d2fbedf1d3d7abb3d63c2a29280b8618",
      "stores": 27,
      "version": "20261208.d34efde8"
     },
@@ -2919,7 +2919,7 @@
      "region_name": "세종특별자치시",
      "path": "packs/baeknyeon/36.sqlite.gz",
      "bytes": 2006,
-     "sha256": "f9108a8151c36aad7086cea13633265578a52279bf9c5fcf661cef826581358c",
+     "sha256": "397259a1d01e49f98b394f254358aede2519d8b2e6847367c0dbfd87c0654f68",
      "stores": 11,
      "version": "20261208.d34efde8"
     },
@@ -2928,8 +2928,8 @@
      "region_code": "41",
      "region_name": "경기도",
      "path": "packs/baeknyeon/41.sqlite.gz",
-     "bytes": 19114,
-     "sha256": "02cea7f0acaa5be32e95fa7fd8da65b53ded63c9147258f4354789d1329885b7",
+     "bytes": 19113,
+     "sha256": "317b7c51f1c196cef034a0a216cc9d853b1bd4befee931c8ea262db50c159a17",
      "stores": 193,
      "version": "20261208.d34efde8"
     },
@@ -2938,8 +2938,8 @@
      "region_code": "42",
      "region_name": "강원특별자치도",
      "path": "packs/baeknyeon/42.sqlite.gz",
-     "bytes": 9531,
-     "sha256": "7956f1542a915742151b5d3ac219f7b7fa93158d5e3f0e160356f386d2936b27",
+     "bytes": 9530,
+     "sha256": "de71ac233809e79e8f3a2fa7016bc1fde13769b7a9b87756c96e51aefe3ed054",
      "stores": 102,
      "version": "20261208.d34efde8"
     },
@@ -2949,7 +2949,7 @@
      "region_name": "충청북도",
      "path": "packs/baeknyeon/43.sqlite.gz",
      "bytes": 8526,
-     "sha256": "9493d8a0ede040e975a5aa1fa415309bbde0b051f0a6702267efa5266932d43c",
+     "sha256": "1651ff5d863f220c18f9117fbe30ae7c7bd9810be2e3f0427d9628c06f2cc518",
      "stores": 90,
      "version": "20261208.d34efde8"
     },
@@ -2958,8 +2958,8 @@
      "region_code": "44",
      "region_name": "충청남도",
      "path": "packs/baeknyeon/44.sqlite.gz",
-     "bytes": 7590,
-     "sha256": "6f121c1fd7338b3be5d4abdfdf176f0a54436747c888a192d5fdcdcbf4e48005",
+     "bytes": 7589,
+     "sha256": "ab13b9cba7678d8a739d83e12452c07555f6b6a18675a2ef1c03cc3b86070e43",
      "stores": 77,
      "version": "20261208.d34efde8"
     },
@@ -2969,7 +2969,7 @@
      "region_name": "전북특별자치도",
      "path": "packs/baeknyeon/45.sqlite.gz",
      "bytes": 8711,
-     "sha256": "834a504e87f126882dace0130d48ac1a3ebfa4f1da9d1a05ed0a1b2f319b6deb",
+     "sha256": "cd57a6848f2ac545e52ffc9be242fcad8abf654d9061c6dad406db3177f5fe60",
      "stores": 93,
      "version": "20261208.d34efde8"
     },
@@ -2979,7 +2979,7 @@
      "region_name": "전남·광주",
      "path": "packs/baeknyeon/46.sqlite.gz",
      "bytes": 8628,
-     "sha256": "fa70f6b3cc256dd8f83262c5bd9ef0fb1ca2b31c9f6922ea0e5cd7eb34590a39",
+     "sha256": "3f361f063b39e74e0decb6def928bc75e29dc52840b04e35f8390d8a122959dc",
      "stores": 89,
      "version": "20261208.d34efde8"
     },
@@ -2988,8 +2988,8 @@
      "region_code": "47",
      "region_name": "경상북도",
      "path": "packs/baeknyeon/47.sqlite.gz",
-     "bytes": 13420,
-     "sha256": "be7b892eb396a0d5c658dd6f31602abf5da2f7177c1aab9f14682b348f78af30",
+     "bytes": 13419,
+     "sha256": "0b97e4c427a925e6cde2ddac882ae9e3df7a18b3c261fe3dc3c4cbca32fd6192",
      "stores": 147,
      "version": "20261208.d34efde8"
     },
@@ -2998,8 +2998,8 @@
      "region_code": "48",
      "region_name": "경상남도",
      "path": "packs/baeknyeon/48.sqlite.gz",
-     "bytes": 11957,
-     "sha256": "a789077b6fe46db79d8480805820e0cff5fedbf50ef839c552eb1b98e957d72b",
+     "bytes": 11956,
+     "sha256": "d1d58894d608a74189839d71589d0a176d237be7c99af08f6052175f3f9d8827",
      "stores": 128,
      "version": "20261208.d34efde8"
     },
@@ -3009,7 +3009,7 @@
      "region_name": "제주특별자치도",
      "path": "packs/baeknyeon/50.sqlite.gz",
      "bytes": 3088,
-     "sha256": "eebc4d3e13f7ed501952321f7e6a41bc2b4126274c867cbe8a24efd79d651e76",
+     "sha256": "274a7835f872cf554b082af93543588fc735f0d32ca73c9a28dc23adb3371f42",
      "stores": 24,
      "version": "20261208.d34efde8"
     }
@@ -3617,7 +3617,7 @@
        "stores": 1
       }
      ],
-     "bytes": 19114
+     "bytes": 19113
     },
     {
      "code": "42",
@@ -3697,7 +3697,7 @@
        "stores": 1
       }
      ],
-     "bytes": 9531
+     "bytes": 9530
     },
     {
      "code": "43",
@@ -3829,7 +3829,7 @@
        "stores": 1
       }
      ],
-     "bytes": 7590
+     "bytes": 7589
     },
     {
      "code": "45",
@@ -4061,7 +4061,7 @@
        "stores": 1
       }
      ],
-     "bytes": 13420
+     "bytes": 13419
     },
     {
      "code": "48",
@@ -4161,7 +4161,7 @@
        "stores": 1
       }
      ],
-     "bytes": 11957
+     "bytes": 11956
     },
     {
      "code": "50",
@@ -4197,7 +4197,7 @@
    "refresh_days": 180,
    "version": "20261208.494cb88e",
    "store_count": 11145,
-   "bytes": 1184454,
+   "bytes": 1184456,
    "packs": [
     {
      "id": "exemplary-11",
@@ -4205,7 +4205,7 @@
      "region_name": "서울특별시",
      "path": "packs/exemplary/11.sqlite.gz",
      "bytes": 279488,
-     "sha256": "7618571d6207b2f773e7a937a1da52f5f5f96585ba92b5ab4884a2e832c54ea1",
+     "sha256": "209e0b19b28d02cf1e7ce9680e9a289d7e90fa222270b3701850edcf2f6e5aa5",
      "stores": 2738,
      "version": "20261208.494cb88e"
     },
@@ -4215,7 +4215,7 @@
      "region_name": "부산광역시",
      "path": "packs/exemplary/26.sqlite.gz",
      "bytes": 35719,
-     "sha256": "b32350cc450419b9f392542ed70ab2d450f4260cee634854a38a22c52a2f170a",
+     "sha256": "3d62662deca8142004b7510c86febed441019e01de3e72f0221f9cae93b1861a",
      "stores": 331,
      "version": "20261208.494cb88e"
     },
@@ -4225,7 +4225,7 @@
      "region_name": "대구광역시",
      "path": "packs/exemplary/27.sqlite.gz",
      "bytes": 15244,
-     "sha256": "fdfd332d28a9d1a33a9cf89fd5bb6cd063be0380dac2516cdd3d8fff15a5cd19",
+     "sha256": "e75e0e33cf85c00a3cd583a356e477fa4fdf2e169608710a3038d611e7f6b276",
      "stores": 138,
      "version": "20261208.494cb88e"
     },
@@ -4234,8 +4234,8 @@
      "region_code": "28",
      "region_name": "인천광역시",
      "path": "packs/exemplary/28.sqlite.gz",
-     "bytes": 35592,
-     "sha256": "6c011e3bbc2ae0284847e473dab027ef860357f128922db40db353b97f3e2bfd",
+     "bytes": 35593,
+     "sha256": "483f1e7120a530a1fe568094696453f46dc81bd122ade6edfecbecf1b1396f38",
      "stores": 308,
      "version": "20261208.494cb88e"
     },
@@ -4245,7 +4245,7 @@
      "region_name": "광주광역시",
      "path": "packs/exemplary/29.sqlite.gz",
      "bytes": 4687,
-     "sha256": "5957eb2b9188dd97288045af765804ff3dbf922fdbacae0afd4ac0682fbedead",
+     "sha256": "68bf0904e5ec50905c3b94732fe43543d525194078469d1475b7ca0114fce1b0",
      "stores": 36,
      "version": "20261208.494cb88e"
     },
@@ -4255,7 +4255,7 @@
      "region_name": "대전광역시",
      "path": "packs/exemplary/30.sqlite.gz",
      "bytes": 34746,
-     "sha256": "a19a1876e00e3799224a68273fb23a588e64ac67c96a36aad686ef0f9a2b291e",
+     "sha256": "92734f73f1cdfee8ca9df4cf58daf6d5cbfc6c5678f521edccada03370f32b27",
      "stores": 316,
      "version": "20261208.494cb88e"
     },
@@ -4265,7 +4265,7 @@
      "region_name": "울산광역시",
      "path": "packs/exemplary/31.sqlite.gz",
      "bytes": 8044,
-     "sha256": "fb486bec813403428e095e480fd21842d4cad3fa849afa5bc6414bcafd53c37f",
+     "sha256": "d772c35563dd1787d84c526c83ce0348434250a605389d9c2625350f5f3bfba1",
      "stores": 65,
      "version": "20261208.494cb88e"
     },
@@ -4274,8 +4274,8 @@
      "region_code": "36",
      "region_name": "세종특별자치시",
      "path": "packs/exemplary/36.sqlite.gz",
-     "bytes": 1997,
-     "sha256": "be0d15a6d35a97048621cb525267a75d89296e52940d6206283031cd924b5ab1",
+     "bytes": 1998,
+     "sha256": "c73d05a74d0324d0eb3e51cf7333fee6fd2d55f5b790498387ec299ee4af11db",
      "stores": 9,
      "version": "20261208.494cb88e"
     },
@@ -4285,7 +4285,7 @@
      "region_name": "경기도",
      "path": "packs/exemplary/41.sqlite.gz",
      "bytes": 166567,
-     "sha256": "b2a32c81a433a18408923819adb71a18c97b38be760fab2207b2e6515b55884f",
+     "sha256": "aab1812f47210f4eb96b19983d7424e746afc51761fa26d111f6821f80b8e077",
      "stores": 1491,
      "version": "20261208.494cb88e"
     },
@@ -4295,7 +4295,7 @@
      "region_name": "강원특별자치도",
      "path": "packs/exemplary/42.sqlite.gz",
      "bytes": 100789,
-     "sha256": "515db25ce485c229510fe5e3e8fd2b1e404a8ec71625315a66ff0b905bcf83b3",
+     "sha256": "2ddecac47ba4662fd52f705541ff2bb8a396ed5b6f4139fc23c69e30691ed9ff",
      "stores": 958,
      "version": "20261208.494cb88e"
     },
@@ -4305,7 +4305,7 @@
      "region_name": "충청북도",
      "path": "packs/exemplary/43.sqlite.gz",
      "bytes": 51017,
-     "sha256": "17242cbe3c97ae1ac21920c025201ffc23e74c5730caa8dcdde25e638dab0fbc",
+     "sha256": "03819ead5ef95ff33946b5f1f3a459660fe1477d42f4537d17492948524634e0",
      "stores": 469,
      "version": "20261208.494cb88e"
     },
@@ -4315,7 +4315,7 @@
      "region_name": "충청남도",
      "path": "packs/exemplary/44.sqlite.gz",
      "bytes": 55444,
-     "sha256": "76f964f0f0c7f25bc6c21bddfb444f1ecf3856e04c81e9297e0745c56cca0634",
+     "sha256": "d26800bd9078430ca555dc46c8a39059a1f8d7ed4d821000ffbcc40decef878a",
      "stores": 526,
      "version": "20261208.494cb88e"
     },
@@ -4325,7 +4325,7 @@
      "region_name": "전북특별자치도",
      "path": "packs/exemplary/45.sqlite.gz",
      "bytes": 66617,
-     "sha256": "04bfb27eddb8822383bfff451bbbe15cc1ae97f7658e64b259ec47d6202f583b",
+     "sha256": "8c2049081c9fe07491082bd02ac27a9aa67d13c7caae5a5971b04f09e4a539c1",
      "stores": 617,
      "version": "20261208.494cb88e"
     },
@@ -4335,7 +4335,7 @@
      "region_name": "전남·광주",
      "path": "packs/exemplary/46.sqlite.gz",
      "bytes": 115045,
-     "sha256": "c213e614f771e31c92c36d355a1202bbbd7effab1deeab522adcb0d67adfa8ff",
+     "sha256": "239ad1ac49cee4ab173c9d1a59255d6d584456774ee700ef8ad34083c5634418",
      "stores": 1115,
      "version": "20261208.494cb88e"
     },
@@ -4345,7 +4345,7 @@
      "region_name": "경상북도",
      "path": "packs/exemplary/47.sqlite.gz",
      "bytes": 103059,
-     "sha256": "d69c0a0ded9f3c2f0e85709760d8f1a77b511b683e7f87de6455cd376efa8923",
+     "sha256": "2273ff10062cf3f0f6d7484253c6b0763f5c0c6147ccaa48fb23b2794f198aa6",
      "stores": 998,
      "version": "20261208.494cb88e"
     },
@@ -4355,7 +4355,7 @@
      "region_name": "경상남도",
      "path": "packs/exemplary/48.sqlite.gz",
      "bytes": 68412,
-     "sha256": "cbac21d46a15d7042deb825bd22ad54888ea76836bc94d974353a2e357a55596",
+     "sha256": "8313caba418adef7e4bde3e0f1f38f9a63a9d7a016d47b46d0fc138811feb982",
      "stores": 632,
      "version": "20261208.494cb88e"
     },
@@ -4365,7 +4365,7 @@
      "region_name": "제주특별자치도",
      "path": "packs/exemplary/50.sqlite.gz",
      "bytes": 41987,
-     "sha256": "9769ad87e996aebcb4656b1dd123fd55fd2061973fee4831c4867617be8ec166",
+     "sha256": "3b53683bf5c10d2a56c691bdffb7e5565fc8b43937710796c4c6d3d1d021ee73",
      "stores": 398,
      "version": "20261208.494cb88e"
     }
@@ -4637,7 +4637,7 @@
        "stores": 1
       }
      ],
-     "bytes": 35592
+     "bytes": 35593
     },
     {
      "code": "29",
@@ -4725,7 +4725,7 @@
        "stores": 1
       }
      ],
-     "bytes": 1997
+     "bytes": 1998
     },
     {
      "code": "41",
@@ -5529,15 +5529,15 @@
    "refresh_days": 180,
    "version": "20261208.87a1f0af",
    "store_count": 19699,
-   "bytes": 1509008,
+   "bytes": 1602506,
    "packs": [
     {
      "id": "parking-11",
      "region_code": "11",
      "region_name": "서울특별시",
      "path": "packs/parking/11.sqlite.gz",
-     "bytes": 67965,
-     "sha256": "092fc0c575a73bba1dd52038781cb155c6960370a71ba4108aedc2101769b381",
+     "bytes": 76280,
+     "sha256": "21c0916ec91a82070d0a25de52cb8fd4a05866d4b106f4bf66e8ec725c5dad18",
      "stores": 858,
      "version": "20261208.87a1f0af"
     },
@@ -5546,8 +5546,8 @@
      "region_code": "26",
      "region_name": "부산광역시",
      "path": "packs/parking/26.sqlite.gz",
-     "bytes": 54339,
-     "sha256": "84dbbc53e21c03eb15f6dfa5156e66dd3d3d4c1a06d62096f21b42280201dd6f",
+     "bytes": 55741,
+     "sha256": "898e0cbfee734946ab43b67d3d1e43489de215b37dbceeb4be231e629eaca11a",
      "stores": 654,
      "version": "20261208.87a1f0af"
     },
@@ -5556,8 +5556,8 @@
      "region_code": "27",
      "region_name": "대구광역시",
      "path": "packs/parking/27.sqlite.gz",
-     "bytes": 87136,
-     "sha256": "ef0c627e721d5aba93a07ad002152c030d157ab696c56d50a0c2e13b76f79ac5",
+     "bytes": 89380,
+     "sha256": "f2892ca6b889a4e839c12b7ed2c10e593ca5a0daa8c943a8fc11d455f5b71eb0",
      "stores": 1091,
      "version": "20261208.87a1f0af"
     },
@@ -5566,8 +5566,8 @@
      "region_code": "28",
      "region_name": "인천광역시",
      "path": "packs/parking/28.sqlite.gz",
-     "bytes": 73631,
-     "sha256": "1a2736540b44d909172396259153c813fee3271111ad576c59ff4c79640823f9",
+     "bytes": 84038,
+     "sha256": "7969ae22a510e03df9e79408877a505bf23b1e77e61d848c1cee37980a990aa6",
      "stores": 1028,
      "version": "20261208.87a1f0af"
     },
@@ -5576,8 +5576,8 @@
      "region_code": "29",
      "region_name": "광주광역시",
      "path": "packs/parking/29.sqlite.gz",
-     "bytes": 26275,
-     "sha256": "2142d0ac112a45b3aa12816e5e067ee1d3bef193417fec6063f77cb8d5e613aa",
+     "bytes": 28481,
+     "sha256": "f139d5eff0fe1e277688f5c1ad0506ac4a2c60411d0018d71a1964e3c80d3ac4",
      "stores": 352,
      "version": "20261208.87a1f0af"
     },
@@ -5586,8 +5586,8 @@
      "region_code": "30",
      "region_name": "대전광역시",
      "path": "packs/parking/30.sqlite.gz",
-     "bytes": 46821,
-     "sha256": "287d0b880ed1e9a2b94dd863a8a3f9a8a4622cd4601bbd1253f0499df33bab0b",
+     "bytes": 47013,
+     "sha256": "0743a603859d57c5af715154ca779b099facf7065f4c993e704f54909ee0ba90",
      "stores": 570,
      "version": "20261208.87a1f0af"
     },
@@ -5596,8 +5596,8 @@
      "region_code": "31",
      "region_name": "울산광역시",
      "path": "packs/parking/31.sqlite.gz",
-     "bytes": 32851,
-     "sha256": "6b2c3385b935a13a94c7176cd18d11844028bf227f673ed98fb7250fc45b9fb3",
+     "bytes": 34380,
+     "sha256": "8bfa9c2cf1a4a2559bfafda44d513b876a5afeb525df3060adbeceb87c78465d",
      "stores": 405,
      "version": "20261208.87a1f0af"
     },
@@ -5606,8 +5606,8 @@
      "region_code": "36",
      "region_name": "세종특별자치시",
      "path": "packs/parking/36.sqlite.gz",
-     "bytes": 7049,
-     "sha256": "a864f35d55b60debdb4bbc857b072ced020af749f4d013b57911eb5a234733a1",
+     "bytes": 8058,
+     "sha256": "994432f5550af5ae5464048a18863445b2a7256bb606434796e6a8ea8e816918",
      "stores": 106,
      "version": "20261208.87a1f0af"
     },
@@ -5616,8 +5616,8 @@
      "region_code": "41",
      "region_name": "경기도",
      "path": "packs/parking/41.sqlite.gz",
-     "bytes": 251998,
-     "sha256": "c31d53dcfe6c977e91c7fb2a7c9993d25727fd9cc79b2978be09292e1a4dbf09",
+     "bytes": 270613,
+     "sha256": "36e5614397ccbde40b27856806b6f53aafc0baede2f034c0169991debe56b199",
      "stores": 3464,
      "version": "20261208.87a1f0af"
     },
@@ -5627,7 +5627,7 @@
      "region_name": "강원특별자치도",
      "path": "packs/parking/42.sqlite.gz",
      "bytes": 118942,
-     "sha256": "9b4666f1d28a768ec574d825835f386cdcf4c8af63ec77aca079fde931cf5a8d",
+     "sha256": "35c2bc16de68c3c4c8ac41948e4ed35a8ab9133d6b6a04641ac59f1ec02c2926",
      "stores": 1418,
      "version": "20261208.87a1f0af"
     },
@@ -5636,8 +5636,8 @@
      "region_code": "43",
      "region_name": "충청북도",
      "path": "packs/parking/43.sqlite.gz",
-     "bytes": 59375,
-     "sha256": "5bd7191772e7149cb571ed4d77116ec46f20dbee0a430aaf4afadf7a36afdb23",
+     "bytes": 60846,
+     "sha256": "749e0400c712f6df3d4802a058d97dd4a5894641861b66547d1f26834e8df553",
      "stores": 739,
      "version": "20261208.87a1f0af"
     },
@@ -5646,8 +5646,8 @@
      "region_code": "44",
      "region_name": "충청남도",
      "path": "packs/parking/44.sqlite.gz",
-     "bytes": 92190,
-     "sha256": "9a513060823cffc582a814e1bf3e4f4f15267699d2b1309e229c9d2d38ce3925",
+     "bytes": 94629,
+     "sha256": "8c8915b3b405b5852abdf795e7c952782d70bf2498d45c027c9504a7682a6438",
      "stores": 1166,
      "version": "20261208.87a1f0af"
     },
@@ -5656,8 +5656,8 @@
      "region_code": "45",
      "region_name": "전북특별자치도",
      "path": "packs/parking/45.sqlite.gz",
-     "bytes": 68696,
-     "sha256": "b235cbd7260aff90e4c18438435eaf80c0d4fe0465ce4bc75ab256e46910e0df",
+     "bytes": 70427,
+     "sha256": "eea7a50dc0825364dc7d616d35b3fd511c29950b4ffed9d6c76e5fa1b077045c",
      "stores": 808,
      "version": "20261208.87a1f0af"
     },
@@ -5666,8 +5666,8 @@
      "region_code": "46",
      "region_name": "전남·광주",
      "path": "packs/parking/46.sqlite.gz",
-     "bytes": 132581,
-     "sha256": "99e6282703191cb671d371cc68a1637c6f99235ce5ed2ef3d7c8e5f890c8b6e6",
+     "bytes": 155484,
+     "sha256": "8c87b8a1af2d90b555f44b0fdf89c8da3d973e0f65b64da5c939586318bc1887",
      "stores": 1923,
      "version": "20261208.87a1f0af"
     },
@@ -5676,8 +5676,8 @@
      "region_code": "47",
      "region_name": "경상북도",
      "path": "packs/parking/47.sqlite.gz",
-     "bytes": 152375,
-     "sha256": "b5f74cadecb1352ef2af6eb0242e9e435ae65bfcbd7e3807742da2e966f07670",
+     "bytes": 170524,
+     "sha256": "a8ff2177a3593558f2799f23906da6d103927a35547b2a3bef5ec4898a331fc3",
      "stores": 2053,
      "version": "20261208.87a1f0af"
     },
@@ -5686,8 +5686,8 @@
      "region_code": "48",
      "region_name": "경상남도",
      "path": "packs/parking/48.sqlite.gz",
-     "bytes": 115805,
-     "sha256": "0f80406517479ea9dff2be402259d51a625a1fde1a4cc7005761303784a9ffbd",
+     "bytes": 116691,
+     "sha256": "7fada753816772096d7232ab87ea7017fc2e6938e50ebf9281d4a1a643ee2c75",
      "stores": 1407,
      "version": "20261208.87a1f0af"
     },
@@ -5697,7 +5697,7 @@
      "region_name": "제주특별자치도",
      "path": "packs/parking/50.sqlite.gz",
      "bytes": 120979,
-     "sha256": "c0d1372310aebf7a29fef5d627cf11207e8fdafa42edcb69e56dd45ea019dac5",
+     "sha256": "fee2ea921f0644f8ea7c719fa3a7a88dcdcbe580cefaa7e25ce9fe07c1488e86",
      "stores": 1657,
      "version": "20261208.87a1f0af"
     }
@@ -5817,7 +5817,7 @@
        "stores": 1
       }
      ],
-     "bytes": 67965
+     "bytes": 76280
     },
     {
      "code": "26",
@@ -5893,7 +5893,7 @@
        "stores": 1
       }
      ],
-     "bytes": 54339
+     "bytes": 55741
     },
     {
      "code": "27",
@@ -5941,7 +5941,7 @@
        "stores": 1
       }
      ],
-     "bytes": 87136
+     "bytes": 89380
     },
     {
      "code": "28",
@@ -6001,7 +6001,7 @@
        "stores": 1
       }
      ],
-     "bytes": 73631
+     "bytes": 84038
     },
     {
      "code": "29",
@@ -6017,7 +6017,7 @@
        "stores": 55
       }
      ],
-     "bytes": 26275
+     "bytes": 28481
     },
     {
      "code": "30",
@@ -6049,7 +6049,7 @@
        "stores": 1
       }
      ],
-     "bytes": 46821
+     "bytes": 47013
     },
     {
      "code": "31",
@@ -6077,7 +6077,7 @@
        "stores": 31
       }
      ],
-     "bytes": 32851
+     "bytes": 34380
     },
     {
      "code": "36",
@@ -6093,7 +6093,7 @@
        "stores": 4
       }
      ],
-     "bytes": 7049
+     "bytes": 8058
     },
     {
      "code": "41",
@@ -6293,7 +6293,7 @@
        "stores": 1
       }
      ],
-     "bytes": 251998
+     "bytes": 270613
     },
     {
      "code": "42",
@@ -6441,7 +6441,7 @@
        "stores": 1
       }
      ],
-     "bytes": 59375
+     "bytes": 60846
     },
     {
      "code": "44",
@@ -6517,7 +6517,7 @@
        "stores": 1
       }
      ],
-     "bytes": 92190
+     "bytes": 94629
     },
     {
      "code": "45",
@@ -6589,7 +6589,7 @@
        "stores": 2
       }
      ],
-     "bytes": 68696
+     "bytes": 70427
     },
     {
      "code": "46",
@@ -6705,7 +6705,7 @@
        "stores": 1
       }
      ],
-     "bytes": 132581
+     "bytes": 155484
     },
     {
      "code": "47",
@@ -6809,7 +6809,7 @@
        "stores": 1
       }
      ],
-     "bytes": 152375
+     "bytes": 170524
     },
     {
      "code": "48",
@@ -6905,7 +6905,7 @@
        "stores": 7
       }
      ],
-     "bytes": 115805
+     "bytes": 116691
     },
     {
      "code": "50",
@@ -6927,6 +6927,6 @@
    "_problems": []
   }
  ],
- "total_bytes": 16696143,
+ "total_bytes": 16789636,
  "total_stores": 303390
 }
