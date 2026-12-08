@@ -1,0 +1,6932 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-08T16:21:36+09:00",
+ "base_url": "https://raw.githubusercontent.com/JungKyungMo/PayMap-data/main/",
+ "app_min_version": "0.9.0",
+ "datasets": [
+  {
+   "id": "seongnam",
+   "payment_code": "LOCAL_SEONGNAM",
+   "name": "성남사랑상품권",
+   "short": "성남",
+   "description": "성남사랑상품권 가맹점 (성남시 수정·중원·분당구)",
+   "source": "성남시청 가맹점 조회",
+   "license": "공공데이터 출처표시",
+   "refresh_days": 30,
+   "version": "20261208.641e70a4",
+   "store_count": 23910,
+   "bytes": 1587834,
+   "packs": [
+    {
+     "id": "seongnam-11",
+     "region_code": "11",
+     "region_name": "서울특별시",
+     "path": "packs/seongnam/11.sqlite.gz",
+     "bytes": 1023,
+     "sha256": "993ab91710acdadcb485af756272fbf42de352dce12fd84a324427fdf2b96eaa",
+     "stores": 2,
+     "version": "20261208.641e70a4"
+    },
+    {
+     "id": "seongnam-41",
+     "region_code": "41",
+     "region_name": "경기도",
+     "path": "packs/seongnam/41.sqlite.gz",
+     "bytes": 1586811,
+     "sha256": "b0f07258131c78dfecf34143732d65c1a3de9b3c591239d68086d04169328db5",
+     "stores": 23908,
+     "version": "20261208.641e70a4"
+    }
+   ],
+   "regions": [
+    {
+     "code": "11",
+     "name": "서울특별시",
+     "stores": 2,
+     "areas": [
+      {
+       "name": "성남시",
+       "stores": 1
+      },
+      {
+       "name": "기타",
+       "stores": 1
+      }
+     ],
+     "bytes": 1023
+    },
+    {
+     "code": "41",
+     "name": "경기도",
+     "stores": 23908,
+     "areas": [
+      {
+       "name": "성남시 분당구",
+       "stores": 12401
+      },
+      {
+       "name": "성남시 중원구",
+       "stores": 5878
+      },
+      {
+       "name": "성남시 수정구",
+       "stores": 5536
+      },
+      {
+       "name": "기타",
+       "stores": 85
+      },
+      {
+       "name": "성남시",
+       "stores": 8
+      }
+     ],
+     "bytes": 1586811
+    }
+   ],
+   "_problems": []
+  },
+  {
+   "id": "guri",
+   "payment_code": "LOCAL_GURI",
+   "name": "구리사랑상품권",
+   "short": "구리",
+   "description": "구리사랑상품권 가맹점 (구리시)",
+   "source": "구리시청 가맹점 등록현황",
+   "license": "공공데이터 출처표시",
+   "refresh_days": 30,
+   "version": "20261208.b4ffb4ff",
+   "store_count": 6256,
+   "bytes": 350370,
+   "packs": [
+    {
+     "id": "guri-41",
+     "region_code": "41",
+     "region_name": "경기도",
+     "path": "packs/guri/41.sqlite.gz",
+     "bytes": 350370,
+     "sha256": "5bd041c8d551ff3cbc3abfea4b4ef7ab7cb2599b7942c9476b07d6045611b35a",
+     "stores": 6256,
+     "version": "20261208.b4ffb4ff"
+    }
+   ],
+   "regions": [
+    {
+     "code": "41",
+     "name": "경기도",
+     "stores": 6256,
+     "areas": [
+      {
+       "name": "구리시",
+       "stores": 6256
+      }
+     ],
+     "bytes": 350370
+    }
+   ],
+   "_problems": []
+  },
+  {
+   "id": "tongkeun",
+   "payment_code": "TONGKEUN",
+   "name": "통큰세일 참여매장",
+   "short": "통큰",
+   "description": "경기 살리기 통큰세일 참여 상권·점포 (기간 한정 행사)",
+   "source": "경기도시장상권진흥원 통큰세일 지도",
+   "license": "공공데이터 출처표시",
+   "refresh_days": 7,
+   "version": "20261208.05149659",
+   "store_count": 5544,
+   "bytes": 338075,
+   "packs": [
+    {
+     "id": "tongkeun-11",
+     "region_code": "11",
+     "region_name": "서울특별시",
+     "path": "packs/tongkeun/11.sqlite.gz",
+     "bytes": 912,
+     "sha256": "528b2be47e0cd6dd0ca13373217300667b57a29cd710e86ada86bd3fccb019c3",
+     "stores": 1,
+     "version": "20261208.05149659"
+    },
+    {
+     "id": "tongkeun-41",
+     "region_code": "41",
+     "region_name": "경기도",
+     "path": "packs/tongkeun/41.sqlite.gz",
+     "bytes": 337163,
+     "sha256": "5123e131e1cf9f7e0e14eac889eca327842a127a885a501a6a16007697389336",
+     "stores": 5543,
+     "version": "20261208.05149659"
+    }
+   ],
+   "regions": [
+    {
+     "code": "11",
+     "name": "서울특별시",
+     "stores": 1,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 1
+      }
+     ],
+     "bytes": 912
+    },
+    {
+     "code": "41",
+     "name": "경기도",
+     "stores": 5543,
+     "areas": [
+      {
+       "name": "성남시 분당구",
+       "stores": 2534
+      },
+      {
+       "name": "구리시",
+       "stores": 1871
+      },
+      {
+       "name": "성남시 수정구",
+       "stores": 754
+      },
+      {
+       "name": "성남시 중원구",
+       "stores": 374
+      },
+      {
+       "name": "기타",
+       "stores": 9
+      },
+      {
+       "name": "성남시",
+       "stores": 1
+      }
+     ],
+     "bytes": 337163
+    }
+   ],
+   "_problems": []
+  },
+  {
+   "id": "onnuri",
+   "payment_code": "ONNURI",
+   "name": "온누리상품권",
+   "short": "온누리",
+   "description": "전통시장·상점가 온누리상품권 가맹점 (전국)",
+   "source": "소상공인시장진흥공단 (공공데이터 3060079)",
+   "license": "공공데이터 출처표시",
+   "refresh_days": 90,
+   "version": "20261208.e7ce9a20",
+   "store_count": 222302,
+   "bytes": 10594026,
+   "packs": [
+    {
+     "id": "onnuri-11",
+     "region_code": "11",
+     "region_name": "서울특별시",
+     "path": "packs/onnuri/11.sqlite.gz",
+     "bytes": 1905611,
+     "sha256": "6e8f48ee11703baaade377833605a1328879e13990e209ea98dede0173651338",
+     "stores": 37429,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-26",
+     "region_code": "26",
+     "region_name": "부산광역시",
+     "path": "packs/onnuri/26.sqlite.gz",
+     "bytes": 450343,
+     "sha256": "e33ee44660aa467a96c52c3b8d8066c8bbd44a8c214f21d10ba699a76143751b",
+     "stores": 10188,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-27",
+     "region_code": "27",
+     "region_name": "대구광역시",
+     "path": "packs/onnuri/27.sqlite.gz",
+     "bytes": 325918,
+     "sha256": "2c3578a54e125dff46aae0595ea29187c04133128438b8c4c7e69e339249ee62",
+     "stores": 7883,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-28",
+     "region_code": "28",
+     "region_name": "인천광역시",
+     "path": "packs/onnuri/28.sqlite.gz",
+     "bytes": 901122,
+     "sha256": "66928586fb094582784e17ca0ac19fa080bf67bbff67322a8e84d8079828b3a0",
+     "stores": 21303,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-29",
+     "region_code": "29",
+     "region_name": "광주광역시",
+     "path": "packs/onnuri/29.sqlite.gz",
+     "bytes": 566820,
+     "sha256": "85e39e4a8cfdef695a4e490a5ce1361b524b0c8f62dc4793d8e05d24eb02eb0e",
+     "stores": 11376,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-30",
+     "region_code": "30",
+     "region_name": "대전광역시",
+     "path": "packs/onnuri/30.sqlite.gz",
+     "bytes": 278544,
+     "sha256": "0c80b627634d38f6d22eeade0505c71200d759ccc5b929c7e312ee0732ec614d",
+     "stores": 6757,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-31",
+     "region_code": "31",
+     "region_name": "울산광역시",
+     "path": "packs/onnuri/31.sqlite.gz",
+     "bytes": 175357,
+     "sha256": "d2768742ff296b821cb6afff6f7590698ed7914c39b68f1503a3c5d6b945f95f",
+     "stores": 4273,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-36",
+     "region_code": "36",
+     "region_name": "세종특별자치시",
+     "path": "packs/onnuri/36.sqlite.gz",
+     "bytes": 184505,
+     "sha256": "eb7671a0fe5875050891b68eefce3a9e911bf8030692fd742ca24756887a96d0",
+     "stores": 4553,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-41",
+     "region_code": "41",
+     "region_name": "경기도",
+     "path": "packs/onnuri/41.sqlite.gz",
+     "bytes": 1825171,
+     "sha256": "265484da0d81bec1f8b5a937d67d7a4cfb0fdcaed84e2c93e9da1722ed4c0a12",
+     "stores": 33579,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-42",
+     "region_code": "42",
+     "region_name": "강원특별자치도",
+     "path": "packs/onnuri/42.sqlite.gz",
+     "bytes": 335018,
+     "sha256": "24c7309d8bea7e86a3ad85b94c271d496669da8e5bccf413e94cc7647778834c",
+     "stores": 7834,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-43",
+     "region_code": "43",
+     "region_name": "충청북도",
+     "path": "packs/onnuri/43.sqlite.gz",
+     "bytes": 222768,
+     "sha256": "a1265ffb021b756d2d62f8acd15bc65c4f2b45402cf023c4a49795cebda8d610",
+     "stores": 5373,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-44",
+     "region_code": "44",
+     "region_name": "충청남도",
+     "path": "packs/onnuri/44.sqlite.gz",
+     "bytes": 390432,
+     "sha256": "b4ed6c254afba745518210f46fe822878fc4eb32354f0efe7e1a6b6ac5e14345",
+     "stores": 8932,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-45",
+     "region_code": "45",
+     "region_name": "전북특별자치도",
+     "path": "packs/onnuri/45.sqlite.gz",
+     "bytes": 467464,
+     "sha256": "e342a036d6acbd89e934a64f1232e30c1545ab177a3f7f5ed95579fead7c99f6",
+     "stores": 10463,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-46",
+     "region_code": "46",
+     "region_name": "전남·광주",
+     "path": "packs/onnuri/46.sqlite.gz",
+     "bytes": 1533216,
+     "sha256": "9cb7219f8aab5416704a8e56a03f64187253dc0d0e736b6d704845a43ffa413b",
+     "stores": 28079,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-47",
+     "region_code": "47",
+     "region_name": "경상북도",
+     "path": "packs/onnuri/47.sqlite.gz",
+     "bytes": 477508,
+     "sha256": "0393b010da7af302c2bc64d402b49ca18ae082a46844c8ffa661c206cb436ef3",
+     "stores": 10685,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-48",
+     "region_code": "48",
+     "region_name": "경상남도",
+     "path": "packs/onnuri/48.sqlite.gz",
+     "bytes": 428117,
+     "sha256": "493069e429e280cb6158b0b2e1635ec8b4ee402d3f01ea95a1a087ce76afb20b",
+     "stores": 10229,
+     "version": "20261208.e7ce9a20"
+    },
+    {
+     "id": "onnuri-50",
+     "region_code": "50",
+     "region_name": "제주특별자치도",
+     "path": "packs/onnuri/50.sqlite.gz",
+     "bytes": 126112,
+     "sha256": "5519e5839b6c7cc72008a5d1af56ad46dee5198a1c6e2c3d51dbab476dc02720",
+     "stores": 3366,
+     "version": "20261208.e7ce9a20"
+    }
+   ],
+   "regions": [
+    {
+     "code": "11",
+     "name": "서울특별시",
+     "stores": 37429,
+     "areas": [
+      {
+       "name": "중구",
+       "stores": 10373
+      },
+      {
+       "name": "기타",
+       "stores": 7596
+      },
+      {
+       "name": "동대문구",
+       "stores": 1604
+      },
+      {
+       "name": "성동구",
+       "stores": 1326
+      },
+      {
+       "name": "종로구",
+       "stores": 1325
+      },
+      {
+       "name": "동작구",
+       "stores": 1239
+      },
+      {
+       "name": "영등포구",
+       "stores": 1109
+      },
+      {
+       "name": "중랑구",
+       "stores": 1023
+      },
+      {
+       "name": "도봉구",
+       "stores": 955
+      },
+      {
+       "name": "관악구",
+       "stores": 937
+      },
+      {
+       "name": "광진구",
+       "stores": 923
+      },
+      {
+       "name": "금천구",
+       "stores": 882
+      },
+      {
+       "name": "은평구",
+       "stores": 860
+      },
+      {
+       "name": "강남구",
+       "stores": 816
+      },
+      {
+       "name": "송파구",
+       "stores": 735
+      },
+      {
+       "name": "강서구",
+       "stores": 726
+      },
+      {
+       "name": "강북구",
+       "stores": 701
+      },
+      {
+       "name": "구로구",
+       "stores": 659
+      },
+      {
+       "name": "강동구",
+       "stores": 633
+      },
+      {
+       "name": "마포구",
+       "stores": 551
+      },
+      {
+       "name": "서대문구",
+       "stores": 549
+      },
+      {
+       "name": "양천구",
+       "stores": 477
+      },
+      {
+       "name": "성북구",
+       "stores": 429
+      },
+      {
+       "name": "노원구",
+       "stores": 327
+      },
+      {
+       "name": "용산구",
+       "stores": 267
+      },
+      {
+       "name": "서초구",
+       "stores": 266
+      },
+      {
+       "name": "강남개포시장(구",
+       "stores": 115
+      },
+      {
+       "name": "충정로56출구",
+       "stores": 26
+      }
+     ],
+     "bytes": 1905611
+    },
+    {
+     "code": "26",
+     "name": "부산광역시",
+     "stores": 10188,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 2558
+      },
+      {
+       "name": "부산진구",
+       "stores": 2270
+      },
+      {
+       "name": "사상구",
+       "stores": 992
+      },
+      {
+       "name": "수영구",
+       "stores": 755
+      },
+      {
+       "name": "동래구",
+       "stores": 673
+      },
+      {
+       "name": "사하구",
+       "stores": 672
+      },
+      {
+       "name": "북구",
+       "stores": 523
+      },
+      {
+       "name": "연제구",
+       "stores": 440
+      },
+      {
+       "name": "금정구",
+       "stores": 357
+      },
+      {
+       "name": "남구",
+       "stores": 281
+      },
+      {
+       "name": "해운대구",
+       "stores": 270
+      },
+      {
+       "name": "기장군",
+       "stores": 244
+      },
+      {
+       "name": "수영팔도시장(구",
+       "stores": 126
+      },
+      {
+       "name": "영도구",
+       "stores": 27
+      }
+     ],
+     "bytes": 450343
+    },
+    {
+     "code": "27",
+     "name": "대구광역시",
+     "stores": 7883,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 4717
+      },
+      {
+       "name": "북구",
+       "stores": 1402
+      },
+      {
+       "name": "수성구",
+       "stores": 913
+      },
+      {
+       "name": "남구",
+       "stores": 791
+      },
+      {
+       "name": "군위군",
+       "stores": 40
+      },
+      {
+       "name": "지산목련시장(구",
+       "stores": 20
+      }
+     ],
+     "bytes": 325918
+    },
+    {
+     "code": "28",
+     "name": "인천광역시",
+     "stores": 21303,
+     "areas": [
+      {
+       "name": "동구",
+       "stores": 6618
+      },
+      {
+       "name": "서구",
+       "stores": 6192
+      },
+      {
+       "name": "기타",
+       "stores": 4696
+      },
+      {
+       "name": "부평구",
+       "stores": 1310
+      },
+      {
+       "name": "달서구",
+       "stores": 644
+      },
+      {
+       "name": "남동구",
+       "stores": 551
+      },
+      {
+       "name": "미추홀구",
+       "stores": 457
+      },
+      {
+       "name": "계양구",
+       "stores": 348
+      },
+      {
+       "name": "강화군",
+       "stores": 216
+      },
+      {
+       "name": "정서진중앙시장(구",
+       "stores": 132
+      },
+      {
+       "name": "통합특별시",
+       "stores": 103
+      },
+      {
+       "name": "연수구",
+       "stores": 27
+      },
+      {
+       "name": "검단신도시",
+       "stores": 9
+      }
+     ],
+     "bytes": 901122
+    },
+    {
+     "code": "29",
+     "name": "광주광역시",
+     "stores": 11376,
+     "areas": [
+      {
+       "name": "북구",
+       "stores": 6079
+      },
+      {
+       "name": "남구",
+       "stores": 3575
+      },
+      {
+       "name": "광산구",
+       "stores": 1722
+      }
+     ],
+     "bytes": 566820
+    },
+    {
+     "code": "30",
+     "name": "대전광역시",
+     "stores": 6757,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 4980
+      },
+      {
+       "name": "유성구",
+       "stores": 1115
+      },
+      {
+       "name": "대덕구",
+       "stores": 662
+      }
+     ],
+     "bytes": 278544
+    },
+    {
+     "code": "31",
+     "name": "울산광역시",
+     "stores": 4273,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 2876
+      },
+      {
+       "name": "남구",
+       "stores": 1172
+      },
+      {
+       "name": "북구",
+       "stores": 225
+      }
+     ],
+     "bytes": 175357
+    },
+    {
+     "code": "36",
+     "name": "세종특별자치시",
+     "stores": 4553,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 4553
+      }
+     ],
+     "bytes": 184505
+    },
+    {
+     "code": "41",
+     "name": "경기도",
+     "stores": 33579,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 18501
+      },
+      {
+       "name": "성남시 중원구",
+       "stores": 1366
+      },
+      {
+       "name": "구리시",
+       "stores": 1344
+      },
+      {
+       "name": "군포시",
+       "stores": 1210
+      },
+      {
+       "name": "안양시 동안구",
+       "stores": 1097
+      },
+      {
+       "name": "의정부시",
+       "stores": 1014
+      },
+      {
+       "name": "수원시 팔달구",
+       "stores": 882
+      },
+      {
+       "name": "광명시",
+       "stores": 589
+      },
+      {
+       "name": "과천시",
+       "stores": 580
+      },
+      {
+       "name": "안산시 단원구",
+       "stores": 564
+      },
+      {
+       "name": "부천시 원미구",
+       "stores": 523
+      },
+      {
+       "name": "성남시 수정구",
+       "stores": 488
+      },
+      {
+       "name": "이천시",
+       "stores": 459
+      },
+      {
+       "name": "수원시 영통구",
+       "stores": 377
+      },
+      {
+       "name": "오산시",
+       "stores": 372
+      },
+      {
+       "name": "부천시",
+       "stores": 351
+      },
+      {
+       "name": "성남시 분당구",
+       "stores": 343
+      },
+      {
+       "name": "파주시",
+       "stores": 285
+      },
+      {
+       "name": "안성시",
+       "stores": 279
+      },
+      {
+       "name": "안산시 상록구",
+       "stores": 252
+      },
+      {
+       "name": "하남시",
+       "stores": 250
+      },
+      {
+       "name": "여주시",
+       "stores": 202
+      },
+      {
+       "name": "동두천시",
+       "stores": 201
+      },
+      {
+       "name": "수원시 권선구",
+       "stores": 201
+      },
+      {
+       "name": "양평군",
+       "stores": 189
+      },
+      {
+       "name": "남양주시",
+       "stores": 178
+      },
+      {
+       "name": "평택시",
+       "stores": 165
+      },
+      {
+       "name": "발안만세시장(구",
+       "stores": 163
+      },
+      {
+       "name": "김포시",
+       "stores": 160
+      },
+      {
+       "name": "고양시 덕양구",
+       "stores": 147
+      },
+      {
+       "name": "가평군",
+       "stores": 101
+      },
+      {
+       "name": "일산시장(구",
+       "stores": 95
+      },
+      {
+       "name": "송탄관광특구",
+       "stores": 85
+      },
+      {
+       "name": "화성시",
+       "stores": 79
+      },
+      {
+       "name": "광주시",
+       "stores": 73
+      },
+      {
+       "name": "의왕시",
+       "stores": 72
+      },
+      {
+       "name": "화성시 만세구",
+       "stores": 62
+      },
+      {
+       "name": "능곡시장(구",
+       "stores": 60
+      },
+      {
+       "name": "성남남한산성시장(구",
+       "stores": 45
+      },
+      {
+       "name": "사기막골도자기시장(구",
+       "stores": 44
+      },
+      {
+       "name": "덕이동메인타운상점가(구",
+       "stores": 37
+      },
+      {
+       "name": "시흥시",
+       "stores": 30
+      },
+      {
+       "name": "영통입구",
+       "stores": 28
+      },
+      {
+       "name": "신천동문화의거리상점가(구",
+       "stores": 18
+      },
+      {
+       "name": "대화역5번출구",
+       "stores": 18
+      }
+     ],
+     "bytes": 1825171
+    },
+    {
+     "code": "42",
+     "name": "강원특별자치도",
+     "stores": 7834,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 3461
+      },
+      {
+       "name": "춘천시",
+       "stores": 1179
+      },
+      {
+       "name": "속초시",
+       "stores": 789
+      },
+      {
+       "name": "강릉시",
+       "stores": 652
+      },
+      {
+       "name": "태백시",
+       "stores": 307
+      },
+      {
+       "name": "양양군",
+       "stores": 264
+      },
+      {
+       "name": "홍천군",
+       "stores": 221
+      },
+      {
+       "name": "동쪽바다중앙시장(구",
+       "stores": 170
+      },
+      {
+       "name": "삼척시",
+       "stores": 160
+      },
+      {
+       "name": "영월군",
+       "stores": 141
+      },
+      {
+       "name": "정선군",
+       "stores": 132
+      },
+      {
+       "name": "횡성군",
+       "stores": 111
+      },
+      {
+       "name": "인제군",
+       "stores": 94
+      },
+      {
+       "name": "평창군",
+       "stores": 49
+      },
+      {
+       "name": "고성군",
+       "stores": 38
+      },
+      {
+       "name": "철원군",
+       "stores": 29
+      },
+      {
+       "name": "양구군",
+       "stores": 25
+      },
+      {
+       "name": "동해시",
+       "stores": 12
+      }
+     ],
+     "bytes": 335018
+    },
+    {
+     "code": "43",
+     "name": "충청북도",
+     "stores": 5373,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 1893
+      },
+      {
+       "name": "청주시 상당구",
+       "stores": 893
+      },
+      {
+       "name": "충주시",
+       "stores": 667
+      },
+      {
+       "name": "제천시",
+       "stores": 432
+      },
+      {
+       "name": "음성군",
+       "stores": 188
+      },
+      {
+       "name": "영동군",
+       "stores": 173
+      },
+      {
+       "name": "청주시 청원구",
+       "stores": 164
+      },
+      {
+       "name": "단양군",
+       "stores": 158
+      },
+      {
+       "name": "진천군",
+       "stores": 143
+      },
+      {
+       "name": "증평군",
+       "stores": 134
+      },
+      {
+       "name": "보은군",
+       "stores": 113
+      },
+      {
+       "name": "괴산군",
+       "stores": 101
+      },
+      {
+       "name": "옥천군",
+       "stores": 80
+      },
+      {
+       "name": "청천시장(구",
+       "stores": 67
+      },
+      {
+       "name": "하복대시장(구",
+       "stores": 37
+      },
+      {
+       "name": "옹달샘시장(구",
+       "stores": 33
+      },
+      {
+       "name": "청주직지시장(구",
+       "stores": 28
+      },
+      {
+       "name": "청주시 서원구",
+       "stores": 19
+      },
+      {
+       "name": "중앙어울림시장(구",
+       "stores": 15
+      },
+      {
+       "name": "청주시 흥덕구",
+       "stores": 13
+      },
+      {
+       "name": "삼성시장(구",
+       "stores": 13
+      },
+      {
+       "name": "연풍시장(구",
+       "stores": 9
+      }
+     ],
+     "bytes": 222768
+    },
+    {
+     "code": "44",
+     "name": "충청남도",
+     "stores": 8932,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 4246
+      },
+      {
+       "name": "계룡시",
+       "stores": 669
+      },
+      {
+       "name": "천안시 서북구",
+       "stores": 525
+      },
+      {
+       "name": "서산시",
+       "stores": 506
+      },
+      {
+       "name": "금산군",
+       "stores": 464
+      },
+      {
+       "name": "서천군",
+       "stores": 445
+      },
+      {
+       "name": "아산시",
+       "stores": 382
+      },
+      {
+       "name": "당진시",
+       "stores": 329
+      },
+      {
+       "name": "홍성군",
+       "stores": 272
+      },
+      {
+       "name": "부여군",
+       "stores": 257
+      },
+      {
+       "name": "태안군",
+       "stores": 215
+      },
+      {
+       "name": "한들물빛도시",
+       "stores": 189
+      },
+      {
+       "name": "예산군",
+       "stores": 153
+      },
+      {
+       "name": "보령시",
+       "stores": 114
+      },
+      {
+       "name": "청양군",
+       "stores": 64
+      },
+      {
+       "name": "성정시장(구",
+       "stores": 57
+      },
+      {
+       "name": "천안역전시장(구",
+       "stores": 45
+      }
+     ],
+     "bytes": 390432
+    },
+    {
+     "code": "45",
+     "name": "전북특별자치도",
+     "stores": 10463,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 9932
+      },
+      {
+       "name": "전주신중앙시장(구",
+       "stores": 168
+      },
+      {
+       "name": "익산장(구",
+       "stores": 139
+      },
+      {
+       "name": "하가지구",
+       "stores": 105
+      },
+      {
+       "name": "남원시",
+       "stores": 41
+      },
+      {
+       "name": "삼봉지구",
+       "stores": 30
+      },
+      {
+       "name": "군산시",
+       "stores": 27
+      },
+      {
+       "name": "전주전자상가(구",
+       "stores": 14
+      },
+      {
+       "name": "정읍연지시장(구",
+       "stores": 7
+      }
+     ],
+     "bytes": 467464
+    },
+    {
+     "code": "46",
+     "name": "전남·광주",
+     "stores": 28079,
+     "areas": [
+      {
+       "name": "통합특별시",
+       "stores": 22447
+      },
+      {
+       "name": "순천시",
+       "stores": 810
+      },
+      {
+       "name": "목포시",
+       "stores": 753
+      },
+      {
+       "name": "담양군",
+       "stores": 434
+      },
+      {
+       "name": "해남군",
+       "stores": 381
+      },
+      {
+       "name": "여수시",
+       "stores": 340
+      },
+      {
+       "name": "강진군",
+       "stores": 330
+      },
+      {
+       "name": "장흥군",
+       "stores": 283
+      },
+      {
+       "name": "장성군",
+       "stores": 282
+      },
+      {
+       "name": "광양시",
+       "stores": 227
+      },
+      {
+       "name": "통합특별시 첨단지구",
+       "stores": 226
+      },
+      {
+       "name": "화순군",
+       "stores": 175
+      },
+      {
+       "name": "곡성군",
+       "stores": 165
+      },
+      {
+       "name": "나주시",
+       "stores": 147
+      },
+      {
+       "name": "무안군",
+       "stores": 138
+      },
+      {
+       "name": "영광군",
+       "stores": 124
+      },
+      {
+       "name": "함평군",
+       "stores": 116
+      },
+      {
+       "name": "통합특별시 효천2지구",
+       "stores": 114
+      },
+      {
+       "name": "진도군",
+       "stores": 110
+      },
+      {
+       "name": "보성군",
+       "stores": 85
+      },
+      {
+       "name": "고흥군",
+       "stores": 79
+      },
+      {
+       "name": "구례군",
+       "stores": 64
+      },
+      {
+       "name": "통합특별시 용산지구",
+       "stores": 53
+      },
+      {
+       "name": "완도군",
+       "stores": 52
+      },
+      {
+       "name": "통합특별시 첨단2지구",
+       "stores": 48
+      },
+      {
+       "name": "통합특별시 하남3지구",
+       "stores": 41
+      },
+      {
+       "name": "영암군",
+       "stores": 33
+      },
+      {
+       "name": "통합특별시 선교지구",
+       "stores": 18
+      },
+      {
+       "name": "통합특별시 대덕읍전통시장(구",
+       "stores": 4
+      }
+     ],
+     "bytes": 1533216
+    },
+    {
+     "code": "47",
+     "name": "경상북도",
+     "stores": 10685,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 3930
+      },
+      {
+       "name": "안동시",
+       "stores": 823
+      },
+      {
+       "name": "경주시",
+       "stores": 792
+      },
+      {
+       "name": "구미시",
+       "stores": 746
+      },
+      {
+       "name": "포항시 북구",
+       "stores": 578
+      },
+      {
+       "name": "포항시 남구",
+       "stores": 462
+      },
+      {
+       "name": "경산시",
+       "stores": 435
+      },
+      {
+       "name": "문경시",
+       "stores": 425
+      },
+      {
+       "name": "영주시",
+       "stores": 364
+      },
+      {
+       "name": "상주시",
+       "stores": 357
+      },
+      {
+       "name": "김천시",
+       "stores": 281
+      },
+      {
+       "name": "칠곡군",
+       "stores": 214
+      },
+      {
+       "name": "고령군",
+       "stores": 183
+      },
+      {
+       "name": "예천군",
+       "stores": 127
+      },
+      {
+       "name": "봉화군",
+       "stores": 119
+      },
+      {
+       "name": "울진군",
+       "stores": 117
+      },
+      {
+       "name": "의성군",
+       "stores": 110
+      },
+      {
+       "name": "성주군",
+       "stores": 95
+      },
+      {
+       "name": "영해만세시장(구",
+       "stores": 92
+      },
+      {
+       "name": "영일대북부시장(구",
+       "stores": 78
+      },
+      {
+       "name": "선산봉황시장(구",
+       "stores": 75
+      },
+      {
+       "name": "청도군",
+       "stores": 71
+      },
+      {
+       "name": "억지춘향시장(구",
+       "stores": 63
+      },
+      {
+       "name": "영덕군",
+       "stores": 62
+      },
+      {
+       "name": "영천시",
+       "stores": 46
+      },
+      {
+       "name": "영양군",
+       "stores": 31
+      },
+      {
+       "name": "청송군",
+       "stores": 9
+      }
+     ],
+     "bytes": 477508
+    },
+    {
+     "code": "48",
+     "name": "경상남도",
+     "stores": 10229,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 6018
+      },
+      {
+       "name": "창원시 성산구",
+       "stores": 833
+      },
+      {
+       "name": "통영시",
+       "stores": 686
+      },
+      {
+       "name": "거제시",
+       "stores": 547
+      },
+      {
+       "name": "김해시",
+       "stores": 304
+      },
+      {
+       "name": "양산시",
+       "stores": 267
+      },
+      {
+       "name": "밀양시",
+       "stores": 255
+      },
+      {
+       "name": "고성군",
+       "stores": 244
+      },
+      {
+       "name": "남해군",
+       "stores": 241
+      },
+      {
+       "name": "진주시",
+       "stores": 222
+      },
+      {
+       "name": "거창군",
+       "stores": 195
+      },
+      {
+       "name": "함양군",
+       "stores": 122
+      },
+      {
+       "name": "하동군",
+       "stores": 92
+      },
+      {
+       "name": "합천군",
+       "stores": 48
+      },
+      {
+       "name": "의령군",
+       "stores": 46
+      },
+      {
+       "name": "함안군",
+       "stores": 38
+      },
+      {
+       "name": "창녕군",
+       "stores": 38
+      },
+      {
+       "name": "산청군",
+       "stores": 33
+      }
+     ],
+     "bytes": 428117
+    },
+    {
+     "code": "50",
+     "name": "제주특별자치도",
+     "stores": 3366,
+     "areas": [
+      {
+       "name": "제주시",
+       "stores": 1951
+      },
+      {
+       "name": "서귀포시",
+       "stores": 803
+      },
+      {
+       "name": "기타",
+       "stores": 612
+      }
+     ],
+     "bytes": 126112
+    }
+   ],
+   "_problems": []
+  },
+  {
+   "id": "goodprice",
+   "payment_code": "GOOD_PRICE",
+   "name": "착한가격업소",
+   "short": "착한",
+   "description": "행정안전부·지자체 지정 착한가격업소 (전국)",
+   "source": "행정안전부 착한가격업소 등록현황 (공공데이터 15172358)",
+   "license": "공공데이터 출처표시",
+   "refresh_days": 90,
+   "version": "20261208.48ddcb95",
+   "store_count": 13023,
+   "bytes": 983470,
+   "packs": [
+    {
+     "id": "goodprice-11",
+     "region_code": "11",
+     "region_name": "서울특별시",
+     "path": "packs/goodprice/11.sqlite.gz",
+     "bytes": 182644,
+     "sha256": "e56720ef54f13b9c4ae476b87e196acf8c7ecb479a2c2d0ff8a90881affffb69",
+     "stores": 2426,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-26",
+     "region_code": "26",
+     "region_name": "부산광역시",
+     "path": "packs/goodprice/26.sqlite.gz",
+     "bytes": 78056,
+     "sha256": "b1e06d4276af6a2ef52d6ad1af9ffc7530d6331fd831bf8c3b980e100a66a9c3",
+     "stores": 1076,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-27",
+     "region_code": "27",
+     "region_name": "대구광역시",
+     "path": "packs/goodprice/27.sqlite.gz",
+     "bytes": 21508,
+     "sha256": "6cdf3aebe02c364b2c319969a0679a05d69ba7b0f26e30cd08581a13247efab8",
+     "stores": 279,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-28",
+     "region_code": "28",
+     "region_name": "인천광역시",
+     "path": "packs/goodprice/28.sqlite.gz",
+     "bytes": 103620,
+     "sha256": "b9a970fa15a78d373ecd5632b85d99c9b623f0ce958e0fd3ccc9f51928034e53",
+     "stores": 1461,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-30",
+     "region_code": "30",
+     "region_name": "대전광역시",
+     "path": "packs/goodprice/30.sqlite.gz",
+     "bytes": 10819,
+     "sha256": "4e6ea40a0f21ea89796497832413a963d6af9f2dd771011b18f54a1bb4c77153",
+     "stores": 132,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-31",
+     "region_code": "31",
+     "region_name": "울산광역시",
+     "path": "packs/goodprice/31.sqlite.gz",
+     "bytes": 13429,
+     "sha256": "3cd00e755a79630208dfe0a4cc0fe9f50663b4767fd2c4ddadef840120e7dbc9",
+     "stores": 177,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-36",
+     "region_code": "36",
+     "region_name": "세종특별자치시",
+     "path": "packs/goodprice/36.sqlite.gz",
+     "bytes": 5027,
+     "sha256": "b35f70aff9906192df5d96f0b792ee9a1dd9b2c42a074e2aaf5b21f9cf9a6dda",
+     "stores": 48,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-41",
+     "region_code": "41",
+     "region_name": "경기도",
+     "path": "packs/goodprice/41.sqlite.gz",
+     "bytes": 164184,
+     "sha256": "fa49cd83955079e6038d30ef1338da7fdf44186c4d0a80e51f191ecca4a60b54",
+     "stores": 2020,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-42",
+     "region_code": "42",
+     "region_name": "강원특별자치도",
+     "path": "packs/goodprice/42.sqlite.gz",
+     "bytes": 54583,
+     "sha256": "62dc774b6b9edbe4ca83c1cc79a255c56cea2e07f9b42b01159bdebd184a9e6c",
+     "stores": 747,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-43",
+     "region_code": "43",
+     "region_name": "충청북도",
+     "path": "packs/goodprice/43.sqlite.gz",
+     "bytes": 38282,
+     "sha256": "46020c88128c55a4995f02480f85f910bbe68cfbfd57d3cd02f51cfa6b813a76",
+     "stores": 501,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-44",
+     "region_code": "44",
+     "region_name": "충청남도",
+     "path": "packs/goodprice/44.sqlite.gz",
+     "bytes": 43672,
+     "sha256": "fc23b644d44e062389f7b35e49e82bff77b9c47f750332e2644541adf12d2b3f",
+     "stores": 588,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-45",
+     "region_code": "45",
+     "region_name": "전북특별자치도",
+     "path": "packs/goodprice/45.sqlite.gz",
+     "bytes": 39336,
+     "sha256": "f2d3ca7b0fcfe3c3b45bb78a7950c941b410d8089725a002281b7ae00308405d",
+     "stores": 530,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-46",
+     "region_code": "46",
+     "region_name": "전남·광주",
+     "path": "packs/goodprice/46.sqlite.gz",
+     "bytes": 68175,
+     "sha256": "e940abd59fc58b4249e7fff789ddaa7f0c6905e21394b8a9b03b7745e2e04b3a",
+     "stores": 930,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-47",
+     "region_code": "47",
+     "region_name": "경상북도",
+     "path": "packs/goodprice/47.sqlite.gz",
+     "bytes": 57235,
+     "sha256": "b744f800aa3c6b72f1887e740295615799545bfab2bc0dbbca15b8b083349b24",
+     "stores": 789,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-48",
+     "region_code": "48",
+     "region_name": "경상남도",
+     "path": "packs/goodprice/48.sqlite.gz",
+     "bytes": 68679,
+     "sha256": "0393ae8c3ecd80b90131f9d73555064ca77c4650fc21c09e38bc3aae5741e881",
+     "stores": 887,
+     "version": "20261208.48ddcb95"
+    },
+    {
+     "id": "goodprice-50",
+     "region_code": "50",
+     "region_name": "제주특별자치도",
+     "path": "packs/goodprice/50.sqlite.gz",
+     "bytes": 34221,
+     "sha256": "057c17e1d5aac690ec2d6d10653fac73bef109fc85b7461a157c19f70d36aa28",
+     "stores": 432,
+     "version": "20261208.48ddcb95"
+    }
+   ],
+   "regions": [
+    {
+     "code": "11",
+     "name": "서울특별시",
+     "stores": 2426,
+     "areas": [
+      {
+       "name": "중구",
+       "stores": 284
+      },
+      {
+       "name": "관악구",
+       "stores": 173
+      },
+      {
+       "name": "동작구",
+       "stores": 166
+      },
+      {
+       "name": "강서구",
+       "stores": 137
+      },
+      {
+       "name": "구로구",
+       "stores": 122
+      },
+      {
+       "name": "서대문구",
+       "stores": 115
+      },
+      {
+       "name": "영등포구",
+       "stores": 106
+      },
+      {
+       "name": "강남구",
+       "stores": 104
+      },
+      {
+       "name": "동대문구",
+       "stores": 99
+      },
+      {
+       "name": "송파구",
+       "stores": 92
+      },
+      {
+       "name": "광진구",
+       "stores": 86
+      },
+      {
+       "name": "종로구",
+       "stores": 86
+      },
+      {
+       "name": "금천구",
+       "stores": 81
+      },
+      {
+       "name": "은평구",
+       "stores": 79
+      },
+      {
+       "name": "도봉구",
+       "stores": 79
+      },
+      {
+       "name": "중랑구",
+       "stores": 78
+      },
+      {
+       "name": "마포구",
+       "stores": 78
+      },
+      {
+       "name": "용산구",
+       "stores": 77
+      },
+      {
+       "name": "성북구",
+       "stores": 72
+      },
+      {
+       "name": "노원구",
+       "stores": 62
+      },
+      {
+       "name": "강동구",
+       "stores": 55
+      },
+      {
+       "name": "성동구",
+       "stores": 54
+      },
+      {
+       "name": "양천구",
+       "stores": 53
+      },
+      {
+       "name": "강북구",
+       "stores": 44
+      },
+      {
+       "name": "서초구",
+       "stores": 42
+      },
+      {
+       "name": "군위군",
+       "stores": 1
+      },
+      {
+       "name": "춘천시",
+       "stores": 1
+      }
+     ],
+     "bytes": 182644
+    },
+    {
+     "code": "26",
+     "name": "부산광역시",
+     "stores": 1076,
+     "areas": [
+      {
+       "name": "동래구",
+       "stores": 142
+      },
+      {
+       "name": "연제구",
+       "stores": 130
+      },
+      {
+       "name": "부산진구",
+       "stores": 119
+      },
+      {
+       "name": "영도구",
+       "stores": 105
+      },
+      {
+       "name": "사상구",
+       "stores": 85
+      },
+      {
+       "name": "금정구",
+       "stores": 82
+      },
+      {
+       "name": "북구",
+       "stores": 82
+      },
+      {
+       "name": "수영구",
+       "stores": 77
+      },
+      {
+       "name": "남구",
+       "stores": 77
+      },
+      {
+       "name": "기장군",
+       "stores": 75
+      },
+      {
+       "name": "사하구",
+       "stores": 61
+      },
+      {
+       "name": "해운대구",
+       "stores": 38
+      },
+      {
+       "name": "기타",
+       "stores": 1
+      },
+      {
+       "name": "강릉시",
+       "stores": 1
+      },
+      {
+       "name": "정읍시",
+       "stores": 1
+      }
+     ],
+     "bytes": 78056
+    },
+    {
+     "code": "27",
+     "name": "대구광역시",
+     "stores": 279,
+     "areas": [
+      {
+       "name": "수성구",
+       "stores": 84
+      },
+      {
+       "name": "북구",
+       "stores": 62
+      },
+      {
+       "name": "달성군",
+       "stores": 59
+      },
+      {
+       "name": "남구",
+       "stores": 45
+      },
+      {
+       "name": "군위군",
+       "stores": 29
+      }
+     ],
+     "bytes": 21508
+    },
+    {
+     "code": "28",
+     "name": "인천광역시",
+     "stores": 1461,
+     "areas": [
+      {
+       "name": "서구",
+       "stores": 381
+      },
+      {
+       "name": "동구",
+       "stores": 255
+      },
+      {
+       "name": "달서구",
+       "stores": 145
+      },
+      {
+       "name": "남동구",
+       "stores": 93
+      },
+      {
+       "name": "부평구",
+       "stores": 80
+      },
+      {
+       "name": "서해구",
+       "stores": 74
+      },
+      {
+       "name": "제물포구",
+       "stores": 73
+      },
+      {
+       "name": "미추홀구",
+       "stores": 70
+      },
+      {
+       "name": "통합특별시 서구",
+       "stores": 68
+      },
+      {
+       "name": "통합특별시 동구",
+       "stores": 57
+      },
+      {
+       "name": "계양구",
+       "stores": 57
+      },
+      {
+       "name": "연수구",
+       "stores": 50
+      },
+      {
+       "name": "강화군",
+       "stores": 26
+      },
+      {
+       "name": "검단구",
+       "stores": 13
+      },
+      {
+       "name": "영종구",
+       "stores": 13
+      },
+      {
+       "name": "옹진군",
+       "stores": 5
+      },
+      {
+       "name": "기타",
+       "stores": 1
+      }
+     ],
+     "bytes": 103620
+    },
+    {
+     "code": "30",
+     "name": "대전광역시",
+     "stores": 132,
+     "areas": [
+      {
+       "name": "유성구",
+       "stores": 67
+      },
+      {
+       "name": "대덕구",
+       "stores": 65
+      }
+     ],
+     "bytes": 10819
+    },
+    {
+     "code": "31",
+     "name": "울산광역시",
+     "stores": 177,
+     "areas": [
+      {
+       "name": "남구",
+       "stores": 82
+      },
+      {
+       "name": "울주군",
+       "stores": 56
+      },
+      {
+       "name": "북구",
+       "stores": 39
+      }
+     ],
+     "bytes": 13429
+    },
+    {
+     "code": "36",
+     "name": "세종특별자치시",
+     "stores": 48,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 48
+      }
+     ],
+     "bytes": 5027
+    },
+    {
+     "code": "41",
+     "name": "경기도",
+     "stores": 2020,
+     "areas": [
+      {
+       "name": "화성시",
+       "stores": 102
+      },
+      {
+       "name": "구리시",
+       "stores": 98
+      },
+      {
+       "name": "의정부시",
+       "stores": 85
+      },
+      {
+       "name": "김포시",
+       "stores": 83
+      },
+      {
+       "name": "파주시",
+       "stores": 82
+      },
+      {
+       "name": "평택시",
+       "stores": 76
+      },
+      {
+       "name": "남양주시",
+       "stores": 72
+      },
+      {
+       "name": "양평군",
+       "stores": 68
+      },
+      {
+       "name": "시흥시",
+       "stores": 68
+      },
+      {
+       "name": "용인시 처인구",
+       "stores": 62
+      },
+      {
+       "name": "안산시 상록구",
+       "stores": 59
+      },
+      {
+       "name": "수원시 팔달구",
+       "stores": 56
+      },
+      {
+       "name": "성남시 수정구",
+       "stores": 55
+      },
+      {
+       "name": "안산시 단원구",
+       "stores": 54
+      },
+      {
+       "name": "광명시",
+       "stores": 53
+      },
+      {
+       "name": "수원시 장안구",
+       "stores": 49
+      },
+      {
+       "name": "수원시 영통구",
+       "stores": 46
+      },
+      {
+       "name": "고양시 덕양구",
+       "stores": 44
+      },
+      {
+       "name": "포천시",
+       "stores": 43
+      },
+      {
+       "name": "광주시",
+       "stores": 42
+      },
+      {
+       "name": "안양시 만안구",
+       "stores": 41
+      },
+      {
+       "name": "성남시 분당구",
+       "stores": 40
+      },
+      {
+       "name": "양주시",
+       "stores": 40
+      },
+      {
+       "name": "이천시",
+       "stores": 40
+      },
+      {
+       "name": "부천시 원미구",
+       "stores": 38
+      },
+      {
+       "name": "군포시",
+       "stores": 38
+      },
+      {
+       "name": "안성시",
+       "stores": 37
+      },
+      {
+       "name": "용인시 기흥구",
+       "stores": 35
+      },
+      {
+       "name": "오산시",
+       "stores": 35
+      },
+      {
+       "name": "안양시 동안구",
+       "stores": 34
+      },
+      {
+       "name": "성남시 중원구",
+       "stores": 32
+      },
+      {
+       "name": "수원시 권선구",
+       "stores": 31
+      },
+      {
+       "name": "고양시 일산동구",
+       "stores": 28
+      },
+      {
+       "name": "가평군",
+       "stores": 28
+      },
+      {
+       "name": "고양시 일산서구",
+       "stores": 24
+      },
+      {
+       "name": "동두천시",
+       "stores": 24
+      },
+      {
+       "name": "과천시",
+       "stores": 23
+      },
+      {
+       "name": "하남시",
+       "stores": 22
+      },
+      {
+       "name": "연천군",
+       "stores": 22
+      },
+      {
+       "name": "여주시",
+       "stores": 21
+      },
+      {
+       "name": "용인시 수지구",
+       "stores": 19
+      },
+      {
+       "name": "의왕시",
+       "stores": 16
+      },
+      {
+       "name": "부천시 소사구",
+       "stores": 14
+      },
+      {
+       "name": "부천시 오정구",
+       "stores": 11
+      },
+      {
+       "name": "화성시 만세구",
+       "stores": 8
+      },
+      {
+       "name": "화성시 병점구",
+       "stores": 6
+      },
+      {
+       "name": "성남시",
+       "stores": 5
+      },
+      {
+       "name": "화성시 동탄구",
+       "stores": 4
+      },
+      {
+       "name": "화성시 효행구",
+       "stores": 2
+      },
+      {
+       "name": "기타",
+       "stores": 2
+      },
+      {
+       "name": "안양시",
+       "stores": 1
+      },
+      {
+       "name": "용인시",
+       "stores": 1
+      },
+      {
+       "name": "전주시 완산구",
+       "stores": 1
+      }
+     ],
+     "bytes": 164184
+    },
+    {
+     "code": "42",
+     "name": "강원특별자치도",
+     "stores": 747,
+     "areas": [
+      {
+       "name": "원주시",
+       "stores": 118
+      },
+      {
+       "name": "춘천시",
+       "stores": 114
+      },
+      {
+       "name": "강릉시",
+       "stores": 86
+      },
+      {
+       "name": "동해시",
+       "stores": 60
+      },
+      {
+       "name": "속초시",
+       "stores": 58
+      },
+      {
+       "name": "영월군",
+       "stores": 37
+      },
+      {
+       "name": "삼척시",
+       "stores": 36
+      },
+      {
+       "name": "정선군",
+       "stores": 34
+      },
+      {
+       "name": "고성군",
+       "stores": 27
+      },
+      {
+       "name": "홍천군",
+       "stores": 27
+      },
+      {
+       "name": "횡성군",
+       "stores": 26
+      },
+      {
+       "name": "철원군",
+       "stores": 22
+      },
+      {
+       "name": "인제군",
+       "stores": 20
+      },
+      {
+       "name": "태백시",
+       "stores": 20
+      },
+      {
+       "name": "양구군",
+       "stores": 19
+      },
+      {
+       "name": "평창군",
+       "stores": 18
+      },
+      {
+       "name": "화천군",
+       "stores": 13
+      },
+      {
+       "name": "양양군",
+       "stores": 12
+      }
+     ],
+     "bytes": 54583
+    },
+    {
+     "code": "43",
+     "name": "충청북도",
+     "stores": 501,
+     "areas": [
+      {
+       "name": "청주시 상당구",
+       "stores": 57
+      },
+      {
+       "name": "충주시",
+       "stores": 55
+      },
+      {
+       "name": "제천시",
+       "stores": 50
+      },
+      {
+       "name": "청주시 청원구",
+       "stores": 43
+      },
+      {
+       "name": "청주시 흥덕구",
+       "stores": 43
+      },
+      {
+       "name": "청주시 서원구",
+       "stores": 43
+      },
+      {
+       "name": "옥천군",
+       "stores": 40
+      },
+      {
+       "name": "진천군",
+       "stores": 36
+      },
+      {
+       "name": "음성군",
+       "stores": 31
+      },
+      {
+       "name": "괴산군",
+       "stores": 25
+      },
+      {
+       "name": "보은군",
+       "stores": 22
+      },
+      {
+       "name": "단양군",
+       "stores": 21
+      },
+      {
+       "name": "영동군",
+       "stores": 20
+      },
+      {
+       "name": "증평군",
+       "stores": 15
+      }
+     ],
+     "bytes": 38282
+    },
+    {
+     "code": "44",
+     "name": "충청남도",
+     "stores": 588,
+     "areas": [
+      {
+       "name": "천안시 서북구",
+       "stores": 80
+      },
+      {
+       "name": "천안시 동남구",
+       "stores": 78
+      },
+      {
+       "name": "아산시",
+       "stores": 67
+      },
+      {
+       "name": "홍성군",
+       "stores": 45
+      },
+      {
+       "name": "당진시",
+       "stores": 45
+      },
+      {
+       "name": "서산시",
+       "stores": 42
+      },
+      {
+       "name": "공주시",
+       "stores": 40
+      },
+      {
+       "name": "태안군",
+       "stores": 36
+      },
+      {
+       "name": "논산시",
+       "stores": 36
+      },
+      {
+       "name": "예산군",
+       "stores": 27
+      },
+      {
+       "name": "보령시",
+       "stores": 20
+      },
+      {
+       "name": "계룡시",
+       "stores": 19
+      },
+      {
+       "name": "서천군",
+       "stores": 18
+      },
+      {
+       "name": "부여군",
+       "stores": 15
+      },
+      {
+       "name": "청양군",
+       "stores": 10
+      },
+      {
+       "name": "금산군",
+       "stores": 10
+      }
+     ],
+     "bytes": 43672
+    },
+    {
+     "code": "45",
+     "name": "전북특별자치도",
+     "stores": 530,
+     "areas": [
+      {
+       "name": "부안군",
+       "stores": 67
+      },
+      {
+       "name": "군산시",
+       "stores": 62
+      },
+      {
+       "name": "고창군",
+       "stores": 51
+      },
+      {
+       "name": "김제시",
+       "stores": 40
+      },
+      {
+       "name": "전주시 완산구",
+       "stores": 40
+      },
+      {
+       "name": "익산시",
+       "stores": 39
+      },
+      {
+       "name": "정읍시",
+       "stores": 36
+      },
+      {
+       "name": "무주군",
+       "stores": 36
+      },
+      {
+       "name": "남원시",
+       "stores": 36
+      },
+      {
+       "name": "완주군",
+       "stores": 27
+      },
+      {
+       "name": "장수군",
+       "stores": 26
+      },
+      {
+       "name": "전주시 덕진구",
+       "stores": 19
+      },
+      {
+       "name": "순창군",
+       "stores": 18
+      },
+      {
+       "name": "진안군",
+       "stores": 17
+      },
+      {
+       "name": "임실군",
+       "stores": 16
+      }
+     ],
+     "bytes": 39336
+    },
+    {
+     "code": "46",
+     "name": "전남·광주",
+     "stores": 930,
+     "areas": [
+      {
+       "name": "통합특별시",
+       "stores": 669
+      },
+      {
+       "name": "통합특별시 북구",
+       "stores": 113
+      },
+      {
+       "name": "통합특별시 광산구",
+       "stores": 84
+      },
+      {
+       "name": "통합특별시 남구",
+       "stores": 64
+      }
+     ],
+     "bytes": 68175
+    },
+    {
+     "code": "47",
+     "name": "경상북도",
+     "stores": 789,
+     "areas": [
+      {
+       "name": "포항시 남구",
+       "stores": 140
+      },
+      {
+       "name": "포항시 북구",
+       "stores": 136
+      },
+      {
+       "name": "영주시",
+       "stores": 62
+      },
+      {
+       "name": "구미시",
+       "stores": 48
+      },
+      {
+       "name": "경주시",
+       "stores": 46
+      },
+      {
+       "name": "안동시",
+       "stores": 42
+      },
+      {
+       "name": "경산시",
+       "stores": 40
+      },
+      {
+       "name": "의성군",
+       "stores": 34
+      },
+      {
+       "name": "성주군",
+       "stores": 33
+      },
+      {
+       "name": "김천시",
+       "stores": 32
+      },
+      {
+       "name": "영천시",
+       "stores": 28
+      },
+      {
+       "name": "봉화군",
+       "stores": 24
+      },
+      {
+       "name": "상주시",
+       "stores": 23
+      },
+      {
+       "name": "칠곡군",
+       "stores": 21
+      },
+      {
+       "name": "문경시",
+       "stores": 19
+      },
+      {
+       "name": "울릉군",
+       "stores": 17
+      },
+      {
+       "name": "영덕군",
+       "stores": 10
+      },
+      {
+       "name": "예천군",
+       "stores": 9
+      },
+      {
+       "name": "울진군",
+       "stores": 7
+      },
+      {
+       "name": "고령군",
+       "stores": 7
+      },
+      {
+       "name": "청도군",
+       "stores": 4
+      },
+      {
+       "name": "영양군",
+       "stores": 4
+      },
+      {
+       "name": "청송군",
+       "stores": 2
+      },
+      {
+       "name": "기타",
+       "stores": 1
+      }
+     ],
+     "bytes": 57235
+    },
+    {
+     "code": "48",
+     "name": "경상남도",
+     "stores": 887,
+     "areas": [
+      {
+       "name": "김해시",
+       "stores": 129
+      },
+      {
+       "name": "진주시",
+       "stores": 75
+      },
+      {
+       "name": "양산시",
+       "stores": 68
+      },
+      {
+       "name": "통영시",
+       "stores": 61
+      },
+      {
+       "name": "밀양시",
+       "stores": 59
+      },
+      {
+       "name": "거제시",
+       "stores": 53
+      },
+      {
+       "name": "창원시 진해구",
+       "stores": 49
+      },
+      {
+       "name": "합천군",
+       "stores": 47
+      },
+      {
+       "name": "사천시",
+       "stores": 40
+      },
+      {
+       "name": "창원시 마산회원구",
+       "stores": 38
+      },
+      {
+       "name": "창원시 마산합포구",
+       "stores": 35
+      },
+      {
+       "name": "창원시 성산구",
+       "stores": 33
+      },
+      {
+       "name": "남해군",
+       "stores": 25
+      },
+      {
+       "name": "창녕군",
+       "stores": 24
+      },
+      {
+       "name": "창원시 의창구",
+       "stores": 22
+      },
+      {
+       "name": "거창군",
+       "stores": 22
+      },
+      {
+       "name": "함양군",
+       "stores": 21
+      },
+      {
+       "name": "고성군",
+       "stores": 20
+      },
+      {
+       "name": "의령군",
+       "stores": 19
+      },
+      {
+       "name": "하동군",
+       "stores": 17
+      },
+      {
+       "name": "함안군",
+       "stores": 17
+      },
+      {
+       "name": "산청군",
+       "stores": 13
+      }
+     ],
+     "bytes": 68679
+    },
+    {
+     "code": "50",
+     "name": "제주특별자치도",
+     "stores": 432,
+     "areas": [
+      {
+       "name": "제주시",
+       "stores": 309
+      },
+      {
+       "name": "서귀포시",
+       "stores": 122
+      },
+      {
+       "name": "기타",
+       "stores": 1
+      }
+     ],
+     "bytes": 34221
+    }
+   ],
+   "_problems": []
+  },
+  {
+   "id": "baeknyeon",
+   "payment_code": "BAEKNYEON",
+   "name": "백년가게",
+   "short": "백년",
+   "description": "소상공인시장진흥공단 지정 백년가게 (전국)",
+   "source": "소상공인시장진흥공단 전국 백년가게 지정리스트 (공공데이터 15132695)",
+   "license": "이용허락범위 제한 없음",
+   "refresh_days": 365,
+   "version": "20261208.d34efde8",
+   "store_count": 1511,
+   "bytes": 148906,
+   "packs": [
+    {
+     "id": "baeknyeon-11",
+     "region_code": "11",
+     "region_name": "서울특별시",
+     "path": "packs/baeknyeon/11.sqlite.gz",
+     "bytes": 18319,
+     "sha256": "c230f21c74c76109c1df3de6b5e76557e2c4caf7450de2d48e52d6fc2637af71",
+     "stores": 185,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-26",
+     "region_code": "26",
+     "region_name": "부산광역시",
+     "path": "packs/baeknyeon/26.sqlite.gz",
+     "bytes": 9034,
+     "sha256": "08aa292f1012245437048ea5d8f44067ca200e2e5e0d9e0298299719b1709ea7",
+     "stores": 90,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-27",
+     "region_code": "27",
+     "region_name": "대구광역시",
+     "path": "packs/baeknyeon/27.sqlite.gz",
+     "bytes": 8140,
+     "sha256": "9e7a5ef2c6f2d5ba5108e28a04ed57df80f9c60afbbeefddba82b18d032f63f1",
+     "stores": 84,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-28",
+     "region_code": "28",
+     "region_name": "인천광역시",
+     "path": "packs/baeknyeon/28.sqlite.gz",
+     "bytes": 5672,
+     "sha256": "dfdabc9e29234a20f0917cf0e77cae331d8e8858b680601d876f45baf2f20083",
+     "stores": 54,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-29",
+     "region_code": "29",
+     "region_name": "광주광역시",
+     "path": "packs/baeknyeon/29.sqlite.gz",
+     "bytes": 6720,
+     "sha256": "ff068e9b9240a745a1c6e8cfa17ba1830d99cb2da4d01bcca24103024d8be3bc",
+     "stores": 69,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-30",
+     "region_code": "30",
+     "region_name": "대전광역시",
+     "path": "packs/baeknyeon/30.sqlite.gz",
+     "bytes": 5072,
+     "sha256": "3e66a8df25df855d5a988765c570dfbf878e0cbfbc90734d8b8a4cd60383261d",
+     "stores": 48,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-31",
+     "region_code": "31",
+     "region_name": "울산광역시",
+     "path": "packs/baeknyeon/31.sqlite.gz",
+     "bytes": 3378,
+     "sha256": "e750d5f5256f7754571fa4b06cff42d5328dd764092e7e07a9f54ce30f4d1bfc",
+     "stores": 27,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-36",
+     "region_code": "36",
+     "region_name": "세종특별자치시",
+     "path": "packs/baeknyeon/36.sqlite.gz",
+     "bytes": 2006,
+     "sha256": "f9108a8151c36aad7086cea13633265578a52279bf9c5fcf661cef826581358c",
+     "stores": 11,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-41",
+     "region_code": "41",
+     "region_name": "경기도",
+     "path": "packs/baeknyeon/41.sqlite.gz",
+     "bytes": 19114,
+     "sha256": "02cea7f0acaa5be32e95fa7fd8da65b53ded63c9147258f4354789d1329885b7",
+     "stores": 193,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-42",
+     "region_code": "42",
+     "region_name": "강원특별자치도",
+     "path": "packs/baeknyeon/42.sqlite.gz",
+     "bytes": 9531,
+     "sha256": "7956f1542a915742151b5d3ac219f7b7fa93158d5e3f0e160356f386d2936b27",
+     "stores": 102,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-43",
+     "region_code": "43",
+     "region_name": "충청북도",
+     "path": "packs/baeknyeon/43.sqlite.gz",
+     "bytes": 8526,
+     "sha256": "9493d8a0ede040e975a5aa1fa415309bbde0b051f0a6702267efa5266932d43c",
+     "stores": 90,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-44",
+     "region_code": "44",
+     "region_name": "충청남도",
+     "path": "packs/baeknyeon/44.sqlite.gz",
+     "bytes": 7590,
+     "sha256": "6f121c1fd7338b3be5d4abdfdf176f0a54436747c888a192d5fdcdcbf4e48005",
+     "stores": 77,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-45",
+     "region_code": "45",
+     "region_name": "전북특별자치도",
+     "path": "packs/baeknyeon/45.sqlite.gz",
+     "bytes": 8711,
+     "sha256": "834a504e87f126882dace0130d48ac1a3ebfa4f1da9d1a05ed0a1b2f319b6deb",
+     "stores": 93,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-46",
+     "region_code": "46",
+     "region_name": "전남·광주",
+     "path": "packs/baeknyeon/46.sqlite.gz",
+     "bytes": 8628,
+     "sha256": "fa70f6b3cc256dd8f83262c5bd9ef0fb1ca2b31c9f6922ea0e5cd7eb34590a39",
+     "stores": 89,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-47",
+     "region_code": "47",
+     "region_name": "경상북도",
+     "path": "packs/baeknyeon/47.sqlite.gz",
+     "bytes": 13420,
+     "sha256": "be7b892eb396a0d5c658dd6f31602abf5da2f7177c1aab9f14682b348f78af30",
+     "stores": 147,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-48",
+     "region_code": "48",
+     "region_name": "경상남도",
+     "path": "packs/baeknyeon/48.sqlite.gz",
+     "bytes": 11957,
+     "sha256": "a789077b6fe46db79d8480805820e0cff5fedbf50ef839c552eb1b98e957d72b",
+     "stores": 128,
+     "version": "20261208.d34efde8"
+    },
+    {
+     "id": "baeknyeon-50",
+     "region_code": "50",
+     "region_name": "제주특별자치도",
+     "path": "packs/baeknyeon/50.sqlite.gz",
+     "bytes": 3088,
+     "sha256": "eebc4d3e13f7ed501952321f7e6a41bc2b4126274c867cbe8a24efd79d651e76",
+     "stores": 24,
+     "version": "20261208.d34efde8"
+    }
+   ],
+   "regions": [
+    {
+     "code": "11",
+     "name": "서울특별시",
+     "stores": 185,
+     "areas": [
+      {
+       "name": "종로구",
+       "stores": 20
+      },
+      {
+       "name": "강남구",
+       "stores": 19
+      },
+      {
+       "name": "송파구",
+       "stores": 14
+      },
+      {
+       "name": "중구",
+       "stores": 13
+      },
+      {
+       "name": "영등포구",
+       "stores": 12
+      },
+      {
+       "name": "은평구",
+       "stores": 10
+      },
+      {
+       "name": "성북구",
+       "stores": 7
+      },
+      {
+       "name": "강북구",
+       "stores": 7
+      },
+      {
+       "name": "강동구",
+       "stores": 6
+      },
+      {
+       "name": "금천구",
+       "stores": 6
+      },
+      {
+       "name": "동대문구",
+       "stores": 6
+      },
+      {
+       "name": "마포구",
+       "stores": 6
+      },
+      {
+       "name": "성동구",
+       "stores": 6
+      },
+      {
+       "name": "서초구",
+       "stores": 5
+      },
+      {
+       "name": "용산구",
+       "stores": 5
+      },
+      {
+       "name": "서대문구",
+       "stores": 5
+      },
+      {
+       "name": "동작구",
+       "stores": 5
+      },
+      {
+       "name": "노원구",
+       "stores": 4
+      },
+      {
+       "name": "도봉구",
+       "stores": 4
+      },
+      {
+       "name": "관악구",
+       "stores": 4
+      },
+      {
+       "name": "양천구",
+       "stores": 3
+      },
+      {
+       "name": "강서구",
+       "stores": 3
+      },
+      {
+       "name": "광진구",
+       "stores": 3
+      },
+      {
+       "name": "중랑구",
+       "stores": 2
+      },
+      {
+       "name": "충구",
+       "stores": 1
+      },
+      {
+       "name": "시 노원구",
+       "stores": 1
+      },
+      {
+       "name": "기타",
+       "stores": 1
+      },
+      {
+       "name": "구로구",
+       "stores": 1
+      },
+      {
+       "name": "과천시",
+       "stores": 1
+      },
+      {
+       "name": "증평군",
+       "stores": 1
+      },
+      {
+       "name": "시 광진구",
+       "stores": 1
+      },
+      {
+       "name": "시 중랑구",
+       "stores": 1
+      },
+      {
+       "name": "양평군",
+       "stores": 1
+      },
+      {
+       "name": "통영시",
+       "stores": 1
+      }
+     ],
+     "bytes": 18319
+    },
+    {
+     "code": "26",
+     "name": "부산광역시",
+     "stores": 90,
+     "areas": [
+      {
+       "name": "중구",
+       "stores": 11
+      },
+      {
+       "name": "남구",
+       "stores": 10
+      },
+      {
+       "name": "부산진구",
+       "stores": 9
+      },
+      {
+       "name": "동래구",
+       "stores": 9
+      },
+      {
+       "name": "사상구",
+       "stores": 9
+      },
+      {
+       "name": "수영구",
+       "stores": 8
+      },
+      {
+       "name": "해운대구",
+       "stores": 6
+      },
+      {
+       "name": "금정구",
+       "stores": 5
+      },
+      {
+       "name": "기장군",
+       "stores": 4
+      },
+      {
+       "name": "영도구",
+       "stores": 4
+      },
+      {
+       "name": "동구",
+       "stores": 4
+      },
+      {
+       "name": "사하구",
+       "stores": 3
+      },
+      {
+       "name": "서구",
+       "stores": 3
+      },
+      {
+       "name": "강서구",
+       "stores": 2
+      },
+      {
+       "name": "북구",
+       "stores": 1
+      },
+      {
+       "name": "진구",
+       "stores": 1
+      },
+      {
+       "name": "연제구",
+       "stores": 1
+      }
+     ],
+     "bytes": 9034
+    },
+    {
+     "code": "27",
+     "name": "대구광역시",
+     "stores": 84,
+     "areas": [
+      {
+       "name": "중구",
+       "stores": 17
+      },
+      {
+       "name": "북구",
+       "stores": 13
+      },
+      {
+       "name": "수성구",
+       "stores": 13
+      },
+      {
+       "name": "동구",
+       "stores": 13
+      },
+      {
+       "name": "달성군",
+       "stores": 11
+      },
+      {
+       "name": "남구",
+       "stores": 7
+      },
+      {
+       "name": "달서구",
+       "stores": 6
+      },
+      {
+       "name": "서구",
+       "stores": 2
+      },
+      {
+       "name": "군위군",
+       "stores": 1
+      },
+      {
+       "name": "동해시",
+       "stores": 1
+      }
+     ],
+     "bytes": 8140
+    },
+    {
+     "code": "28",
+     "name": "인천광역시",
+     "stores": 54,
+     "areas": [
+      {
+       "name": "중구",
+       "stores": 13
+      },
+      {
+       "name": "부평구",
+       "stores": 11
+      },
+      {
+       "name": "강화군",
+       "stores": 8
+      },
+      {
+       "name": "동구",
+       "stores": 6
+      },
+      {
+       "name": "남동구",
+       "stores": 5
+      },
+      {
+       "name": "미추홀구",
+       "stores": 4
+      },
+      {
+       "name": "계양구",
+       "stores": 4
+      },
+      {
+       "name": "연수구",
+       "stores": 2
+      },
+      {
+       "name": "옹진군",
+       "stores": 1
+      }
+     ],
+     "bytes": 5672
+    },
+    {
+     "code": "29",
+     "name": "광주광역시",
+     "stores": 69,
+     "areas": [
+      {
+       "name": "동구",
+       "stores": 21
+      },
+      {
+       "name": "광산구",
+       "stores": 14
+      },
+      {
+       "name": "서구",
+       "stores": 12
+      },
+      {
+       "name": "남구",
+       "stores": 8
+      },
+      {
+       "name": "북구",
+       "stores": 8
+      },
+      {
+       "name": "광주시",
+       "stores": 3
+      },
+      {
+       "name": "시",
+       "stores": 2
+      },
+      {
+       "name": "기타",
+       "stores": 1
+      }
+     ],
+     "bytes": 6720
+    },
+    {
+     "code": "30",
+     "name": "대전광역시",
+     "stores": 48,
+     "areas": [
+      {
+       "name": "중구",
+       "stores": 14
+      },
+      {
+       "name": "유성구",
+       "stores": 12
+      },
+      {
+       "name": "동구",
+       "stores": 10
+      },
+      {
+       "name": "대덕구",
+       "stores": 9
+      },
+      {
+       "name": "서구",
+       "stores": 3
+      }
+     ],
+     "bytes": 5072
+    },
+    {
+     "code": "31",
+     "name": "울산광역시",
+     "stores": 27,
+     "areas": [
+      {
+       "name": "남구",
+       "stores": 11
+      },
+      {
+       "name": "중구",
+       "stores": 10
+      },
+      {
+       "name": "울주군",
+       "stores": 3
+      },
+      {
+       "name": "동구",
+       "stores": 2
+      },
+      {
+       "name": "북구",
+       "stores": 1
+      }
+     ],
+     "bytes": 3378
+    },
+    {
+     "code": "36",
+     "name": "세종특별자치시",
+     "stores": 11,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 8
+      },
+      {
+       "name": "청주시 상당구",
+       "stores": 1
+      },
+      {
+       "name": "여주시",
+       "stores": 1
+      },
+      {
+       "name": "의왕시",
+       "stores": 1
+      }
+     ],
+     "bytes": 2006
+    },
+    {
+     "code": "41",
+     "name": "경기도",
+     "stores": 193,
+     "areas": [
+      {
+       "name": "안성시",
+       "stores": 14
+      },
+      {
+       "name": "성남시 중원구",
+       "stores": 13
+      },
+      {
+       "name": "고양시 덕양구",
+       "stores": 11
+      },
+      {
+       "name": "화성시",
+       "stores": 10
+      },
+      {
+       "name": "부천시",
+       "stores": 9
+      },
+      {
+       "name": "안산시 단원구",
+       "stores": 9
+      },
+      {
+       "name": "의정부시",
+       "stores": 8
+      },
+      {
+       "name": "평택시",
+       "stores": 8
+      },
+      {
+       "name": "수원시 팔달구",
+       "stores": 8
+      },
+      {
+       "name": "시흥시",
+       "stores": 8
+      },
+      {
+       "name": "동두천시",
+       "stores": 8
+      },
+      {
+       "name": "고양시 일산서구",
+       "stores": 6
+      },
+      {
+       "name": "남양주시",
+       "stores": 6
+      },
+      {
+       "name": "이천시",
+       "stores": 5
+      },
+      {
+       "name": "안양시 만안구",
+       "stores": 5
+      },
+      {
+       "name": "군포시",
+       "stores": 5
+      },
+      {
+       "name": "성남시 수정구",
+       "stores": 5
+      },
+      {
+       "name": "양평군",
+       "stores": 4
+      },
+      {
+       "name": "김포시",
+       "stores": 4
+      },
+      {
+       "name": "용인시 수지구",
+       "stores": 4
+      },
+      {
+       "name": "광명시",
+       "stores": 3
+      },
+      {
+       "name": "파주시",
+       "stores": 3
+      },
+      {
+       "name": "수원시 권선구",
+       "stores": 3
+      },
+      {
+       "name": "오산시",
+       "stores": 3
+      },
+      {
+       "name": "수원시 장안구",
+       "stores": 3
+      },
+      {
+       "name": "구리시",
+       "stores": 3
+      },
+      {
+       "name": "수원시 영통구",
+       "stores": 3
+      },
+      {
+       "name": "안산시 상록구",
+       "stores": 3
+      },
+      {
+       "name": "기타",
+       "stores": 2
+      },
+      {
+       "name": "성남시 분당구",
+       "stores": 2
+      },
+      {
+       "name": "양주시",
+       "stores": 2
+      },
+      {
+       "name": "여주시",
+       "stores": 2
+      },
+      {
+       "name": "용인시 처인구",
+       "stores": 2
+      },
+      {
+       "name": "안양시 동안구",
+       "stores": 2
+      },
+      {
+       "name": "수원시",
+       "stores": 1
+      },
+      {
+       "name": "하남시",
+       "stores": 1
+      },
+      {
+       "name": "포천시",
+       "stores": 1
+      },
+      {
+       "name": "의왕시",
+       "stores": 1
+      },
+      {
+       "name": "고양시 일산동구",
+       "stores": 1
+      },
+      {
+       "name": "과천시",
+       "stores": 1
+      },
+      {
+       "name": "부천시 원미구",
+       "stores": 1
+      }
+     ],
+     "bytes": 19114
+    },
+    {
+     "code": "42",
+     "name": "강원특별자치도",
+     "stores": 102,
+     "areas": [
+      {
+       "name": "춘천시",
+       "stores": 18
+      },
+      {
+       "name": "속초시",
+       "stores": 15
+      },
+      {
+       "name": "강릉시",
+       "stores": 14
+      },
+      {
+       "name": "원주시",
+       "stores": 13
+      },
+      {
+       "name": "평창군",
+       "stores": 7
+      },
+      {
+       "name": "횡성군",
+       "stores": 7
+      },
+      {
+       "name": "동해시",
+       "stores": 5
+      },
+      {
+       "name": "홍천군",
+       "stores": 4
+      },
+      {
+       "name": "인제군",
+       "stores": 3
+      },
+      {
+       "name": "영월군",
+       "stores": 3
+      },
+      {
+       "name": "정선군",
+       "stores": 3
+      },
+      {
+       "name": "삼척시",
+       "stores": 2
+      },
+      {
+       "name": "태백시",
+       "stores": 2
+      },
+      {
+       "name": "양양군",
+       "stores": 2
+      },
+      {
+       "name": "기타",
+       "stores": 1
+      },
+      {
+       "name": "철원군",
+       "stores": 1
+      },
+      {
+       "name": "양구군",
+       "stores": 1
+      },
+      {
+       "name": "고성군",
+       "stores": 1
+      }
+     ],
+     "bytes": 9531
+    },
+    {
+     "code": "43",
+     "name": "충청북도",
+     "stores": 90,
+     "areas": [
+      {
+       "name": "충주시",
+       "stores": 17
+      },
+      {
+       "name": "청주시 상당구",
+       "stores": 12
+      },
+      {
+       "name": "진천군",
+       "stores": 11
+      },
+      {
+       "name": "제천시",
+       "stores": 10
+      },
+      {
+       "name": "청주시 서원구",
+       "stores": 7
+      },
+      {
+       "name": "청주시 청원구",
+       "stores": 5
+      },
+      {
+       "name": "옥천군",
+       "stores": 5
+      },
+      {
+       "name": "단양군",
+       "stores": 5
+      },
+      {
+       "name": "보은군",
+       "stores": 5
+      },
+      {
+       "name": "청주시 흥덕구",
+       "stores": 4
+      },
+      {
+       "name": "영동군",
+       "stores": 3
+      },
+      {
+       "name": "음성군",
+       "stores": 2
+      },
+      {
+       "name": "괴산군",
+       "stores": 2
+      },
+      {
+       "name": "증평군",
+       "stores": 2
+      }
+     ],
+     "bytes": 8526
+    },
+    {
+     "code": "44",
+     "name": "충청남도",
+     "stores": 77,
+     "areas": [
+      {
+       "name": "논산시",
+       "stores": 10
+      },
+      {
+       "name": "공주시",
+       "stores": 9
+      },
+      {
+       "name": "서산시",
+       "stores": 8
+      },
+      {
+       "name": "홍성군",
+       "stores": 7
+      },
+      {
+       "name": "예산군",
+       "stores": 6
+      },
+      {
+       "name": "아산시",
+       "stores": 6
+      },
+      {
+       "name": "청양군",
+       "stores": 6
+      },
+      {
+       "name": "부여군",
+       "stores": 5
+      },
+      {
+       "name": "금산군",
+       "stores": 5
+      },
+      {
+       "name": "천안시 동남구",
+       "stores": 4
+      },
+      {
+       "name": "보령시",
+       "stores": 3
+      },
+      {
+       "name": "당진시",
+       "stores": 3
+      },
+      {
+       "name": "태안군",
+       "stores": 2
+      },
+      {
+       "name": "천안시 서북구",
+       "stores": 2
+      },
+      {
+       "name": "서천군",
+       "stores": 1
+      }
+     ],
+     "bytes": 7590
+    },
+    {
+     "code": "45",
+     "name": "전북특별자치도",
+     "stores": 93,
+     "areas": [
+      {
+       "name": "전주시 완산구",
+       "stores": 26
+      },
+      {
+       "name": "군산시",
+       "stores": 18
+      },
+      {
+       "name": "익산시",
+       "stores": 14
+      },
+      {
+       "name": "남원시",
+       "stores": 8
+      },
+      {
+       "name": "고창군",
+       "stores": 7
+      },
+      {
+       "name": "전주시 덕진구",
+       "stores": 6
+      },
+      {
+       "name": "정읍시",
+       "stores": 6
+      },
+      {
+       "name": "부안군",
+       "stores": 3
+      },
+      {
+       "name": "김제시",
+       "stores": 2
+      },
+      {
+       "name": "임실군",
+       "stores": 1
+      },
+      {
+       "name": "무주군",
+       "stores": 1
+      },
+      {
+       "name": "순창군",
+       "stores": 1
+      }
+     ],
+     "bytes": 8711
+    },
+    {
+     "code": "46",
+     "name": "전남·광주",
+     "stores": 89,
+     "areas": [
+      {
+       "name": "순천시",
+       "stores": 19
+      },
+      {
+       "name": "여수시",
+       "stores": 16
+      },
+      {
+       "name": "목포시",
+       "stores": 10
+      },
+      {
+       "name": "나주시",
+       "stores": 6
+      },
+      {
+       "name": "화순군",
+       "stores": 6
+      },
+      {
+       "name": "해남군",
+       "stores": 4
+      },
+      {
+       "name": "서구",
+       "stores": 4
+      },
+      {
+       "name": "강진군",
+       "stores": 3
+      },
+      {
+       "name": "담양군",
+       "stores": 3
+      },
+      {
+       "name": "고흥군",
+       "stores": 3
+      },
+      {
+       "name": "영광군",
+       "stores": 2
+      },
+      {
+       "name": "장흥군",
+       "stores": 2
+      },
+      {
+       "name": "함평군",
+       "stores": 2
+      },
+      {
+       "name": "광양시",
+       "stores": 2
+      },
+      {
+       "name": "무안군",
+       "stores": 2
+      },
+      {
+       "name": "구례군",
+       "stores": 2
+      },
+      {
+       "name": "보성군",
+       "stores": 1
+      },
+      {
+       "name": "영암군",
+       "stores": 1
+      },
+      {
+       "name": "북구",
+       "stores": 1
+      }
+     ],
+     "bytes": 8628
+    },
+    {
+     "code": "47",
+     "name": "경상북도",
+     "stores": 147,
+     "areas": [
+      {
+       "name": "포항시 북구",
+       "stores": 20
+      },
+      {
+       "name": "영주시",
+       "stores": 17
+      },
+      {
+       "name": "구미시",
+       "stores": 17
+      },
+      {
+       "name": "경주시",
+       "stores": 16
+      },
+      {
+       "name": "안동시",
+       "stores": 16
+      },
+      {
+       "name": "포항시 남구",
+       "stores": 13
+      },
+      {
+       "name": "영천시",
+       "stores": 9
+      },
+      {
+       "name": "경산시",
+       "stores": 6
+      },
+      {
+       "name": "예천군",
+       "stores": 5
+      },
+      {
+       "name": "김천시",
+       "stores": 4
+      },
+      {
+       "name": "의성군",
+       "stores": 4
+      },
+      {
+       "name": "문경시",
+       "stores": 4
+      },
+      {
+       "name": "칠곡군",
+       "stores": 3
+      },
+      {
+       "name": "고령군",
+       "stores": 3
+      },
+      {
+       "name": "청송군",
+       "stores": 3
+      },
+      {
+       "name": "상주시",
+       "stores": 2
+      },
+      {
+       "name": "김청시",
+       "stores": 1
+      },
+      {
+       "name": "울진군",
+       "stores": 1
+      },
+      {
+       "name": "성주군",
+       "stores": 1
+      },
+      {
+       "name": "청도군",
+       "stores": 1
+      },
+      {
+       "name": "봉화군",
+       "stores": 1
+      }
+     ],
+     "bytes": 13420
+    },
+    {
+     "code": "48",
+     "name": "경상남도",
+     "stores": 128,
+     "areas": [
+      {
+       "name": "통영시",
+       "stores": 19
+      },
+      {
+       "name": "김해시",
+       "stores": 19
+      },
+      {
+       "name": "창원시 마산합포구",
+       "stores": 17
+      },
+      {
+       "name": "진주시",
+       "stores": 17
+      },
+      {
+       "name": "양산시",
+       "stores": 9
+      },
+      {
+       "name": "사천시",
+       "stores": 6
+      },
+      {
+       "name": "창원시 진해구",
+       "stores": 5
+      },
+      {
+       "name": "창녕군",
+       "stores": 5
+      },
+      {
+       "name": "창원시 마산회원구",
+       "stores": 5
+      },
+      {
+       "name": "밀양시",
+       "stores": 5
+      },
+      {
+       "name": "창원시 성산구",
+       "stores": 5
+      },
+      {
+       "name": "거창군",
+       "stores": 4
+      },
+      {
+       "name": "창원시 의창구",
+       "stores": 2
+      },
+      {
+       "name": "진해시",
+       "stores": 1
+      },
+      {
+       "name": "기타",
+       "stores": 1
+      },
+      {
+       "name": "의령군",
+       "stores": 1
+      },
+      {
+       "name": "하동군",
+       "stores": 1
+      },
+      {
+       "name": "거제시",
+       "stores": 1
+      },
+      {
+       "name": "마산시",
+       "stores": 1
+      },
+      {
+       "name": "고성군",
+       "stores": 1
+      },
+      {
+       "name": "합천군",
+       "stores": 1
+      },
+      {
+       "name": "남해군",
+       "stores": 1
+      },
+      {
+       "name": "함양군",
+       "stores": 1
+      }
+     ],
+     "bytes": 11957
+    },
+    {
+     "code": "50",
+     "name": "제주특별자치도",
+     "stores": 24,
+     "areas": [
+      {
+       "name": "제주시",
+       "stores": 11
+      },
+      {
+       "name": "서귀포시",
+       "stores": 8
+      },
+      {
+       "name": "시",
+       "stores": 5
+      }
+     ],
+     "bytes": 3088
+    }
+   ],
+   "_problems": []
+  },
+  {
+   "id": "exemplary",
+   "payment_code": "EXEMPLARY",
+   "name": "모범음식점",
+   "short": "모범",
+   "description": "지자체가 지정한 전국 모범음식점 (영업 중·지정 유지)",
+   "source": "전국모범음식점표준데이터 (공공데이터 15096282)",
+   "license": "공공데이터 출처표시",
+   "refresh_days": 180,
+   "version": "20261208.494cb88e",
+   "store_count": 11145,
+   "bytes": 1184454,
+   "packs": [
+    {
+     "id": "exemplary-11",
+     "region_code": "11",
+     "region_name": "서울특별시",
+     "path": "packs/exemplary/11.sqlite.gz",
+     "bytes": 279488,
+     "sha256": "7618571d6207b2f773e7a937a1da52f5f5f96585ba92b5ab4884a2e832c54ea1",
+     "stores": 2738,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-26",
+     "region_code": "26",
+     "region_name": "부산광역시",
+     "path": "packs/exemplary/26.sqlite.gz",
+     "bytes": 35719,
+     "sha256": "b32350cc450419b9f392542ed70ab2d450f4260cee634854a38a22c52a2f170a",
+     "stores": 331,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-27",
+     "region_code": "27",
+     "region_name": "대구광역시",
+     "path": "packs/exemplary/27.sqlite.gz",
+     "bytes": 15244,
+     "sha256": "fdfd332d28a9d1a33a9cf89fd5bb6cd063be0380dac2516cdd3d8fff15a5cd19",
+     "stores": 138,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-28",
+     "region_code": "28",
+     "region_name": "인천광역시",
+     "path": "packs/exemplary/28.sqlite.gz",
+     "bytes": 35592,
+     "sha256": "6c011e3bbc2ae0284847e473dab027ef860357f128922db40db353b97f3e2bfd",
+     "stores": 308,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-29",
+     "region_code": "29",
+     "region_name": "광주광역시",
+     "path": "packs/exemplary/29.sqlite.gz",
+     "bytes": 4687,
+     "sha256": "5957eb2b9188dd97288045af765804ff3dbf922fdbacae0afd4ac0682fbedead",
+     "stores": 36,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-30",
+     "region_code": "30",
+     "region_name": "대전광역시",
+     "path": "packs/exemplary/30.sqlite.gz",
+     "bytes": 34746,
+     "sha256": "a19a1876e00e3799224a68273fb23a588e64ac67c96a36aad686ef0f9a2b291e",
+     "stores": 316,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-31",
+     "region_code": "31",
+     "region_name": "울산광역시",
+     "path": "packs/exemplary/31.sqlite.gz",
+     "bytes": 8044,
+     "sha256": "fb486bec813403428e095e480fd21842d4cad3fa849afa5bc6414bcafd53c37f",
+     "stores": 65,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-36",
+     "region_code": "36",
+     "region_name": "세종특별자치시",
+     "path": "packs/exemplary/36.sqlite.gz",
+     "bytes": 1997,
+     "sha256": "be0d15a6d35a97048621cb525267a75d89296e52940d6206283031cd924b5ab1",
+     "stores": 9,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-41",
+     "region_code": "41",
+     "region_name": "경기도",
+     "path": "packs/exemplary/41.sqlite.gz",
+     "bytes": 166567,
+     "sha256": "b2a32c81a433a18408923819adb71a18c97b38be760fab2207b2e6515b55884f",
+     "stores": 1491,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-42",
+     "region_code": "42",
+     "region_name": "강원특별자치도",
+     "path": "packs/exemplary/42.sqlite.gz",
+     "bytes": 100789,
+     "sha256": "515db25ce485c229510fe5e3e8fd2b1e404a8ec71625315a66ff0b905bcf83b3",
+     "stores": 958,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-43",
+     "region_code": "43",
+     "region_name": "충청북도",
+     "path": "packs/exemplary/43.sqlite.gz",
+     "bytes": 51017,
+     "sha256": "17242cbe3c97ae1ac21920c025201ffc23e74c5730caa8dcdde25e638dab0fbc",
+     "stores": 469,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-44",
+     "region_code": "44",
+     "region_name": "충청남도",
+     "path": "packs/exemplary/44.sqlite.gz",
+     "bytes": 55444,
+     "sha256": "76f964f0f0c7f25bc6c21bddfb444f1ecf3856e04c81e9297e0745c56cca0634",
+     "stores": 526,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-45",
+     "region_code": "45",
+     "region_name": "전북특별자치도",
+     "path": "packs/exemplary/45.sqlite.gz",
+     "bytes": 66617,
+     "sha256": "04bfb27eddb8822383bfff451bbbe15cc1ae97f7658e64b259ec47d6202f583b",
+     "stores": 617,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-46",
+     "region_code": "46",
+     "region_name": "전남·광주",
+     "path": "packs/exemplary/46.sqlite.gz",
+     "bytes": 115045,
+     "sha256": "c213e614f771e31c92c36d355a1202bbbd7effab1deeab522adcb0d67adfa8ff",
+     "stores": 1115,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-47",
+     "region_code": "47",
+     "region_name": "경상북도",
+     "path": "packs/exemplary/47.sqlite.gz",
+     "bytes": 103059,
+     "sha256": "d69c0a0ded9f3c2f0e85709760d8f1a77b511b683e7f87de6455cd376efa8923",
+     "stores": 998,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-48",
+     "region_code": "48",
+     "region_name": "경상남도",
+     "path": "packs/exemplary/48.sqlite.gz",
+     "bytes": 68412,
+     "sha256": "cbac21d46a15d7042deb825bd22ad54888ea76836bc94d974353a2e357a55596",
+     "stores": 632,
+     "version": "20261208.494cb88e"
+    },
+    {
+     "id": "exemplary-50",
+     "region_code": "50",
+     "region_name": "제주특별자치도",
+     "path": "packs/exemplary/50.sqlite.gz",
+     "bytes": 41987,
+     "sha256": "9769ad87e996aebcb4656b1dd123fd55fd2061973fee4831c4867617be8ec166",
+     "stores": 398,
+     "version": "20261208.494cb88e"
+    }
+   ],
+   "regions": [
+    {
+     "code": "11",
+     "name": "서울특별시",
+     "stores": 2738,
+     "areas": [
+      {
+       "name": "강남구",
+       "stores": 311
+      },
+      {
+       "name": "송파구",
+       "stores": 223
+      },
+      {
+       "name": "서초구",
+       "stores": 173
+      },
+      {
+       "name": "마포구",
+       "stores": 171
+      },
+      {
+       "name": "성동구",
+       "stores": 141
+      },
+      {
+       "name": "동작구",
+       "stores": 134
+      },
+      {
+       "name": "관악구",
+       "stores": 130
+      },
+      {
+       "name": "중구",
+       "stores": 127
+      },
+      {
+       "name": "용산구",
+       "stores": 127
+      },
+      {
+       "name": "은평구",
+       "stores": 120
+      },
+      {
+       "name": "강서구",
+       "stores": 108
+      },
+      {
+       "name": "노원구",
+       "stores": 105
+      },
+      {
+       "name": "광진구",
+       "stores": 104
+      },
+      {
+       "name": "서대문구",
+       "stores": 103
+      },
+      {
+       "name": "강북구",
+       "stores": 97
+      },
+      {
+       "name": "영등포구",
+       "stores": 78
+      },
+      {
+       "name": "중랑구",
+       "stores": 76
+      },
+      {
+       "name": "종로구",
+       "stores": 62
+      },
+      {
+       "name": "양천구",
+       "stores": 61
+      },
+      {
+       "name": "성북구",
+       "stores": 58
+      },
+      {
+       "name": "동대문구",
+       "stores": 55
+      },
+      {
+       "name": "강동구",
+       "stores": 51
+      },
+      {
+       "name": "구로구",
+       "stores": 48
+      },
+      {
+       "name": "도봉구",
+       "stores": 46
+      },
+      {
+       "name": "금천구",
+       "stores": 25
+      },
+      {
+       "name": "홍천군",
+       "stores": 2
+      },
+      {
+       "name": "광명시",
+       "stores": 1
+      },
+      {
+       "name": "과천시",
+       "stores": 1
+      }
+     ],
+     "bytes": 279488
+    },
+    {
+     "code": "26",
+     "name": "부산광역시",
+     "stores": 331,
+     "areas": [
+      {
+       "name": "진구",
+       "stores": 65
+      },
+      {
+       "name": "금정구",
+       "stores": 61
+      },
+      {
+       "name": "사상구",
+       "stores": 45
+      },
+      {
+       "name": "동구",
+       "stores": 30
+      },
+      {
+       "name": "해운대구",
+       "stores": 25
+      },
+      {
+       "name": "연제구",
+       "stores": 22
+      },
+      {
+       "name": "중구",
+       "stores": 17
+      },
+      {
+       "name": "동래구",
+       "stores": 16
+      },
+      {
+       "name": "기장군",
+       "stores": 16
+      },
+      {
+       "name": "수영구",
+       "stores": 14
+      },
+      {
+       "name": "서구",
+       "stores": 9
+      },
+      {
+       "name": "남구",
+       "stores": 6
+      },
+      {
+       "name": "영도구",
+       "stores": 3
+      },
+      {
+       "name": "사하구",
+       "stores": 1
+      },
+      {
+       "name": "오산시",
+       "stores": 1
+      }
+     ],
+     "bytes": 35719
+    },
+    {
+     "code": "27",
+     "name": "대구광역시",
+     "stores": 138,
+     "areas": [
+      {
+       "name": "달성군",
+       "stores": 75
+      },
+      {
+       "name": "동구",
+       "stores": 45
+      },
+      {
+       "name": "군위군",
+       "stores": 17
+      },
+      {
+       "name": "옥천군",
+       "stores": 1
+      }
+     ],
+     "bytes": 15244
+    },
+    {
+     "code": "28",
+     "name": "인천광역시",
+     "stores": 308,
+     "areas": [
+      {
+       "name": "미추홀구",
+       "stores": 65
+      },
+      {
+       "name": "남동구",
+       "stores": 41
+      },
+      {
+       "name": "강화군",
+       "stores": 40
+      },
+      {
+       "name": "연수구",
+       "stores": 37
+      },
+      {
+       "name": "부평구",
+       "stores": 37
+      },
+      {
+       "name": "제물포구",
+       "stores": 31
+      },
+      {
+       "name": "서해구",
+       "stores": 22
+      },
+      {
+       "name": "계양구",
+       "stores": 20
+      },
+      {
+       "name": "옹진군",
+       "stores": 8
+      },
+      {
+       "name": "검단구",
+       "stores": 4
+      },
+      {
+       "name": "영종구",
+       "stores": 2
+      },
+      {
+       "name": "고창군",
+       "stores": 1
+      }
+     ],
+     "bytes": 35592
+    },
+    {
+     "code": "29",
+     "name": "광주광역시",
+     "stores": 36,
+     "areas": [
+      {
+       "name": "시",
+       "stores": 35
+      },
+      {
+       "name": "용인시 수지구",
+       "stores": 1
+      }
+     ],
+     "bytes": 4687
+    },
+    {
+     "code": "30",
+     "name": "대전광역시",
+     "stores": 316,
+     "areas": [
+      {
+       "name": "서구",
+       "stores": 108
+      },
+      {
+       "name": "동구",
+       "stores": 56
+      },
+      {
+       "name": "유성구",
+       "stores": 53
+      },
+      {
+       "name": "대덕구",
+       "stores": 52
+      },
+      {
+       "name": "중구",
+       "stores": 47
+      }
+     ],
+     "bytes": 34746
+    },
+    {
+     "code": "31",
+     "name": "울산광역시",
+     "stores": 65,
+     "areas": [
+      {
+       "name": "울주군",
+       "stores": 21
+      },
+      {
+       "name": "남구",
+       "stores": 17
+      },
+      {
+       "name": "북구",
+       "stores": 15
+      },
+      {
+       "name": "중구",
+       "stores": 6
+      },
+      {
+       "name": "동구",
+       "stores": 6
+      }
+     ],
+     "bytes": 8044
+    },
+    {
+     "code": "36",
+     "name": "세종특별자치시",
+     "stores": 9,
+     "areas": [
+      {
+       "name": "여주시",
+       "stores": 8
+      },
+      {
+       "name": "성남시 분당구",
+       "stores": 1
+      }
+     ],
+     "bytes": 1997
+    },
+    {
+     "code": "41",
+     "name": "경기도",
+     "stores": 1491,
+     "areas": [
+      {
+       "name": "남양주시",
+       "stores": 116
+      },
+      {
+       "name": "성남시 분당구",
+       "stores": 102
+      },
+      {
+       "name": "의정부시",
+       "stores": 77
+      },
+      {
+       "name": "평택시",
+       "stores": 57
+      },
+      {
+       "name": "용인시 처인구",
+       "stores": 53
+      },
+      {
+       "name": "성남시 중원구",
+       "stores": 50
+      },
+      {
+       "name": "안양시 동안구",
+       "stores": 50
+      },
+      {
+       "name": "포천시",
+       "stores": 50
+      },
+      {
+       "name": "안산시 단원구",
+       "stores": 46
+      },
+      {
+       "name": "광명시",
+       "stores": 43
+      },
+      {
+       "name": "수원시 영통구",
+       "stores": 42
+      },
+      {
+       "name": "고양시 일산동구",
+       "stores": 41
+      },
+      {
+       "name": "수원시 장안구",
+       "stores": 38
+      },
+      {
+       "name": "안양시 만안구",
+       "stores": 38
+      },
+      {
+       "name": "군포시",
+       "stores": 38
+      },
+      {
+       "name": "용인시 기흥구",
+       "stores": 38
+      },
+      {
+       "name": "수원시 팔달구",
+       "stores": 37
+      },
+      {
+       "name": "안산시 상록구",
+       "stores": 36
+      },
+      {
+       "name": "양평군",
+       "stores": 34
+      },
+      {
+       "name": "화성시 동탄구",
+       "stores": 34
+      },
+      {
+       "name": "파주시",
+       "stores": 32
+      },
+      {
+       "name": "수원시 권선구",
+       "stores": 31
+      },
+      {
+       "name": "성남시 수정구",
+       "stores": 31
+      },
+      {
+       "name": "이천시",
+       "stores": 29
+      },
+      {
+       "name": "여주시",
+       "stores": 29
+      },
+      {
+       "name": "고양시 일산서구",
+       "stores": 28
+      },
+      {
+       "name": "연천군",
+       "stores": 24
+      },
+      {
+       "name": "부천시 원미구",
+       "stores": 23
+      },
+      {
+       "name": "하남시",
+       "stores": 23
+      },
+      {
+       "name": "고양시 덕양구",
+       "stores": 22
+      },
+      {
+       "name": "오산시",
+       "stores": 21
+      },
+      {
+       "name": "용인시 수지구",
+       "stores": 21
+      },
+      {
+       "name": "화성시 만세구",
+       "stores": 21
+      },
+      {
+       "name": "의왕시",
+       "stores": 20
+      },
+      {
+       "name": "안성시",
+       "stores": 20
+      },
+      {
+       "name": "화성시 병점구",
+       "stores": 20
+      },
+      {
+       "name": "화성시 효행구",
+       "stores": 14
+      },
+      {
+       "name": "양주시",
+       "stores": 14
+      },
+      {
+       "name": "부천시 소사구",
+       "stores": 9
+      },
+      {
+       "name": "동두천시",
+       "stores": 9
+      },
+      {
+       "name": "부천시 오정구",
+       "stores": 8
+      },
+      {
+       "name": "시흥시",
+       "stores": 7
+      },
+      {
+       "name": "가평군",
+       "stores": 7
+      },
+      {
+       "name": "김포시",
+       "stores": 5
+      },
+      {
+       "name": "전주시 완산구",
+       "stores": 2
+      },
+      {
+       "name": "과천시",
+       "stores": 1
+      }
+     ],
+     "bytes": 166567
+    },
+    {
+     "code": "42",
+     "name": "강원특별자치도",
+     "stores": 958,
+     "areas": [
+      {
+       "name": "원주시",
+       "stores": 173
+      },
+      {
+       "name": "강릉시",
+       "stores": 95
+      },
+      {
+       "name": "춘천시",
+       "stores": 94
+      },
+      {
+       "name": "속초시",
+       "stores": 93
+      },
+      {
+       "name": "삼척시",
+       "stores": 61
+      },
+      {
+       "name": "평창군",
+       "stores": 55
+      },
+      {
+       "name": "홍천군",
+       "stores": 51
+      },
+      {
+       "name": "영월군",
+       "stores": 46
+      },
+      {
+       "name": "태백시",
+       "stores": 43
+      },
+      {
+       "name": "정선군",
+       "stores": 36
+      },
+      {
+       "name": "고성군",
+       "stores": 36
+      },
+      {
+       "name": "화천군",
+       "stores": 31
+      },
+      {
+       "name": "횡성군",
+       "stores": 29
+      },
+      {
+       "name": "인제군",
+       "stores": 29
+      },
+      {
+       "name": "양양군",
+       "stores": 29
+      },
+      {
+       "name": "철원군",
+       "stores": 24
+      },
+      {
+       "name": "동해시",
+       "stores": 18
+      },
+      {
+       "name": "양구군",
+       "stores": 15
+      }
+     ],
+     "bytes": 100789
+    },
+    {
+     "code": "43",
+     "name": "충청북도",
+     "stores": 469,
+     "areas": [
+      {
+       "name": "음성군",
+       "stores": 48
+      },
+      {
+       "name": "진천군",
+       "stores": 46
+      },
+      {
+       "name": "제천시",
+       "stores": 40
+      },
+      {
+       "name": "옥천군",
+       "stores": 40
+      },
+      {
+       "name": "청주시 상당구",
+       "stores": 40
+      },
+      {
+       "name": "청주시 청원구",
+       "stores": 37
+      },
+      {
+       "name": "청주시 흥덕구",
+       "stores": 35
+      },
+      {
+       "name": "영동군",
+       "stores": 34
+      },
+      {
+       "name": "괴산군",
+       "stores": 33
+      },
+      {
+       "name": "단양군",
+       "stores": 33
+      },
+      {
+       "name": "증평군",
+       "stores": 31
+      },
+      {
+       "name": "충주시",
+       "stores": 24
+      },
+      {
+       "name": "보은군",
+       "stores": 14
+      },
+      {
+       "name": "청주시 서원구",
+       "stores": 14
+      }
+     ],
+     "bytes": 51017
+    },
+    {
+     "code": "44",
+     "name": "충청남도",
+     "stores": 526,
+     "areas": [
+      {
+       "name": "논산시",
+       "stores": 103
+      },
+      {
+       "name": "아산시",
+       "stores": 79
+      },
+      {
+       "name": "공주시",
+       "stores": 47
+      },
+      {
+       "name": "예산군",
+       "stores": 45
+      },
+      {
+       "name": "서산시",
+       "stores": 41
+      },
+      {
+       "name": "보령시",
+       "stores": 40
+      },
+      {
+       "name": "당진시",
+       "stores": 35
+      },
+      {
+       "name": "태안군",
+       "stores": 28
+      },
+      {
+       "name": "홍성군",
+       "stores": 23
+      },
+      {
+       "name": "부여군",
+       "stores": 21
+      },
+      {
+       "name": "청양군",
+       "stores": 21
+      },
+      {
+       "name": "금산군",
+       "stores": 17
+      },
+      {
+       "name": "서천군",
+       "stores": 15
+      },
+      {
+       "name": "계룡시",
+       "stores": 11
+      }
+     ],
+     "bytes": 55444
+    },
+    {
+     "code": "45",
+     "name": "전북특별자치도",
+     "stores": 617,
+     "areas": [
+      {
+       "name": "전주시 완산구",
+       "stores": 92
+      },
+      {
+       "name": "전주시 덕진구",
+       "stores": 69
+      },
+      {
+       "name": "고창군",
+       "stores": 69
+      },
+      {
+       "name": "정읍시",
+       "stores": 61
+      },
+      {
+       "name": "군산시",
+       "stores": 53
+      },
+      {
+       "name": "익산시",
+       "stores": 43
+      },
+      {
+       "name": "완주군",
+       "stores": 42
+      },
+      {
+       "name": "남원시",
+       "stores": 39
+      },
+      {
+       "name": "부안군",
+       "stores": 36
+      },
+      {
+       "name": "김제시",
+       "stores": 29
+      },
+      {
+       "name": "무주군",
+       "stores": 25
+      },
+      {
+       "name": "순창군",
+       "stores": 19
+      },
+      {
+       "name": "진안군",
+       "stores": 14
+      },
+      {
+       "name": "임실군",
+       "stores": 13
+      },
+      {
+       "name": "장수군",
+       "stores": 12
+      },
+      {
+       "name": "진주시",
+       "stores": 1
+      }
+     ],
+     "bytes": 66617
+    },
+    {
+     "code": "46",
+     "name": "전남·광주",
+     "stores": 1115,
+     "areas": [
+      {
+       "name": "여수시",
+       "stores": 138
+      },
+      {
+       "name": "순천시",
+       "stores": 107
+      },
+      {
+       "name": "무안군",
+       "stores": 94
+      },
+      {
+       "name": "목포시",
+       "stores": 81
+      },
+      {
+       "name": "담양군",
+       "stores": 67
+      },
+      {
+       "name": "나주시",
+       "stores": 56
+      },
+      {
+       "name": "구례군",
+       "stores": 47
+      },
+      {
+       "name": "고흥군",
+       "stores": 46
+      },
+      {
+       "name": "북구",
+       "stores": 45
+      },
+      {
+       "name": "곡성군",
+       "stores": 44
+      },
+      {
+       "name": "해남군",
+       "stores": 40
+      },
+      {
+       "name": "영암군",
+       "stores": 38
+      },
+      {
+       "name": "완도군",
+       "stores": 38
+      },
+      {
+       "name": "광양시",
+       "stores": 33
+      },
+      {
+       "name": "장흥군",
+       "stores": 30
+      },
+      {
+       "name": "보성군",
+       "stores": 26
+      },
+      {
+       "name": "화순군",
+       "stores": 26
+      },
+      {
+       "name": "장성군",
+       "stores": 26
+      },
+      {
+       "name": "동구",
+       "stores": 23
+      },
+      {
+       "name": "강진군",
+       "stores": 23
+      },
+      {
+       "name": "광산구",
+       "stores": 21
+      },
+      {
+       "name": "영광군",
+       "stores": 18
+      },
+      {
+       "name": "함평군",
+       "stores": 16
+      },
+      {
+       "name": "신안군",
+       "stores": 15
+      },
+      {
+       "name": "서구",
+       "stores": 13
+      },
+      {
+       "name": "남구",
+       "stores": 4
+      }
+     ],
+     "bytes": 115045
+    },
+    {
+     "code": "47",
+     "name": "경상북도",
+     "stores": 998,
+     "areas": [
+      {
+       "name": "경주시",
+       "stores": 99
+      },
+      {
+       "name": "안동시",
+       "stores": 99
+      },
+      {
+       "name": "구미시",
+       "stores": 87
+      },
+      {
+       "name": "경산시",
+       "stores": 87
+      },
+      {
+       "name": "상주시",
+       "stores": 72
+      },
+      {
+       "name": "문경시",
+       "stores": 71
+      },
+      {
+       "name": "의성군",
+       "stores": 54
+      },
+      {
+       "name": "예천군",
+       "stores": 52
+      },
+      {
+       "name": "청도군",
+       "stores": 50
+      },
+      {
+       "name": "칠곡군",
+       "stores": 47
+      },
+      {
+       "name": "김천시",
+       "stores": 45
+      },
+      {
+       "name": "영천시",
+       "stores": 43
+      },
+      {
+       "name": "포항시 남구",
+       "stores": 42
+      },
+      {
+       "name": "포항시 북구",
+       "stores": 40
+      },
+      {
+       "name": "성주군",
+       "stores": 29
+      },
+      {
+       "name": "울진군",
+       "stores": 26
+      },
+      {
+       "name": "고령군",
+       "stores": 23
+      },
+      {
+       "name": "봉화군",
+       "stores": 12
+      },
+      {
+       "name": "영주시",
+       "stores": 9
+      },
+      {
+       "name": "영양군",
+       "stores": 9
+      },
+      {
+       "name": "청송군",
+       "stores": 2
+      }
+     ],
+     "bytes": 103059
+    },
+    {
+     "code": "48",
+     "name": "경상남도",
+     "stores": 632,
+     "areas": [
+      {
+       "name": "창녕군",
+       "stores": 76
+      },
+      {
+       "name": "남해군",
+       "stores": 46
+      },
+      {
+       "name": "거창군",
+       "stores": 40
+      },
+      {
+       "name": "창원시 의창구",
+       "stores": 40
+      },
+      {
+       "name": "창원시 성산구",
+       "stores": 40
+      },
+      {
+       "name": "거제시",
+       "stores": 32
+      },
+      {
+       "name": "창원시 마산합포구",
+       "stores": 32
+      },
+      {
+       "name": "합천군",
+       "stores": 30
+      },
+      {
+       "name": "하동군",
+       "stores": 29
+      },
+      {
+       "name": "사천시",
+       "stores": 27
+      },
+      {
+       "name": "함양군",
+       "stores": 27
+      },
+      {
+       "name": "통영시",
+       "stores": 26
+      },
+      {
+       "name": "진주시",
+       "stores": 25
+      },
+      {
+       "name": "밀양시",
+       "stores": 25
+      },
+      {
+       "name": "창원시 진해구",
+       "stores": 25
+      },
+      {
+       "name": "고성군",
+       "stores": 24
+      },
+      {
+       "name": "김해시",
+       "stores": 22
+      },
+      {
+       "name": "창원시 마산회원구",
+       "stores": 22
+      },
+      {
+       "name": "함안군",
+       "stores": 19
+      },
+      {
+       "name": "산청군",
+       "stores": 19
+      },
+      {
+       "name": "양산시",
+       "stores": 6
+      }
+     ],
+     "bytes": 68412
+    },
+    {
+     "code": "50",
+     "name": "제주특별자치도",
+     "stores": 398,
+     "areas": [
+      {
+       "name": "시",
+       "stores": 207
+      },
+      {
+       "name": "서귀포시",
+       "stores": 190
+      },
+      {
+       "name": "예천군",
+       "stores": 1
+      }
+     ],
+     "bytes": 41987
+    }
+   ],
+   "_problems": []
+  },
+  {
+   "id": "parking",
+   "payment_code": "PARKING",
+   "name": "공영·민영 주차장",
+   "short": "주차",
+   "description": "전국 지자체가 관리하는 공영·민영 주차장",
+   "source": "전국주차장정보표준데이터 (공공데이터 15012896)",
+   "license": "공공데이터 출처표시",
+   "refresh_days": 180,
+   "version": "20261208.87a1f0af",
+   "store_count": 19699,
+   "bytes": 1509008,
+   "packs": [
+    {
+     "id": "parking-11",
+     "region_code": "11",
+     "region_name": "서울특별시",
+     "path": "packs/parking/11.sqlite.gz",
+     "bytes": 67965,
+     "sha256": "092fc0c575a73bba1dd52038781cb155c6960370a71ba4108aedc2101769b381",
+     "stores": 858,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-26",
+     "region_code": "26",
+     "region_name": "부산광역시",
+     "path": "packs/parking/26.sqlite.gz",
+     "bytes": 54339,
+     "sha256": "84dbbc53e21c03eb15f6dfa5156e66dd3d3d4c1a06d62096f21b42280201dd6f",
+     "stores": 654,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-27",
+     "region_code": "27",
+     "region_name": "대구광역시",
+     "path": "packs/parking/27.sqlite.gz",
+     "bytes": 87136,
+     "sha256": "ef0c627e721d5aba93a07ad002152c030d157ab696c56d50a0c2e13b76f79ac5",
+     "stores": 1091,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-28",
+     "region_code": "28",
+     "region_name": "인천광역시",
+     "path": "packs/parking/28.sqlite.gz",
+     "bytes": 73631,
+     "sha256": "1a2736540b44d909172396259153c813fee3271111ad576c59ff4c79640823f9",
+     "stores": 1028,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-29",
+     "region_code": "29",
+     "region_name": "광주광역시",
+     "path": "packs/parking/29.sqlite.gz",
+     "bytes": 26275,
+     "sha256": "2142d0ac112a45b3aa12816e5e067ee1d3bef193417fec6063f77cb8d5e613aa",
+     "stores": 352,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-30",
+     "region_code": "30",
+     "region_name": "대전광역시",
+     "path": "packs/parking/30.sqlite.gz",
+     "bytes": 46821,
+     "sha256": "287d0b880ed1e9a2b94dd863a8a3f9a8a4622cd4601bbd1253f0499df33bab0b",
+     "stores": 570,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-31",
+     "region_code": "31",
+     "region_name": "울산광역시",
+     "path": "packs/parking/31.sqlite.gz",
+     "bytes": 32851,
+     "sha256": "6b2c3385b935a13a94c7176cd18d11844028bf227f673ed98fb7250fc45b9fb3",
+     "stores": 405,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-36",
+     "region_code": "36",
+     "region_name": "세종특별자치시",
+     "path": "packs/parking/36.sqlite.gz",
+     "bytes": 7049,
+     "sha256": "a864f35d55b60debdb4bbc857b072ced020af749f4d013b57911eb5a234733a1",
+     "stores": 106,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-41",
+     "region_code": "41",
+     "region_name": "경기도",
+     "path": "packs/parking/41.sqlite.gz",
+     "bytes": 251998,
+     "sha256": "c31d53dcfe6c977e91c7fb2a7c9993d25727fd9cc79b2978be09292e1a4dbf09",
+     "stores": 3464,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-42",
+     "region_code": "42",
+     "region_name": "강원특별자치도",
+     "path": "packs/parking/42.sqlite.gz",
+     "bytes": 118942,
+     "sha256": "9b4666f1d28a768ec574d825835f386cdcf4c8af63ec77aca079fde931cf5a8d",
+     "stores": 1418,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-43",
+     "region_code": "43",
+     "region_name": "충청북도",
+     "path": "packs/parking/43.sqlite.gz",
+     "bytes": 59375,
+     "sha256": "5bd7191772e7149cb571ed4d77116ec46f20dbee0a430aaf4afadf7a36afdb23",
+     "stores": 739,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-44",
+     "region_code": "44",
+     "region_name": "충청남도",
+     "path": "packs/parking/44.sqlite.gz",
+     "bytes": 92190,
+     "sha256": "9a513060823cffc582a814e1bf3e4f4f15267699d2b1309e229c9d2d38ce3925",
+     "stores": 1166,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-45",
+     "region_code": "45",
+     "region_name": "전북특별자치도",
+     "path": "packs/parking/45.sqlite.gz",
+     "bytes": 68696,
+     "sha256": "b235cbd7260aff90e4c18438435eaf80c0d4fe0465ce4bc75ab256e46910e0df",
+     "stores": 808,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-46",
+     "region_code": "46",
+     "region_name": "전남·광주",
+     "path": "packs/parking/46.sqlite.gz",
+     "bytes": 132581,
+     "sha256": "99e6282703191cb671d371cc68a1637c6f99235ce5ed2ef3d7c8e5f890c8b6e6",
+     "stores": 1923,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-47",
+     "region_code": "47",
+     "region_name": "경상북도",
+     "path": "packs/parking/47.sqlite.gz",
+     "bytes": 152375,
+     "sha256": "b5f74cadecb1352ef2af6eb0242e9e435ae65bfcbd7e3807742da2e966f07670",
+     "stores": 2053,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-48",
+     "region_code": "48",
+     "region_name": "경상남도",
+     "path": "packs/parking/48.sqlite.gz",
+     "bytes": 115805,
+     "sha256": "0f80406517479ea9dff2be402259d51a625a1fde1a4cc7005761303784a9ffbd",
+     "stores": 1407,
+     "version": "20261208.87a1f0af"
+    },
+    {
+     "id": "parking-50",
+     "region_code": "50",
+     "region_name": "제주특별자치도",
+     "path": "packs/parking/50.sqlite.gz",
+     "bytes": 120979,
+     "sha256": "c0d1372310aebf7a29fef5d627cf11207e8fdafa42edcb69e56dd45ea019dac5",
+     "stores": 1657,
+     "version": "20261208.87a1f0af"
+    }
+   ],
+   "regions": [
+    {
+     "code": "11",
+     "name": "서울특별시",
+     "stores": 858,
+     "areas": [
+      {
+       "name": "강남구",
+       "stores": 67
+      },
+      {
+       "name": "구로구",
+       "stores": 65
+      },
+      {
+       "name": "중구",
+       "stores": 60
+      },
+      {
+       "name": "양천구",
+       "stores": 60
+      },
+      {
+       "name": "관악구",
+       "stores": 52
+      },
+      {
+       "name": "금천구",
+       "stores": 50
+      },
+      {
+       "name": "도봉구",
+       "stores": 44
+      },
+      {
+       "name": "영등포구",
+       "stores": 41
+      },
+      {
+       "name": "서초구",
+       "stores": 39
+      },
+      {
+       "name": "강서구",
+       "stores": 37
+      },
+      {
+       "name": "강북구",
+       "stores": 36
+      },
+      {
+       "name": "종로구",
+       "stores": 32
+      },
+      {
+       "name": "서대문구",
+       "stores": 32
+      },
+      {
+       "name": "마포구",
+       "stores": 31
+      },
+      {
+       "name": "용산구",
+       "stores": 26
+      },
+      {
+       "name": "노원구",
+       "stores": 26
+      },
+      {
+       "name": "송파구",
+       "stores": 25
+      },
+      {
+       "name": "중랑구",
+       "stores": 25
+      },
+      {
+       "name": "강동구",
+       "stores": 23
+      },
+      {
+       "name": "동대문구",
+       "stores": 22
+      },
+      {
+       "name": "동작구",
+       "stores": 18
+      },
+      {
+       "name": "광진구",
+       "stores": 18
+      },
+      {
+       "name": "은평구",
+       "stores": 14
+      },
+      {
+       "name": "성북구",
+       "stores": 12
+      },
+      {
+       "name": "기타",
+       "stores": 1
+      },
+      {
+       "name": "성동구",
+       "stores": 1
+      },
+      {
+       "name": "영주시",
+       "stores": 1
+      }
+     ],
+     "bytes": 67965
+    },
+    {
+     "code": "26",
+     "name": "부산광역시",
+     "stores": 654,
+     "areas": [
+      {
+       "name": "해운대구",
+       "stores": 166
+      },
+      {
+       "name": "강서구",
+       "stores": 97
+      },
+      {
+       "name": "기장군",
+       "stores": 61
+      },
+      {
+       "name": "동구",
+       "stores": 59
+      },
+      {
+       "name": "서구",
+       "stores": 43
+      },
+      {
+       "name": "사상구",
+       "stores": 32
+      },
+      {
+       "name": "사하구",
+       "stores": 32
+      },
+      {
+       "name": "영도구",
+       "stores": 31
+      },
+      {
+       "name": "북구",
+       "stores": 29
+      },
+      {
+       "name": "금정구",
+       "stores": 28
+      },
+      {
+       "name": "중구",
+       "stores": 26
+      },
+      {
+       "name": "연제구",
+       "stores": 14
+      },
+      {
+       "name": "동래구",
+       "stores": 12
+      },
+      {
+       "name": "진구",
+       "stores": 9
+      },
+      {
+       "name": "남구",
+       "stores": 7
+      },
+      {
+       "name": "수영구",
+       "stores": 7
+      },
+      {
+       "name": "기타",
+       "stores": 1
+      }
+     ],
+     "bytes": 54339
+    },
+    {
+     "code": "27",
+     "name": "대구광역시",
+     "stores": 1091,
+     "areas": [
+      {
+       "name": "북구",
+       "stores": 295
+      },
+      {
+       "name": "달성군",
+       "stores": 233
+      },
+      {
+       "name": "중구",
+       "stores": 151
+      },
+      {
+       "name": "달서구",
+       "stores": 121
+      },
+      {
+       "name": "서구",
+       "stores": 85
+      },
+      {
+       "name": "군위군",
+       "stores": 61
+      },
+      {
+       "name": "동구",
+       "stores": 59
+      },
+      {
+       "name": "수성구",
+       "stores": 45
+      },
+      {
+       "name": "남구",
+       "stores": 40
+      },
+      {
+       "name": "영천시",
+       "stores": 1
+      }
+     ],
+     "bytes": 87136
+    },
+    {
+     "code": "28",
+     "name": "인천광역시",
+     "stores": 1028,
+     "areas": [
+      {
+       "name": "남동구",
+       "stores": 250
+      },
+      {
+       "name": "중구",
+       "stores": 179
+      },
+      {
+       "name": "미추홀구",
+       "stores": 164
+      },
+      {
+       "name": "부평구",
+       "stores": 87
+      },
+      {
+       "name": "연수구",
+       "stores": 77
+      },
+      {
+       "name": "계양구",
+       "stores": 73
+      },
+      {
+       "name": "제물포구",
+       "stores": 65
+      },
+      {
+       "name": "강화군",
+       "stores": 61
+      },
+      {
+       "name": "옹진군",
+       "stores": 48
+      },
+      {
+       "name": "서해구",
+       "stores": 17
+      },
+      {
+       "name": "영종구",
+       "stores": 4
+      },
+      {
+       "name": "서구",
+       "stores": 2
+      },
+      {
+       "name": "논산시",
+       "stores": 1
+      }
+     ],
+     "bytes": 73631
+    },
+    {
+     "code": "29",
+     "name": "광주광역시",
+     "stores": 352,
+     "areas": [
+      {
+       "name": "동구",
+       "stores": 297
+      },
+      {
+       "name": "시",
+       "stores": 55
+      }
+     ],
+     "bytes": 26275
+    },
+    {
+     "code": "30",
+     "name": "대전광역시",
+     "stores": 570,
+     "areas": [
+      {
+       "name": "중구",
+       "stores": 185
+      },
+      {
+       "name": "유성구",
+       "stores": 145
+      },
+      {
+       "name": "서구",
+       "stores": 116
+      },
+      {
+       "name": "동구",
+       "stores": 96
+      },
+      {
+       "name": "대덕구",
+       "stores": 27
+      },
+      {
+       "name": "청도군",
+       "stores": 1
+      }
+     ],
+     "bytes": 46821
+    },
+    {
+     "code": "31",
+     "name": "울산광역시",
+     "stores": 405,
+     "areas": [
+      {
+       "name": "북구",
+       "stores": 115
+      },
+      {
+       "name": "동구",
+       "stores": 114
+      },
+      {
+       "name": "울주군",
+       "stores": 87
+      },
+      {
+       "name": "남구",
+       "stores": 58
+      },
+      {
+       "name": "중구",
+       "stores": 31
+      }
+     ],
+     "bytes": 32851
+    },
+    {
+     "code": "36",
+     "name": "세종특별자치시",
+     "stores": 106,
+     "areas": [
+      {
+       "name": "기타",
+       "stores": 102
+      },
+      {
+       "name": "여주시",
+       "stores": 4
+      }
+     ],
+     "bytes": 7049
+    },
+    {
+     "code": "41",
+     "name": "경기도",
+     "stores": 3464,
+     "areas": [
+      {
+       "name": "안산시 단원구",
+       "stores": 674
+      },
+      {
+       "name": "시흥시",
+       "stores": 199
+      },
+      {
+       "name": "안산시 상록구",
+       "stores": 198
+      },
+      {
+       "name": "남양주시",
+       "stores": 168
+      },
+      {
+       "name": "평택시",
+       "stores": 161
+      },
+      {
+       "name": "파주시",
+       "stores": 155
+      },
+      {
+       "name": "이천시",
+       "stores": 115
+      },
+      {
+       "name": "과천시",
+       "stores": 98
+      },
+      {
+       "name": "용인시 처인구",
+       "stores": 93
+      },
+      {
+       "name": "성남시 중원구",
+       "stores": 89
+      },
+      {
+       "name": "양주시",
+       "stores": 86
+      },
+      {
+       "name": "용인시 기흥구",
+       "stores": 82
+      },
+      {
+       "name": "포천시",
+       "stores": 82
+      },
+      {
+       "name": "안양시 만안구",
+       "stores": 80
+      },
+      {
+       "name": "군포시",
+       "stores": 80
+      },
+      {
+       "name": "의정부시",
+       "stores": 72
+      },
+      {
+       "name": "동두천시",
+       "stores": 63
+      },
+      {
+       "name": "부천시 원미구",
+       "stores": 62
+      },
+      {
+       "name": "의왕시",
+       "stores": 55
+      },
+      {
+       "name": "성남시 수정구",
+       "stores": 54
+      },
+      {
+       "name": "안성시",
+       "stores": 52
+      },
+      {
+       "name": "화성시 동탄구",
+       "stores": 52
+      },
+      {
+       "name": "양평군",
+       "stores": 51
+      },
+      {
+       "name": "김포시",
+       "stores": 50
+      },
+      {
+       "name": "가평군",
+       "stores": 49
+      },
+      {
+       "name": "안양시 동안구",
+       "stores": 45
+      },
+      {
+       "name": "오산시",
+       "stores": 44
+      },
+      {
+       "name": "화성시 만세구",
+       "stores": 44
+      },
+      {
+       "name": "용인시 수지구",
+       "stores": 39
+      },
+      {
+       "name": "여주시",
+       "stores": 36
+      },
+      {
+       "name": "하남시",
+       "stores": 35
+      },
+      {
+       "name": "고양시 덕양구",
+       "stores": 35
+      },
+      {
+       "name": "고양시 일산동구",
+       "stores": 35
+      },
+      {
+       "name": "광명시",
+       "stores": 28
+      },
+      {
+       "name": "부천시 소사구",
+       "stores": 24
+      },
+      {
+       "name": "부천시 오정구",
+       "stores": 23
+      },
+      {
+       "name": "성남시 분당구",
+       "stores": 21
+      },
+      {
+       "name": "화성시 병점구",
+       "stores": 18
+      },
+      {
+       "name": "고양시 일산서구",
+       "stores": 18
+      },
+      {
+       "name": "수원시 팔달구",
+       "stores": 17
+      },
+      {
+       "name": "구리시",
+       "stores": 15
+      },
+      {
+       "name": "수원시 영통구",
+       "stores": 15
+      },
+      {
+       "name": "수원시 장안구",
+       "stores": 14
+      },
+      {
+       "name": "화성시 효행구",
+       "stores": 13
+      },
+      {
+       "name": "수원시 권선구",
+       "stores": 13
+      },
+      {
+       "name": "연천군",
+       "stores": 10
+      },
+      {
+       "name": "안산시",
+       "stores": 1
+      },
+      {
+       "name": "기타",
+       "stores": 1
+      }
+     ],
+     "bytes": 251998
+    },
+    {
+     "code": "42",
+     "name": "강원특별자치도",
+     "stores": 1418,
+     "areas": [
+      {
+       "name": "평창군",
+       "stores": 179
+      },
+      {
+       "name": "강릉시",
+       "stores": 170
+      },
+      {
+       "name": "영월군",
+       "stores": 153
+      },
+      {
+       "name": "고성군",
+       "stores": 124
+      },
+      {
+       "name": "원주시",
+       "stores": 118
+      },
+      {
+       "name": "양양군",
+       "stores": 103
+      },
+      {
+       "name": "춘천시",
+       "stores": 89
+      },
+      {
+       "name": "태백시",
+       "stores": 69
+      },
+      {
+       "name": "홍천군",
+       "stores": 67
+      },
+      {
+       "name": "횡성군",
+       "stores": 63
+      },
+      {
+       "name": "정선군",
+       "stores": 57
+      },
+      {
+       "name": "양구군",
+       "stores": 53
+      },
+      {
+       "name": "철원군",
+       "stores": 42
+      },
+      {
+       "name": "화천군",
+       "stores": 38
+      },
+      {
+       "name": "인제군",
+       "stores": 32
+      },
+      {
+       "name": "동해시",
+       "stores": 24
+      },
+      {
+       "name": "속초시",
+       "stores": 24
+      },
+      {
+       "name": "삼척시",
+       "stores": 13
+      }
+     ],
+     "bytes": 118942
+    },
+    {
+     "code": "43",
+     "name": "충청북도",
+     "stores": 739,
+     "areas": [
+      {
+       "name": "청주시 흥덕구",
+       "stores": 155
+      },
+      {
+       "name": "청주시 청원구",
+       "stores": 122
+      },
+      {
+       "name": "청주시 상당구",
+       "stores": 90
+      },
+      {
+       "name": "영동군",
+       "stores": 86
+      },
+      {
+       "name": "청주시 서원구",
+       "stores": 73
+      },
+      {
+       "name": "증평군",
+       "stores": 35
+      },
+      {
+       "name": "괴산군",
+       "stores": 31
+      },
+      {
+       "name": "음성군",
+       "stores": 29
+      },
+      {
+       "name": "단양군",
+       "stores": 29
+      },
+      {
+       "name": "제천시",
+       "stores": 22
+      },
+      {
+       "name": "보은군",
+       "stores": 22
+      },
+      {
+       "name": "옥천군",
+       "stores": 21
+      },
+      {
+       "name": "진천군",
+       "stores": 16
+      },
+      {
+       "name": "충주시",
+       "stores": 7
+      },
+      {
+       "name": "청주시",
+       "stores": 1
+      }
+     ],
+     "bytes": 59375
+    },
+    {
+     "code": "44",
+     "name": "충청남도",
+     "stores": 1166,
+     "areas": [
+      {
+       "name": "서산시",
+       "stores": 223
+      },
+      {
+       "name": "공주시",
+       "stores": 184
+      },
+      {
+       "name": "논산시",
+       "stores": 128
+      },
+      {
+       "name": "예산군",
+       "stores": 89
+      },
+      {
+       "name": "홍성군",
+       "stores": 78
+      },
+      {
+       "name": "부여군",
+       "stores": 72
+      },
+      {
+       "name": "아산시",
+       "stores": 71
+      },
+      {
+       "name": "천안시 동남구",
+       "stores": 59
+      },
+      {
+       "name": "보령시",
+       "stores": 53
+      },
+      {
+       "name": "천안시 서북구",
+       "stores": 50
+      },
+      {
+       "name": "태안군",
+       "stores": 37
+      },
+      {
+       "name": "금산군",
+       "stores": 36
+      },
+      {
+       "name": "서천군",
+       "stores": 28
+      },
+      {
+       "name": "청양군",
+       "stores": 25
+      },
+      {
+       "name": "계룡시",
+       "stores": 22
+      },
+      {
+       "name": "당진시",
+       "stores": 10
+      },
+      {
+       "name": "기타",
+       "stores": 1
+      }
+     ],
+     "bytes": 92190
+    },
+    {
+     "code": "45",
+     "name": "전북특별자치도",
+     "stores": 808,
+     "areas": [
+      {
+       "name": "군산시",
+       "stores": 177
+      },
+      {
+       "name": "익산시",
+       "stores": 120
+      },
+      {
+       "name": "전주시 완산구",
+       "stores": 63
+      },
+      {
+       "name": "남원시",
+       "stores": 54
+      },
+      {
+       "name": "전주시 덕진구",
+       "stores": 54
+      },
+      {
+       "name": "임실군",
+       "stores": 48
+      },
+      {
+       "name": "무주군",
+       "stores": 42
+      },
+      {
+       "name": "부안군",
+       "stores": 37
+      },
+      {
+       "name": "고창군",
+       "stores": 37
+      },
+      {
+       "name": "완주군",
+       "stores": 37
+      },
+      {
+       "name": "순창군",
+       "stores": 36
+      },
+      {
+       "name": "김제시",
+       "stores": 36
+      },
+      {
+       "name": "장수군",
+       "stores": 31
+      },
+      {
+       "name": "정읍시",
+       "stores": 24
+      },
+      {
+       "name": "진안군",
+       "stores": 10
+      },
+      {
+       "name": "기타",
+       "stores": 2
+      }
+     ],
+     "bytes": 68696
+    },
+    {
+     "code": "46",
+     "name": "전남·광주",
+     "stores": 1923,
+     "areas": [
+      {
+       "name": "광양시",
+       "stores": 560
+      },
+      {
+       "name": "신안군",
+       "stores": 171
+      },
+      {
+       "name": "곡성군",
+       "stores": 149
+      },
+      {
+       "name": "북구",
+       "stores": 85
+      },
+      {
+       "name": "나주시",
+       "stores": 84
+      },
+      {
+       "name": "영광군",
+       "stores": 77
+      },
+      {
+       "name": "진도군",
+       "stores": 74
+      },
+      {
+       "name": "보성군",
+       "stores": 73
+      },
+      {
+       "name": "장성군",
+       "stores": 70
+      },
+      {
+       "name": "서구",
+       "stores": 70
+      },
+      {
+       "name": "광산구",
+       "stores": 63
+      },
+      {
+       "name": "목포시",
+       "stores": 60
+      },
+      {
+       "name": "담양군",
+       "stores": 52
+      },
+      {
+       "name": "영암군",
+       "stores": 49
+      },
+      {
+       "name": "해남군",
+       "stores": 47
+      },
+      {
+       "name": "여수시",
+       "stores": 37
+      },
+      {
+       "name": "완도군",
+       "stores": 36
+      },
+      {
+       "name": "고흥군",
+       "stores": 33
+      },
+      {
+       "name": "구례군",
+       "stores": 33
+      },
+      {
+       "name": "남구",
+       "stores": 27
+      },
+      {
+       "name": "순천시",
+       "stores": 26
+      },
+      {
+       "name": "장흥군",
+       "stores": 13
+      },
+      {
+       "name": "함평군",
+       "stores": 12
+      },
+      {
+       "name": "화순군",
+       "stores": 10
+      },
+      {
+       "name": "강진군",
+       "stores": 8
+      },
+      {
+       "name": "무안군",
+       "stores": 3
+      },
+      {
+       "name": "동구",
+       "stores": 1
+      }
+     ],
+     "bytes": 132581
+    },
+    {
+     "code": "47",
+     "name": "경상북도",
+     "stores": 2053,
+     "areas": [
+      {
+       "name": "구미시",
+       "stores": 245
+      },
+      {
+       "name": "포항시 남구",
+       "stores": 233
+      },
+      {
+       "name": "포항시 북구",
+       "stores": 219
+      },
+      {
+       "name": "경산시",
+       "stores": 208
+      },
+      {
+       "name": "경주시",
+       "stores": 178
+      },
+      {
+       "name": "칠곡군",
+       "stores": 138
+      },
+      {
+       "name": "안동시",
+       "stores": 132
+      },
+      {
+       "name": "영천시",
+       "stores": 118
+      },
+      {
+       "name": "영주시",
+       "stores": 93
+      },
+      {
+       "name": "의성군",
+       "stores": 62
+      },
+      {
+       "name": "울진군",
+       "stores": 62
+      },
+      {
+       "name": "문경시",
+       "stores": 59
+      },
+      {
+       "name": "봉화군",
+       "stores": 52
+      },
+      {
+       "name": "청도군",
+       "stores": 51
+      },
+      {
+       "name": "고령군",
+       "stores": 39
+      },
+      {
+       "name": "김천시",
+       "stores": 34
+      },
+      {
+       "name": "청송군",
+       "stores": 28
+      },
+      {
+       "name": "상주시",
+       "stores": 26
+      },
+      {
+       "name": "영양군",
+       "stores": 25
+      },
+      {
+       "name": "성주군",
+       "stores": 20
+      },
+      {
+       "name": "예천군",
+       "stores": 20
+      },
+      {
+       "name": "영덕군",
+       "stores": 6
+      },
+      {
+       "name": "울릉군",
+       "stores": 4
+      },
+      {
+       "name": "포항시",
+       "stores": 1
+      }
+     ],
+     "bytes": 152375
+    },
+    {
+     "code": "48",
+     "name": "경상남도",
+     "stores": 1407,
+     "areas": [
+      {
+       "name": "산청군",
+       "stores": 233
+      },
+      {
+       "name": "합천군",
+       "stores": 186
+      },
+      {
+       "name": "창녕군",
+       "stores": 113
+      },
+      {
+       "name": "양산시",
+       "stores": 102
+      },
+      {
+       "name": "김해시",
+       "stores": 102
+      },
+      {
+       "name": "의령군",
+       "stores": 96
+      },
+      {
+       "name": "거창군",
+       "stores": 74
+      },
+      {
+       "name": "진주시",
+       "stores": 62
+      },
+      {
+       "name": "남해군",
+       "stores": 62
+      },
+      {
+       "name": "하동군",
+       "stores": 60
+      },
+      {
+       "name": "함양군",
+       "stores": 56
+      },
+      {
+       "name": "통영시",
+       "stores": 49
+      },
+      {
+       "name": "거제시",
+       "stores": 39
+      },
+      {
+       "name": "창원시 성산구",
+       "stores": 33
+      },
+      {
+       "name": "함안군",
+       "stores": 31
+      },
+      {
+       "name": "밀양시",
+       "stores": 28
+      },
+      {
+       "name": "창원시 마산합포구",
+       "stores": 22
+      },
+      {
+       "name": "창원시 의창구",
+       "stores": 18
+      },
+      {
+       "name": "고성군",
+       "stores": 15
+      },
+      {
+       "name": "창원시 마산회원구",
+       "stores": 10
+      },
+      {
+       "name": "사천시",
+       "stores": 9
+      },
+      {
+       "name": "창원시 진해구",
+       "stores": 7
+      }
+     ],
+     "bytes": 115805
+    },
+    {
+     "code": "50",
+     "name": "제주특별자치도",
+     "stores": 1657,
+     "areas": [
+      {
+       "name": "시",
+       "stores": 1544
+      },
+      {
+       "name": "서귀포시",
+       "stores": 113
+      }
+     ],
+     "bytes": 120979
+    }
+   ],
+   "_problems": []
+  }
+ ],
+ "total_bytes": 16696143,
+ "total_stores": 303390
+}
