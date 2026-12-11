@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-11T18:07:27+09:00",
+ "generated_at": "2026-12-11T18:30:13+09:00",
  "base_url": "https://raw.githubusercontent.com/JungKyungMo/PayMap-data/main/",
  "app_min_version": "1.0.0",
  "regions": [
@@ -2402,7 +2402,7 @@
    "refresh_days": 30,
    "payment_code": "",
    "store_count": 510747,
-   "bytes": 46974241,
+   "bytes": 46973927,
    "packs": [
     {
      "id": "localcurrency-11110",
@@ -2737,10 +2737,10 @@
      "sido_name": "경기도",
      "payment_code": "LOCAL_SEONGNAM",
      "path": "packs/localcurrency/41131.sqlite.gz",
-     "bytes": 369985,
-     "sha256": "13406821e65a8a328a35b4b80215658c9806e5fa80c28be69f17e4f6a16d2f4e",
+     "bytes": 369930,
+     "sha256": "e80f2916ff004028dcea94ca980ea3c9f4c02c3e71e9fa44b7122b59a361a391",
      "stores": 5563,
-     "version": "20261211.19f524a2"
+     "version": "20261211.068fe0b5"
     },
     {
      "id": "localcurrency-41133",
@@ -2750,10 +2750,10 @@
      "sido_name": "경기도",
      "payment_code": "LOCAL_SEONGNAM",
      "path": "packs/localcurrency/41133.sqlite.gz",
-     "bytes": 362780,
-     "sha256": "7ca2e2a23cc4fef0f17b19eb73d38ad57b1317f9f8dcfca28627183522961423",
+     "bytes": 362704,
+     "sha256": "c90cf0dc98d39d093e1da688cf57ecea758410444c058c24db7a1e5e7e359c51",
      "stores": 5901,
-     "version": "20261211.888d2ba0"
+     "version": "20261211.2122dd2c"
     },
     {
      "id": "localcurrency-41135",
@@ -2763,10 +2763,10 @@
      "sido_name": "경기도",
      "payment_code": "LOCAL_SEONGNAM",
      "path": "packs/localcurrency/41135.sqlite.gz",
-     "bytes": 855934,
-     "sha256": "80cb39ba12dbd73235b4327bf33b7a3c84c7dbfe31220e0813152679c47719aa",
+     "bytes": 855751,
+     "sha256": "cdc4c634ca29e3a424689a491e6df1172aeb56c0767092cb309d9ce864a9bb7f",
      "stores": 12446,
-     "version": "20261211.b0442cf2"
+     "version": "20261211.608e6eb2"
     },
     {
      "id": "localcurrency-41310",
@@ -3783,7 +3783,7 @@
      "payment_code": "ONNURI",
      "path": "packs/onnuri/41131.sqlite.gz",
      "bytes": 41961,
-     "sha256": "764a4f15cd6755d24adeb37d13a87adb84fa4885989ac8d45bcafce7647cf43f",
+     "sha256": "793c9451ca870ebc8fd58619bd34c4ff822c105cc0e1381464c795279d353568",
      "stores": 815,
      "version": "20261211.ff4f9259"
     },
@@ -3795,8 +3795,8 @@
      "sido_name": "경기도",
      "payment_code": "ONNURI",
      "path": "packs/onnuri/41133.sqlite.gz",
-     "bytes": 26162,
-     "sha256": "20d51e3bc977653e5fc82e0ff2aa2971ccb9e270ee4efb2003334b8699a0ed19",
+     "bytes": 26163,
+     "sha256": "526305dd824db8c0bdd1dbd075bcbbb2046e718be52a061fec76859186a3fb94",
      "stores": 508,
      "version": "20261211.10693c78"
     },
@@ -3808,8 +3808,8 @@
      "sido_name": "경기도",
      "payment_code": "ONNURI",
      "path": "packs/onnuri/41135.sqlite.gz",
-     "bytes": 47665,
-     "sha256": "636d48bd37cd44b3506d049076c1c99a2a9b5589f134579702f0c07df6c7a333",
+     "bytes": 47664,
+     "sha256": "d5e740d5287bd452a01992173b1a461e6af1c4717b4eeb7911ec407825b8537c",
      "stores": 909,
      "version": "20261211.94a64557"
     },
@@ -6052,7 +6052,7 @@
    "refresh_days": 90,
    "payment_code": "GOOD_PRICE",
    "store_count": 12934,
-   "bytes": 1160557,
+   "bytes": 1160560,
    "packs": [
     {
      "id": "goodprice-11110",
@@ -7050,8 +7050,8 @@
      "sido_name": "경기도",
      "payment_code": "GOOD_PRICE",
      "path": "packs/goodprice/41131.sqlite.gz",
-     "bytes": 3281,
-     "sha256": "08ff024b02b43d289121973b2a139f018a0c0d2be5213e01cf0fa72870149a32",
+     "bytes": 3283,
+     "sha256": "78cfecb37cde2ff5af9768bf6365a84d6c9e96a5a9f2ec5e91757ae95e6b7f07",
      "stores": 29,
      "version": "20261211.2bded45c"
     },
@@ -7064,7 +7064,7 @@
      "payment_code": "GOOD_PRICE",
      "path": "packs/goodprice/41133.sqlite.gz",
      "bytes": 2261,
-     "sha256": "5b41072b1cc81e88ddf1792c02efdcd18c7d330d11e6917e52d30560636ef1b3",
+     "sha256": "94db207c8a9a485a683524f8fe7074721dc6a0e80d1be74b929b87469b09a7e8",
      "stores": 16,
      "version": "20261211.dbd239e5"
     },
@@ -7076,8 +7076,8 @@
      "sido_name": "경기도",
      "payment_code": "GOOD_PRICE",
      "path": "packs/goodprice/41135.sqlite.gz",
-     "bytes": 2846,
-     "sha256": "2ac8dc42a7849f693d7cd904e19171a2232600267834c375c52c669d2eec5529",
+     "bytes": 2847,
+     "sha256": "f60d030666edfcf890d1adef508c7d23e6af026075a6df8ab28cd7b40abc5b91",
      "stores": 21,
      "version": "20261211.4d6dbd62"
     },
@@ -9333,7 +9333,7 @@
    "refresh_days": 365,
    "payment_code": "BAEKNYEON",
    "store_count": 1506,
-   "bytes": 352773,
+   "bytes": 352776,
    "packs": [
     {
      "id": "baeknyeon-11110",
@@ -10305,8 +10305,8 @@
      "sido_name": "경기도",
      "payment_code": "BAEKNYEON",
      "path": "packs/baeknyeon/41131.sqlite.gz",
-     "bytes": 1421,
-     "sha256": "0cb82086163f0beac5e7ddb852e486c8b9242becd8f0d6ccbe2516acd1937371",
+     "bytes": 1423,
+     "sha256": "64803b06ae915d295ae668aa9c22131b0da65cac9c5da9c9d6048d8c7d97211e",
      "stores": 5,
      "version": "20261211.7df6e49a"
     },
@@ -10318,8 +10318,8 @@
      "sido_name": "경기도",
      "payment_code": "BAEKNYEON",
      "path": "packs/baeknyeon/41133.sqlite.gz",
-     "bytes": 1815,
-     "sha256": "eaf1b0ad8e6fec0f0cff154f363ead8498f0c36c381379e1180c0ed9f163e3da",
+     "bytes": 1814,
+     "sha256": "34eeffd060dafe67f5562b19bfd86f8a712f22119e981320a16f86eaee7fa958",
      "stores": 13,
      "version": "20261211.f326312d"
     },
@@ -10331,8 +10331,8 @@
      "sido_name": "경기도",
      "payment_code": "BAEKNYEON",
      "path": "packs/baeknyeon/41135.sqlite.gz",
-     "bytes": 1194,
-     "sha256": "4d28e5b3e69ba1d03b453697f15d975da414867d1730c73e3abb78cb4409a8b2",
+     "bytes": 1196,
+     "sha256": "8f4599bd0ff23a77daaf0fd2b756ecee11686798ca7d1ef7dd93cee3ac112edb",
      "stores": 2,
      "version": "20261211.0c755c7b"
     },
@@ -12354,7 +12354,7 @@
    "refresh_days": 180,
    "payment_code": "EXEMPLARY",
    "store_count": 11139,
-   "bytes": 1391341,
+   "bytes": 1391344,
    "packs": [
     {
      "id": "exemplary-11110",
@@ -13235,8 +13235,8 @@
      "sido_name": "경기도",
      "payment_code": "EXEMPLARY",
      "path": "packs/exemplary/41131.sqlite.gz",
-     "bytes": 4541,
-     "sha256": "d0f5c29ba6d9825bc5798c56f19cb973c724c23e4a81589187abceedadd72020",
+     "bytes": 4543,
+     "sha256": "64b616e2e524ade5c81fb4461b44f9839505b69d67c3b0a2ac15a27aa5418378",
      "stores": 31,
      "version": "20261211.4e8faaa1"
     },
@@ -13249,7 +13249,7 @@
      "payment_code": "EXEMPLARY",
      "path": "packs/exemplary/41133.sqlite.gz",
      "bytes": 6239,
-     "sha256": "37e1af622f036cf761fe84be5256708be894682759f645402c28e2b8014afeaa",
+     "sha256": "207dd6812fc1393b52016d4c61df8a10eab2268f688665b89f0dda022bb945b0",
      "stores": 50,
      "version": "20261211.a192b57c"
     },
@@ -13261,8 +13261,8 @@
      "sido_name": "경기도",
      "payment_code": "EXEMPLARY",
      "path": "packs/exemplary/41135.sqlite.gz",
-     "bytes": 12113,
-     "sha256": "43ca7c6a57dafc0a2f609868b8a942b355e12c093f194427d1a594cbc549680d",
+     "bytes": 12114,
+     "sha256": "ad96e1d49e561a27954a82943b5b72dc8c69ad5f2e3ab50ec792a392d715335b",
      "stores": 103,
      "version": "20261211.b50ab2ed"
     },
@@ -15492,7 +15492,7 @@
    "refresh_days": 180,
    "payment_code": "PARKING",
    "store_count": 19474,
-   "bytes": 1788176,
+   "bytes": 1788180,
    "packs": [
     {
      "id": "parking-11110",
@@ -16490,10 +16490,10 @@
      "sido_name": "경기도",
      "payment_code": "PARKING",
      "path": "packs/parking/41131.sqlite.gz",
-     "bytes": 4909,
-     "sha256": "cd931a3a3ddcb8c2e730aed97cf12f61e23cbf709574606edc510e7955be3322",
+     "bytes": 4912,
+     "sha256": "cae8752974c8136befc1677cb5407694578a3feafba2e44d31d4a3f571b67d9d",
      "stores": 54,
-     "version": "20261211.aa0f4ce0"
+     "version": "20261211.da6bf468"
     },
     {
      "id": "parking-41133",
@@ -16503,10 +16503,10 @@
      "sido_name": "경기도",
      "payment_code": "PARKING",
      "path": "packs/parking/41133.sqlite.gz",
-     "bytes": 7153,
-     "sha256": "a814f48bf404482d9f1d42d9dacc13c87a3031014787e3ba389d38676c7ea2e1",
+     "bytes": 7152,
+     "sha256": "86d9c1425eea99fe36b3d3f2a44dbfa2bd0653ec99504799929c3d9f7fc0ac18",
      "stores": 89,
-     "version": "20261211.f3ce5030"
+     "version": "20261211.0ac21635"
     },
     {
      "id": "parking-41135",
@@ -16516,10 +16516,10 @@
      "sido_name": "경기도",
      "payment_code": "PARKING",
      "path": "packs/parking/41135.sqlite.gz",
-     "bytes": 2700,
-     "sha256": "bfebae9e7cc2ebe1626cf8c235643e4879d9531be48bb1ddd62a9035423f5630",
+     "bytes": 2702,
+     "sha256": "8b9652c192bd48be666b4ac0cec867a68c887c71a55b3a843b21148e7a716eb1",
      "stores": 21,
-     "version": "20261211.dc3d8645"
+     "version": "20261211.22652920"
     },
     {
      "id": "parking-41150",
@@ -18812,7 +18812,7 @@
    "refresh_days": 7,
    "payment_code": "TONGKEUN",
    "store_count": 5544,
-   "bytes": 329874,
+   "bytes": 329821,
    "packs": [
     {
      "id": "tongkeun-41131",
@@ -18822,8 +18822,8 @@
      "sido_name": "경기도",
      "payment_code": "TONGKEUN",
      "path": "packs/tongkeun/41131.sqlite.gz",
-     "bytes": 45240,
-     "sha256": "1382a15a6deff414b96127ec5f2b91d1a21e0e148da7b285e9ab0edd0e7daa03",
+     "bytes": 45241,
+     "sha256": "a601df85943afd88994071a6c92ea9d6f5d41e6e836169619475476a06f9869b",
      "stores": 754,
      "version": "20261211.7e29ce00"
     },
@@ -18835,10 +18835,10 @@
      "sido_name": "경기도",
      "payment_code": "TONGKEUN",
      "path": "packs/tongkeun/41133.sqlite.gz",
-     "bytes": 21177,
-     "sha256": "bb6108bea6143984488d143ec2b2661092dd3470b12a5da6215a5d8b398642ae",
+     "bytes": 21173,
+     "sha256": "bc4f8ad75522ce09485aff2348993c4fd7ce259b34f139883b8c105474340ad3",
      "stores": 375,
-     "version": "20261211.8c81e38a"
+     "version": "20261211.377fe3d8"
     },
     {
      "id": "tongkeun-41135",
@@ -18848,10 +18848,10 @@
      "sido_name": "경기도",
      "payment_code": "TONGKEUN",
      "path": "packs/tongkeun/41135.sqlite.gz",
-     "bytes": 164649,
-     "sha256": "a0c73b83f8b141079fcdca02e33a76d904efe732b10dd73dfa8c61d9950d570f",
+     "bytes": 164599,
+     "sha256": "cd1433e5b9e6a2f897a25bef5e016606905fe2b078df6de839a6222da551c71a",
      "stores": 2544,
-     "version": "20261211.495abc71"
+     "version": "20261211.8a1d7e11"
     },
     {
      "id": "tongkeun-41310",
@@ -18870,6 +18870,6 @@
    "skipped": {}
   }
  ],
- "total_bytes": 64358721,
+ "total_bytes": 64358367,
  "total_stores": 780798
 }
