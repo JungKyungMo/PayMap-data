@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-11T18:30:13+09:00",
+ "generated_at": "2026-12-11T19:56:15+09:00",
  "base_url": "https://raw.githubusercontent.com/JungKyungMo/PayMap-data/main/",
  "app_min_version": "1.0.0",
  "regions": [
@@ -6052,7 +6052,7 @@
    "refresh_days": 90,
    "payment_code": "GOOD_PRICE",
    "store_count": 12934,
-   "bytes": 1160560,
+   "bytes": 1160679,
    "packs": [
     {
      "id": "goodprice-11110",
@@ -6530,10 +6530,10 @@
      "sido_name": "부산광역시",
      "payment_code": "GOOD_PRICE",
      "path": "packs/goodprice/26440.sqlite.gz",
-     "bytes": 3475,
-     "sha256": "9f8e7af64195f0cabd6f57ae6d582b226ac26c2c4e7775531ac06a8d0dc83880",
+     "bytes": 3594,
+     "sha256": "71506d1ddb75ce549eb5251f55b26cbe9880936c7b9b17137704b0906540e4bc",
      "stores": 33,
-     "version": "20261208.8cacf754"
+     "version": "20261211.8fee192f"
     },
     {
      "id": "goodprice-26470",
@@ -15492,7 +15492,7 @@
    "refresh_days": 180,
    "payment_code": "PARKING",
    "store_count": 19474,
-   "bytes": 1788180,
+   "bytes": 1788913,
    "packs": [
     {
      "id": "parking-11110",
@@ -17504,10 +17504,10 @@
      "sido_name": "충청남도",
      "payment_code": "PARKING",
      "path": "packs/parking/44200.sqlite.gz",
-     "bytes": 6324,
-     "sha256": "38980ea4651f331e7e297c6bc213b500f1a4ce1bd338bba5530d94afdf4753f1",
+     "bytes": 6466,
+     "sha256": "4881fa55cda73273e21fb0f273c4385e3c4c53f8dd78f4a39899816d2766cacd",
      "stores": 71,
-     "version": "20261208.fb7209b1"
+     "version": "20261211.ae67db93"
     },
     {
      "id": "parking-44210",
@@ -17907,10 +17907,10 @@
      "sido_name": "전남광주통합특별시",
      "payment_code": "PARKING",
      "path": "packs/parking/46110.sqlite.gz",
-     "bytes": 5842,
-     "sha256": "fd68a6d6740c4a53af38a0121d520f7ecb58774b36d6d203f649b2a6a778f6aa",
+     "bytes": 5953,
+     "sha256": "7c81bab1151cf856fc0011d64bdf6b7bcf8128bb03096d224ee467bf2ffae7d5",
      "stores": 60,
-     "version": "20261208.7e73e9a1"
+     "version": "20261211.c41cccb4"
     },
     {
      "id": "parking-46130",
@@ -18258,10 +18258,10 @@
      "sido_name": "경상북도",
      "payment_code": "PARKING",
      "path": "packs/parking/47190.sqlite.gz",
-     "bytes": 21464,
-     "sha256": "661db07c9b2931f935665a94de91cca6391bcbc4f72586fc7ae5a11f308485f9",
+     "bytes": 21944,
+     "sha256": "e8ff9086284e7ec8b0d92c1bc24858312b768b30a45121c36551ad8e54e943b9",
      "stores": 245,
-     "version": "20261208.5c0f6304"
+     "version": "20261211.7a98a888"
     },
     {
      "id": "parking-47210",
@@ -18870,6 +18870,6 @@
    "skipped": {}
   }
  ],
- "total_bytes": 64358367,
+ "total_bytes": 64359219,
  "total_stores": 780798
 }

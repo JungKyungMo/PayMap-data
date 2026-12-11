@@ -1,0 +1,10070 @@
+{
+"_note": "PayMap-data 팩 품질 기준선 — verify_packs.py --update-baseline 으로 갱신합니다.",
+"updated_at": "2026-12-11T19:56:24+09:00",
+"packs": {
+"localcurrency-11110": {
+"stores": 20476,
+"median": [
+37.572906,
+126.99108
+],
+"region_code": "11110"
+},
+"localcurrency-11140": {
+"stores": 24032,
+"median": [
+37.563357,
+126.994239
+],
+"region_code": "11140"
+},
+"localcurrency-11170": {
+"stores": 14075,
+"median": [
+37.534723,
+126.972741
+],
+"region_code": "11170"
+},
+"localcurrency-11200": {
+"stores": 15526,
+"median": [
+37.549013,
+127.044242
+],
+"region_code": "11200"
+},
+"localcurrency-11215": {
+"stores": 16334,
+"median": [
+37.543401,
+127.081778
+],
+"region_code": "11215"
+},
+"localcurrency-11230": {
+"stores": 17177,
+"median": [
+37.577977,
+127.055425
+],
+"region_code": "11230"
+},
+"localcurrency-11260": {
+"stores": 15061,
+"median": [
+37.59623,
+127.087416
+],
+"region_code": "11260"
+},
+"localcurrency-11290": {
+"stores": 15347,
+"median": [
+37.602496,
+127.022434
+],
+"region_code": "11290"
+},
+"localcurrency-11305": {
+"stores": 11504,
+"median": [
+37.633549,
+127.023929
+],
+"region_code": "11305"
+},
+"localcurrency-11320": {
+"stores": 10275,
+"median": [
+37.65748,
+127.039451
+],
+"region_code": "11320"
+},
+"localcurrency-11350": {
+"stores": 16181,
+"median": [
+37.650873,
+127.06849
+],
+"region_code": "11350"
+},
+"localcurrency-11380": {
+"stores": 16091,
+"median": [
+37.608348,
+126.919059
+],
+"region_code": "11380"
+},
+"localcurrency-11410": {
+"stores": 12528,
+"median": [
+37.571822,
+126.936731
+],
+"region_code": "11410"
+},
+"localcurrency-11440": {
+"stores": 26738,
+"median": [
+37.554323,
+126.922382
+],
+"region_code": "11440"
+},
+"localcurrency-11470": {
+"stores": 16161,
+"median": [
+37.525419,
+126.862816
+],
+"region_code": "11470"
+},
+"localcurrency-11500": {
+"stores": 24291,
+"median": [
+37.556294,
+126.838903
+],
+"region_code": "11500"
+},
+"localcurrency-11530": {
+"stores": 18213,
+"median": [
+37.495812,
+126.878077
+],
+"region_code": "11530"
+},
+"localcurrency-11545": {
+"stores": 13832,
+"median": [
+37.468967,
+126.896912
+],
+"region_code": "11545"
+},
+"localcurrency-11560": {
+"stores": 23576,
+"median": [
+37.519985,
+126.903914
+],
+"region_code": "11560"
+},
+"localcurrency-11590": {
+"stores": 13362,
+"median": [
+37.498977,
+126.946586
+],
+"region_code": "11590"
+},
+"localcurrency-11620": {
+"stores": 17201,
+"median": [
+37.481535,
+126.937407
+],
+"region_code": "11620"
+},
+"localcurrency-11650": {
+"stores": 28380,
+"median": [
+37.490789,
+127.014654
+],
+"region_code": "11650"
+},
+"localcurrency-11680": {
+"stores": 45491,
+"median": [
+37.506048,
+127.041184
+],
+"region_code": "11680"
+},
+"localcurrency-11710": {
+"stores": 29853,
+"median": [
+37.502276,
+127.116696
+],
+"region_code": "11710"
+},
+"localcurrency-11740": {
+"stores": 18876,
+"median": [
+37.542089,
+127.137002
+],
+"region_code": "11740"
+},
+"localcurrency-41131": {
+"stores": 5563,
+"median": [
+37.44741,
+127.140455
+],
+"region_code": "41131"
+},
+"localcurrency-41133": {
+"stores": 5901,
+"median": [
+37.433746,
+127.147121
+],
+"region_code": "41133"
+},
+"localcurrency-41135": {
+"stores": 12446,
+"median": [
+37.377113,
+127.115681
+],
+"region_code": "41135"
+},
+"localcurrency-41310": {
+"stores": 6256,
+"median": [
+37.599593,
+127.13917
+],
+"region_code": "41310"
+},
+"onnuri-11110": {
+"stores": 1399,
+"median": [
+37.570668,
+127.00033
+],
+"region_code": "11110"
+},
+"onnuri-11140": {
+"stores": 4314,
+"median": [
+37.565589,
+127.00041
+],
+"region_code": "11140"
+},
+"onnuri-11170": {
+"stores": 734,
+"median": [
+37.536622,
+126.971794
+],
+"region_code": "11170"
+},
+"onnuri-11200": {
+"stores": 1389,
+"median": [
+37.56144,
+127.038043
+],
+"region_code": "11200"
+},
+"onnuri-11215": {
+"stores": 1267,
+"median": [
+37.538082,
+127.07986
+],
+"region_code": "11215"
+},
+"onnuri-11230": {
+"stores": 2108,
+"median": [
+37.579759,
+127.040284
+],
+"region_code": "11230"
+},
+"onnuri-11260": {
+"stores": 1471,
+"median": [
+37.597059,
+127.088893
+],
+"region_code": "11260"
+},
+"onnuri-11290": {
+"stores": 961,
+"median": [
+37.604764,
+127.033709
+],
+"region_code": "11290"
+},
+"onnuri-11305": {
+"stores": 799,
+"median": [
+37.63628,
+127.022329
+],
+"region_code": "11305"
+},
+"onnuri-11320": {
+"stores": 971,
+"median": [
+37.658482,
+127.038608
+],
+"region_code": "11320"
+},
+"onnuri-11350": {
+"stores": 570,
+"median": [
+37.64075,
+127.069709
+],
+"region_code": "11350"
+},
+"onnuri-11380": {
+"stores": 896,
+"median": [
+37.609682,
+126.918974
+],
+"region_code": "11380"
+},
+"onnuri-11410": {
+"stores": 689,
+"median": [
+37.576591,
+126.943472
+],
+"region_code": "11410"
+},
+"onnuri-11440": {
+"stores": 1066,
+"median": [
+37.555913,
+126.924264
+],
+"region_code": "11440"
+},
+"onnuri-11470": {
+"stores": 875,
+"median": [
+37.533024,
+126.862525
+],
+"region_code": "11470"
+},
+"onnuri-11500": {
+"stores": 1079,
+"median": [
+37.548247,
+126.843773
+],
+"region_code": "11500"
+},
+"onnuri-11530": {
+"stores": 1142,
+"median": [
+37.491243,
+126.863714
+],
+"region_code": "11530"
+},
+"onnuri-11545": {
+"stores": 901,
+"median": [
+37.456068,
+126.901973
+],
+"region_code": "11545"
+},
+"onnuri-11560": {
+"stores": 1695,
+"median": [
+37.516463,
+126.906659
+],
+"region_code": "11560"
+},
+"onnuri-11590": {
+"stores": 1211,
+"median": [
+37.498654,
+126.944998
+],
+"region_code": "11590"
+},
+"onnuri-11620": {
+"stores": 1668,
+"median": [
+37.481264,
+126.937775
+],
+"region_code": "11620"
+},
+"onnuri-11650": {
+"stores": 409,
+"median": [
+37.487083,
+127.014642
+],
+"region_code": "11650"
+},
+"onnuri-11680": {
+"stores": 1395,
+"median": [
+37.498623,
+127.028066
+],
+"region_code": "11680"
+},
+"onnuri-11710": {
+"stores": 1599,
+"median": [
+37.498166,
+127.119367
+],
+"region_code": "11710"
+},
+"onnuri-11740": {
+"stores": 805,
+"median": [
+37.538532,
+127.134386
+],
+"region_code": "11740"
+},
+"onnuri-26110": {
+"stores": 1565,
+"median": [
+35.100356,
+129.02903
+],
+"region_code": "26110"
+},
+"onnuri-26140": {
+"stores": 570,
+"median": [
+35.093594,
+129.024493
+],
+"region_code": "26140"
+},
+"onnuri-26170": {
+"stores": 1759,
+"median": [
+35.136904,
+129.058645
+],
+"region_code": "26170"
+},
+"onnuri-26200": {
+"stores": 362,
+"median": [
+35.088296,
+129.040624
+],
+"region_code": "26200"
+},
+"onnuri-26230": {
+"stores": 2551,
+"median": [
+35.16129,
+129.059691
+],
+"region_code": "26230"
+},
+"onnuri-26260": {
+"stores": 779,
+"median": [
+35.202847,
+129.086309
+],
+"region_code": "26260"
+},
+"onnuri-26290": {
+"stores": 518,
+"median": [
+35.123843,
+129.099893
+],
+"region_code": "26290"
+},
+"onnuri-26320": {
+"stores": 648,
+"median": [
+35.207181,
+129.003672
+],
+"region_code": "26320"
+},
+"onnuri-26350": {
+"stores": 783,
+"median": [
+35.186076,
+129.154969
+],
+"region_code": "26350"
+},
+"onnuri-26380": {
+"stores": 842,
+"median": [
+35.100405,
+128.976864
+],
+"region_code": "26380"
+},
+"onnuri-26410": {
+"stores": 556,
+"median": [
+35.229944,
+129.087732
+],
+"region_code": "26410"
+},
+"onnuri-26440": {
+"stores": 253,
+"median": [
+35.104609,
+128.925541
+],
+"region_code": "26440"
+},
+"onnuri-26470": {
+"stores": 452,
+"median": [
+35.185118,
+129.085165
+],
+"region_code": "26470"
+},
+"onnuri-26500": {
+"stores": 1037,
+"median": [
+35.154911,
+129.113088
+],
+"region_code": "26500"
+},
+"onnuri-26530": {
+"stores": 1110,
+"median": [
+35.164575,
+128.98209
+],
+"region_code": "26530"
+},
+"onnuri-26710": {
+"stores": 281,
+"median": [
+35.243567,
+129.215605
+],
+"region_code": "26710"
+},
+"onnuri-27110": {
+"stores": 2892,
+"median": [
+35.870502,
+128.59141
+],
+"region_code": "27110"
+},
+"onnuri-27140": {
+"stores": 637,
+"median": [
+35.882533,
+128.633709
+],
+"region_code": "27140"
+},
+"onnuri-27170": {
+"stores": 864,
+"median": [
+35.871216,
+128.568168
+],
+"region_code": "27170"
+},
+"onnuri-27200": {
+"stores": 976,
+"median": [
+35.84523,
+128.582417
+],
+"region_code": "27200"
+},
+"onnuri-27230": {
+"stores": 2837,
+"median": [
+35.885226,
+128.600991
+],
+"region_code": "27230"
+},
+"onnuri-27260": {
+"stores": 1409,
+"median": [
+35.861161,
+128.613292
+],
+"region_code": "27260"
+},
+"onnuri-27290": {
+"stores": 1525,
+"median": [
+35.843247,
+128.537595
+],
+"region_code": "27290"
+},
+"onnuri-27710": {
+"stores": 339,
+"median": [
+35.805802,
+128.458391
+],
+"region_code": "27710"
+},
+"onnuri-27720": {
+"stores": 42,
+"median": [
+36.239403,
+128.567395
+],
+"region_code": "27720"
+},
+"onnuri-28110": {
+"stores": 969,
+"median": [
+37.471369,
+126.619251
+],
+"region_code": "28110"
+},
+"onnuri-28140": {
+"stores": 846,
+"median": [
+37.476864,
+126.644985
+],
+"region_code": "28140"
+},
+"onnuri-28177": {
+"stores": 1028,
+"median": [
+37.45813,
+126.677516
+],
+"region_code": "28177"
+},
+"onnuri-28185": {
+"stores": 838,
+"median": [
+37.401888,
+126.64287
+],
+"region_code": "28185"
+},
+"onnuri-28200": {
+"stores": 1109,
+"median": [
+37.44722,
+126.721144
+],
+"region_code": "28200"
+},
+"onnuri-28237": {
+"stores": 1443,
+"median": [
+37.496171,
+126.725701
+],
+"region_code": "28237"
+},
+"onnuri-28245": {
+"stores": 355,
+"median": [
+37.539584,
+126.724536
+],
+"region_code": "28245"
+},
+"onnuri-28260": {
+"stores": 1046,
+"median": [
+37.518722,
+126.674954
+],
+"region_code": "28260"
+},
+"onnuri-28710": {
+"stores": 283,
+"median": [
+37.741138,
+126.492069
+],
+"region_code": "28710"
+},
+"onnuri-28720": {
+"stores": 28,
+"median": [
+37.254588,
+126.496891
+],
+"region_code": "28720"
+},
+"onnuri-30110": {
+"stores": 1151,
+"median": [
+36.329131,
+127.433361
+],
+"region_code": "30110"
+},
+"onnuri-30140": {
+"stores": 1665,
+"median": [
+36.324876,
+127.425158
+],
+"region_code": "30140"
+},
+"onnuri-30170": {
+"stores": 2323,
+"median": [
+36.330164,
+127.377383
+],
+"region_code": "30170"
+},
+"onnuri-30200": {
+"stores": 3210,
+"median": [
+36.374145,
+127.350176
+],
+"region_code": "30200"
+},
+"onnuri-30230": {
+"stores": 1034,
+"median": [
+36.356585,
+127.425966
+],
+"region_code": "30230"
+},
+"onnuri-31110": {
+"stores": 1958,
+"median": [
+35.555294,
+129.3231
+],
+"region_code": "31110"
+},
+"onnuri-31140": {
+"stores": 1542,
+"median": [
+35.53834,
+129.319192
+],
+"region_code": "31140"
+},
+"onnuri-31170": {
+"stores": 1041,
+"median": [
+35.510896,
+129.427687
+],
+"region_code": "31170"
+},
+"onnuri-31200": {
+"stores": 943,
+"median": [
+35.623616,
+129.361853
+],
+"region_code": "31200"
+},
+"onnuri-31710": {
+"stores": 595,
+"median": [
+35.563702,
+129.228656
+],
+"region_code": "31710"
+},
+"onnuri-36110": {
+"stores": 4592,
+"median": [
+36.492023,
+127.263976
+],
+"region_code": "36110"
+},
+"onnuri-41111": {
+"stores": 763,
+"median": [
+37.298545,
+127.008015
+],
+"region_code": "41111"
+},
+"onnuri-41113": {
+"stores": 643,
+"median": [
+37.274299,
+126.953876
+],
+"region_code": "41113"
+},
+"onnuri-41115": {
+"stores": 1341,
+"median": [
+37.276951,
+127.017613
+],
+"region_code": "41115"
+},
+"onnuri-41117": {
+"stores": 694,
+"median": [
+37.259879,
+127.044119
+],
+"region_code": "41117"
+},
+"onnuri-41131": {
+"stores": 815,
+"median": [
+37.439322,
+127.144251
+],
+"region_code": "41131"
+},
+"onnuri-41133": {
+"stores": 508,
+"median": [
+37.436202,
+127.14275
+],
+"region_code": "41133"
+},
+"onnuri-41135": {
+"stores": 909,
+"median": [
+37.373078,
+127.120318
+],
+"region_code": "41135"
+},
+"onnuri-41150": {
+"stores": 1353,
+"median": [
+37.740589,
+127.050105
+],
+"region_code": "41150"
+},
+"onnuri-41171": {
+"stores": 1293,
+"median": [
+37.399172,
+126.919996
+],
+"region_code": "41171"
+},
+"onnuri-41173": {
+"stores": 1413,
+"median": [
+37.391185,
+126.962139
+],
+"region_code": "41173"
+},
+"onnuri-41190": {
+"stores": 2051,
+"median": [
+37.49456,
+126.782053
+],
+"region_code": "41190"
+},
+"onnuri-41210": {
+"stores": 618,
+"median": [
+37.48046,
+126.856135
+],
+"region_code": "41210"
+},
+"onnuri-41220": {
+"stores": 1396,
+"median": [
+37.002359,
+127.083465
+],
+"region_code": "41220"
+},
+"onnuri-41250": {
+"stores": 208,
+"median": [
+37.903764,
+127.052064
+],
+"region_code": "41250"
+},
+"onnuri-41271": {
+"stores": 783,
+"median": [
+37.304977,
+126.851248
+],
+"region_code": "41271"
+},
+"onnuri-41273": {
+"stores": 1013,
+"median": [
+37.31317,
+126.816484
+],
+"region_code": "41273"
+},
+"onnuri-41281": {
+"stores": 584,
+"median": [
+37.642277,
+126.843375
+],
+"region_code": "41281"
+},
+"onnuri-41285": {
+"stores": 196,
+"median": [
+37.667592,
+126.791032
+],
+"region_code": "41285"
+},
+"onnuri-41287": {
+"stores": 270,
+"median": [
+37.685347,
+126.761264
+],
+"region_code": "41287"
+},
+"onnuri-41290": {
+"stores": 589,
+"median": [
+37.427328,
+126.992606
+],
+"region_code": "41290"
+},
+"onnuri-41310": {
+"stores": 718,
+"median": [
+37.599465,
+127.138986
+],
+"region_code": "41310"
+},
+"onnuri-41360": {
+"stores": 939,
+"median": [
+37.634936,
+127.166281
+],
+"region_code": "41360"
+},
+"onnuri-41370": {
+"stores": 389,
+"median": [
+37.151498,
+127.069744
+],
+"region_code": "41370"
+},
+"onnuri-41390": {
+"stores": 653,
+"median": [
+37.345882,
+126.736054
+],
+"region_code": "41390"
+},
+"onnuri-41410": {
+"stores": 1219,
+"median": [
+37.359603,
+126.931052
+],
+"region_code": "41410"
+},
+"onnuri-41430": {
+"stores": 223,
+"median": [
+37.320342,
+126.951297
+],
+"region_code": "41430"
+},
+"onnuri-41450": {
+"stores": 377,
+"median": [
+37.542095,
+127.203191
+],
+"region_code": "41450"
+},
+"onnuri-41461": {
+"stores": 756,
+"median": [
+37.2362,
+127.206433
+],
+"region_code": "41461"
+},
+"onnuri-41463": {
+"stores": 828,
+"median": [
+37.27489,
+127.119909
+],
+"region_code": "41463"
+},
+"onnuri-41465": {
+"stores": 1221,
+"median": [
+37.319899,
+127.08749
+],
+"region_code": "41465"
+},
+"onnuri-41480": {
+"stores": 873,
+"median": [
+37.762418,
+126.774984
+],
+"region_code": "41480"
+},
+"onnuri-41500": {
+"stores": 869,
+"median": [
+37.281004,
+127.442272
+],
+"region_code": "41500"
+},
+"onnuri-41550": {
+"stores": 458,
+"median": [
+37.008134,
+127.270797
+],
+"region_code": "41550"
+},
+"onnuri-41570": {
+"stores": 646,
+"median": [
+37.639372,
+126.682637
+],
+"region_code": "41570"
+},
+"onnuri-41590": {
+"stores": 1387,
+"median": [
+37.201773,
+126.918302
+],
+"region_code": "41590"
+},
+"onnuri-41610": {
+"stores": 107,
+"median": [
+37.414734,
+127.258646
+],
+"region_code": "41610"
+},
+"onnuri-41630": {
+"stores": 420,
+"median": [
+37.831176,
+127.064716
+],
+"region_code": "41630"
+},
+"onnuri-41650": {
+"stores": 26,
+"median": [
+37.895063,
+127.219489
+],
+"region_code": "41650"
+},
+"onnuri-41670": {
+"stores": 252,
+"median": [
+37.296585,
+127.635625
+],
+"region_code": "41670"
+},
+"onnuri-41800": {
+"stores": 125,
+"median": [
+38.014782,
+127.072544
+],
+"region_code": "41800"
+},
+"onnuri-41820": {
+"stores": 534,
+"median": [
+37.817064,
+127.415877
+],
+"region_code": "41820"
+},
+"onnuri-41830": {
+"stores": 417,
+"median": [
+37.49474,
+127.49224
+],
+"region_code": "41830"
+},
+"onnuri-51110": {
+"stores": 1284,
+"median": [
+37.879188,
+127.727399
+],
+"region_code": "51110"
+},
+"onnuri-51130": {
+"stores": 1268,
+"median": [
+37.349748,
+127.949467
+],
+"region_code": "51130"
+},
+"onnuri-51150": {
+"stores": 1245,
+"median": [
+37.757248,
+128.891143
+],
+"region_code": "51150"
+},
+"onnuri-51170": {
+"stores": 647,
+"median": [
+37.487173,
+129.114304
+],
+"region_code": "51170"
+},
+"onnuri-51190": {
+"stores": 330,
+"median": [
+37.173642,
+128.993464
+],
+"region_code": "51190"
+},
+"onnuri-51210": {
+"stores": 806,
+"median": [
+38.204064,
+128.588282
+],
+"region_code": "51210"
+},
+"onnuri-51230": {
+"stores": 190,
+"median": [
+37.441936,
+129.164522
+],
+"region_code": "51230"
+},
+"onnuri-51720": {
+"stores": 224,
+"median": [
+37.690394,
+127.886363
+],
+"region_code": "51720"
+},
+"onnuri-51730": {
+"stores": 115,
+"median": [
+37.489716,
+127.98729
+],
+"region_code": "51730"
+},
+"onnuri-51750": {
+"stores": 231,
+"median": [
+37.183228,
+128.466601
+],
+"region_code": "51750"
+},
+"onnuri-51760": {
+"stores": 213,
+"median": [
+37.578305,
+128.394707
+],
+"region_code": "51760"
+},
+"onnuri-51770": {
+"stores": 331,
+"median": [
+37.380788,
+128.816787
+],
+"region_code": "51770"
+},
+"onnuri-51780": {
+"stores": 166,
+"median": [
+38.208135,
+127.218602
+],
+"region_code": "51780"
+},
+"onnuri-51790": {
+"stores": 83,
+"median": [
+38.10388,
+127.705579
+],
+"region_code": "51790"
+},
+"onnuri-51800": {
+"stores": 26,
+"median": [
+38.104106,
+127.989329
+],
+"region_code": "51800"
+},
+"onnuri-51810": {
+"stores": 96,
+"median": [
+38.06798,
+128.171904
+],
+"region_code": "51810"
+},
+"onnuri-51820": {
+"stores": 123,
+"median": [
+38.448311,
+128.454199
+],
+"region_code": "51820"
+},
+"onnuri-51830": {
+"stores": 268,
+"median": [
+38.074509,
+128.622159
+],
+"region_code": "51830"
+},
+"onnuri-43111": {
+"stores": 919,
+"median": [
+36.630297,
+127.490463
+],
+"region_code": "43111"
+},
+"onnuri-43112": {
+"stores": 323,
+"median": [
+36.617446,
+127.473203
+],
+"region_code": "43112"
+},
+"onnuri-43113": {
+"stores": 442,
+"median": [
+36.629349,
+127.434908
+],
+"region_code": "43113"
+},
+"onnuri-43114": {
+"stores": 276,
+"median": [
+36.662667,
+127.485714
+],
+"region_code": "43114"
+},
+"onnuri-43130": {
+"stores": 1443,
+"median": [
+36.974252,
+127.929841
+],
+"region_code": "43130"
+},
+"onnuri-43150": {
+"stores": 684,
+"median": [
+37.13785,
+128.212001
+],
+"region_code": "43150"
+},
+"onnuri-43720": {
+"stores": 114,
+"median": [
+36.48296,
+127.719446
+],
+"region_code": "43720"
+},
+"onnuri-43730": {
+"stores": 84,
+"median": [
+36.3017,
+127.569486
+],
+"region_code": "43730"
+},
+"onnuri-43740": {
+"stores": 245,
+"median": [
+36.175852,
+127.775639
+],
+"region_code": "43740"
+},
+"onnuri-43745": {
+"stores": 145,
+"median": [
+36.783737,
+127.582956
+],
+"region_code": "43745"
+},
+"onnuri-43750": {
+"stores": 362,
+"median": [
+36.8595,
+127.450378
+],
+"region_code": "43750"
+},
+"onnuri-43760": {
+"stores": 237,
+"median": [
+36.809792,
+127.794814
+],
+"region_code": "43760"
+},
+"onnuri-43770": {
+"stores": 581,
+"median": [
+36.936026,
+127.544675
+],
+"region_code": "43770"
+},
+"onnuri-43800": {
+"stores": 205,
+"median": [
+36.982766,
+128.369584
+],
+"region_code": "43800"
+},
+"onnuri-44131": {
+"stores": 998,
+"median": [
+36.802931,
+127.149797
+],
+"region_code": "44131"
+},
+"onnuri-44133": {
+"stores": 838,
+"median": [
+36.815177,
+127.115133
+],
+"region_code": "44133"
+},
+"onnuri-44150": {
+"stores": 905,
+"median": [
+36.458651,
+127.123702
+],
+"region_code": "44150"
+},
+"onnuri-44180": {
+"stores": 467,
+"median": [
+36.346784,
+126.59578
+],
+"region_code": "44180"
+},
+"onnuri-44200": {
+"stores": 1134,
+"median": [
+36.782763,
+127.053946
+],
+"region_code": "44200"
+},
+"onnuri-44210": {
+"stores": 618,
+"median": [
+36.782246,
+126.455628
+],
+"region_code": "44210"
+},
+"onnuri-44230": {
+"stores": 449,
+"median": [
+36.208741,
+127.083967
+],
+"region_code": "44230"
+},
+"onnuri-44250": {
+"stores": 713,
+"median": [
+36.288479,
+127.239793
+],
+"region_code": "44250"
+},
+"onnuri-44270": {
+"stores": 451,
+"median": [
+36.890255,
+126.629867
+],
+"region_code": "44270"
+},
+"onnuri-44710": {
+"stores": 511,
+"median": [
+36.100211,
+127.496161
+],
+"region_code": "44710"
+},
+"onnuri-44760": {
+"stores": 276,
+"median": [
+36.28096,
+126.910869
+],
+"region_code": "44760"
+},
+"onnuri-44770": {
+"stores": 482,
+"median": [
+36.075235,
+126.688525
+],
+"region_code": "44770"
+},
+"onnuri-44790": {
+"stores": 83,
+"median": [
+36.450138,
+126.802123
+],
+"region_code": "44790"
+},
+"onnuri-44800": {
+"stores": 513,
+"median": [
+36.599919,
+126.664405
+],
+"region_code": "44800"
+},
+"onnuri-44810": {
+"stores": 175,
+"median": [
+36.676528,
+126.850066
+],
+"region_code": "44810"
+},
+"onnuri-44825": {
+"stores": 403,
+"median": [
+36.752204,
+126.295741
+],
+"region_code": "44825"
+},
+"onnuri-45111": {
+"stores": 3100,
+"median": [
+35.822308,
+127.142463
+],
+"region_code": "45111"
+},
+"onnuri-45113": {
+"stores": 1620,
+"median": [
+35.843995,
+127.125192
+],
+"region_code": "45113"
+},
+"onnuri-45130": {
+"stores": 1608,
+"median": [
+35.971742,
+126.720116
+],
+"region_code": "45130"
+},
+"onnuri-45140": {
+"stores": 1016,
+"median": [
+35.948721,
+126.957855
+],
+"region_code": "45140"
+},
+"onnuri-45180": {
+"stores": 601,
+"median": [
+35.562861,
+126.854664
+],
+"region_code": "45180"
+},
+"onnuri-45190": {
+"stores": 262,
+"median": [
+35.404999,
+127.375698
+],
+"region_code": "45190"
+},
+"onnuri-45210": {
+"stores": 374,
+"median": [
+35.801176,
+126.883801
+],
+"region_code": "45210"
+},
+"onnuri-45710": {
+"stores": 232,
+"median": [
+35.923966,
+127.122165
+],
+"region_code": "45710"
+},
+"onnuri-45720": {
+"stores": 194,
+"median": [
+35.792701,
+127.429384
+],
+"region_code": "45720"
+},
+"onnuri-45730": {
+"stores": 339,
+"median": [
+36.002333,
+127.662575
+],
+"region_code": "45730"
+},
+"onnuri-45740": {
+"stores": 29,
+"median": [
+35.649314,
+127.517675
+],
+"region_code": "45740"
+},
+"onnuri-45750": {
+"stores": 219,
+"median": [
+35.573967,
+127.283066
+],
+"region_code": "45750"
+},
+"onnuri-45770": {
+"stores": 47,
+"median": [
+35.371272,
+127.145388
+],
+"region_code": "45770"
+},
+"onnuri-45790": {
+"stores": 127,
+"median": [
+35.432462,
+126.698366
+],
+"region_code": "45790"
+},
+"onnuri-45800": {
+"stores": 432,
+"median": [
+35.727115,
+126.73296
+],
+"region_code": "45800"
+},
+"onnuri-29110": {
+"stores": 4281,
+"median": [
+35.149219,
+126.921132
+],
+"region_code": "29110"
+},
+"onnuri-29140": {
+"stores": 6974,
+"median": [
+35.150468,
+126.874828
+],
+"region_code": "29140"
+},
+"onnuri-29155": {
+"stores": 4282,
+"median": [
+35.130389,
+126.901614
+],
+"region_code": "29155"
+},
+"onnuri-29170": {
+"stores": 10671,
+"median": [
+35.179226,
+126.901059
+],
+"region_code": "29170"
+},
+"onnuri-29200": {
+"stores": 7761,
+"median": [
+35.184852,
+126.81393
+],
+"region_code": "29200"
+},
+"onnuri-46110": {
+"stores": 1583,
+"median": [
+34.80472,
+126.392502
+],
+"region_code": "46110"
+},
+"onnuri-46130": {
+"stores": 1180,
+"median": [
+34.741304,
+127.728176
+],
+"region_code": "46130"
+},
+"onnuri-46150": {
+"stores": 1372,
+"median": [
+34.951992,
+127.491472
+],
+"region_code": "46150"
+},
+"onnuri-46170": {
+"stores": 1632,
+"median": [
+35.024714,
+126.785168
+],
+"region_code": "46170"
+},
+"onnuri-46230": {
+"stores": 707,
+"median": [
+34.971227,
+127.692342
+],
+"region_code": "46230"
+},
+"onnuri-46710": {
+"stores": 538,
+"median": [
+35.31721,
+126.983097
+],
+"region_code": "46710"
+},
+"onnuri-46720": {
+"stores": 212,
+"median": [
+35.280063,
+127.296627
+],
+"region_code": "46720"
+},
+"onnuri-46730": {
+"stores": 219,
+"median": [
+35.211571,
+127.467517
+],
+"region_code": "46730"
+},
+"onnuri-46770": {
+"stores": 166,
+"median": [
+34.608326,
+127.286274
+],
+"region_code": "46770"
+},
+"onnuri-46780": {
+"stores": 105,
+"median": [
+34.7677,
+127.080711
+],
+"region_code": "46780"
+},
+"onnuri-46790": {
+"stores": 362,
+"median": [
+35.102225,
+126.988908
+],
+"region_code": "46790"
+},
+"onnuri-46800": {
+"stores": 305,
+"median": [
+34.676459,
+126.902783
+],
+"region_code": "46800"
+},
+"onnuri-46810": {
+"stores": 391,
+"median": [
+34.639049,
+126.77066
+],
+"region_code": "46810"
+},
+"onnuri-46820": {
+"stores": 566,
+"median": [
+34.570466,
+126.598167
+],
+"region_code": "46820"
+},
+"onnuri-46830": {
+"stores": 161,
+"median": [
+34.777743,
+126.447298
+],
+"region_code": "46830"
+},
+"onnuri-46840": {
+"stores": 435,
+"median": [
+34.956547,
+126.474256
+],
+"region_code": "46840"
+},
+"onnuri-46860": {
+"stores": 153,
+"median": [
+35.064451,
+126.523238
+],
+"region_code": "46860"
+},
+"onnuri-46870": {
+"stores": 133,
+"median": [
+35.273749,
+126.500243
+],
+"region_code": "46870"
+},
+"onnuri-46880": {
+"stores": 400,
+"median": [
+35.302664,
+126.78503
+],
+"region_code": "46880"
+},
+"onnuri-46890": {
+"stores": 71,
+"median": [
+34.317541,
+126.746498
+],
+"region_code": "46890"
+},
+"onnuri-46900": {
+"stores": 121,
+"median": [
+34.480432,
+126.264479
+],
+"region_code": "46900"
+},
+"onnuri-46910": {
+"stores": 170,
+"median": [
+34.735249,
+125.933362
+],
+"region_code": "46910"
+},
+"onnuri-47111": {
+"stores": 1144,
+"median": [
+36.015436,
+129.348823
+],
+"region_code": "47111"
+},
+"onnuri-47113": {
+"stores": 1462,
+"median": [
+36.036347,
+129.368389
+],
+"region_code": "47113"
+},
+"onnuri-47130": {
+"stores": 1260,
+"median": [
+35.844491,
+129.214679
+],
+"region_code": "47130"
+},
+"onnuri-47150": {
+"stores": 549,
+"median": [
+36.123303,
+128.113957
+],
+"region_code": "47150"
+},
+"onnuri-47170": {
+"stores": 1122,
+"median": [
+36.564937,
+128.724077
+],
+"region_code": "47170"
+},
+"onnuri-47190": {
+"stores": 1065,
+"median": [
+36.129243,
+128.331148
+],
+"region_code": "47190"
+},
+"onnuri-47210": {
+"stores": 616,
+"median": [
+36.823173,
+128.623812
+],
+"region_code": "47210"
+},
+"onnuri-47230": {
+"stores": 302,
+"median": [
+35.964254,
+128.938504
+],
+"region_code": "47230"
+},
+"onnuri-47250": {
+"stores": 409,
+"median": [
+36.413922,
+128.160957
+],
+"region_code": "47250"
+},
+"onnuri-47280": {
+"stores": 565,
+"median": [
+36.595314,
+128.19765
+],
+"region_code": "47280"
+},
+"onnuri-47290": {
+"stores": 641,
+"median": [
+35.821528,
+128.735582
+],
+"region_code": "47290"
+},
+"onnuri-47730": {
+"stores": 168,
+"median": [
+36.350964,
+128.696745
+],
+"region_code": "47730"
+},
+"onnuri-47750": {
+"stores": 70,
+"median": [
+36.528146,
+129.046754
+],
+"region_code": "47750"
+},
+"onnuri-47760": {
+"stores": 31,
+"median": [
+36.664669,
+129.115776
+],
+"region_code": "47760"
+},
+"onnuri-47770": {
+"stores": 179,
+"median": [
+36.540372,
+129.407893
+],
+"region_code": "47770"
+},
+"onnuri-47820": {
+"stores": 75,
+"median": [
+35.644652,
+128.74241
+],
+"region_code": "47820"
+},
+"onnuri-47830": {
+"stores": 183,
+"median": [
+35.727891,
+128.266573
+],
+"region_code": "47830"
+},
+"onnuri-47840": {
+"stores": 110,
+"median": [
+35.915083,
+128.285784
+],
+"region_code": "47840"
+},
+"onnuri-47850": {
+"stores": 444,
+"median": [
+36.003518,
+128.397247
+],
+"region_code": "47850"
+},
+"onnuri-47900": {
+"stores": 183,
+"median": [
+36.656145,
+128.455968
+],
+"region_code": "47900"
+},
+"onnuri-47920": {
+"stores": 192,
+"median": [
+36.890308,
+128.741122
+],
+"region_code": "47920"
+},
+"onnuri-47930": {
+"stores": 247,
+"median": [
+36.992603,
+129.402042
+],
+"region_code": "47930"
+},
+"onnuri-48121": {
+"stores": 635,
+"median": [
+35.249421,
+128.645985
+],
+"region_code": "48121"
+},
+"onnuri-48123": {
+"stores": 1343,
+"median": [
+35.217268,
+128.690679
+],
+"region_code": "48123"
+},
+"onnuri-48125": {
+"stores": 1769,
+"median": [
+35.202973,
+128.574141
+],
+"region_code": "48125"
+},
+"onnuri-48127": {
+"stores": 236,
+"median": [
+35.240041,
+128.584151
+],
+"region_code": "48127"
+},
+"onnuri-48129": {
+"stores": 375,
+"median": [
+35.151417,
+128.664979
+],
+"region_code": "48129"
+},
+"onnuri-48170": {
+"stores": 1554,
+"median": [
+35.193685,
+128.087217
+],
+"region_code": "48170"
+},
+"onnuri-48220": {
+"stores": 765,
+"median": [
+34.845499,
+128.424396
+],
+"region_code": "48220"
+},
+"onnuri-48240": {
+"stores": 590,
+"median": [
+34.928922,
+128.070844
+],
+"region_code": "48240"
+},
+"onnuri-48250": {
+"stores": 573,
+"median": [
+35.233973,
+128.882906
+],
+"region_code": "48250"
+},
+"onnuri-48270": {
+"stores": 280,
+"median": [
+35.493205,
+128.75346
+],
+"region_code": "48270"
+},
+"onnuri-48310": {
+"stores": 844,
+"median": [
+34.885859,
+128.62369
+],
+"region_code": "48310"
+},
+"onnuri-48330": {
+"stores": 597,
+"median": [
+35.343088,
+129.036727
+],
+"region_code": "48330"
+},
+"onnuri-48720": {
+"stores": 49,
+"median": [
+35.31908,
+128.261265
+],
+"region_code": "48720"
+},
+"onnuri-48730": {
+"stores": 43,
+"median": [
+35.27716,
+128.406351
+],
+"region_code": "48730"
+},
+"onnuri-48740": {
+"stores": 78,
+"median": [
+35.540866,
+128.497099
+],
+"region_code": "48740"
+},
+"onnuri-48820": {
+"stores": 280,
+"median": [
+34.976965,
+128.323505
+],
+"region_code": "48820"
+},
+"onnuri-48840": {
+"stores": 267,
+"median": [
+34.842979,
+127.899621
+],
+"region_code": "48840"
+},
+"onnuri-48850": {
+"stores": 182,
+"median": [
+35.069469,
+127.748435
+],
+"region_code": "48850"
+},
+"onnuri-48860": {
+"stores": 121,
+"median": [
+35.333125,
+127.937108
+],
+"region_code": "48860"
+},
+"onnuri-48870": {
+"stores": 134,
+"median": [
+35.518301,
+127.729231
+],
+"region_code": "48870"
+},
+"onnuri-48880": {
+"stores": 302,
+"median": [
+35.686941,
+127.914217
+],
+"region_code": "48880"
+},
+"onnuri-48890": {
+"stores": 61,
+"median": [
+35.567802,
+128.160125
+],
+"region_code": "48890"
+},
+"onnuri-50110": {
+"stores": 2587,
+"median": [
+33.511349,
+126.52679
+],
+"region_code": "50110"
+},
+"onnuri-50130": {
+"stores": 1023,
+"median": [
+33.249591,
+126.563927
+],
+"region_code": "50130"
+},
+"goodprice-11110": {
+"stores": 86,
+"median": [
+37.573806,
+126.997738
+],
+"region_code": "11110"
+},
+"goodprice-11140": {
+"stores": 40,
+"median": [
+37.562594,
+126.992309
+],
+"region_code": "11140"
+},
+"goodprice-11170": {
+"stores": 77,
+"median": [
+37.536107,
+126.969434
+],
+"region_code": "11170"
+},
+"goodprice-11200": {
+"stores": 54,
+"median": [
+37.560395,
+127.052382
+],
+"region_code": "11200"
+},
+"goodprice-11215": {
+"stores": 86,
+"median": [
+37.543671,
+127.079606
+],
+"region_code": "11215"
+},
+"goodprice-11230": {
+"stores": 99,
+"median": [
+37.582828,
+127.053599
+],
+"region_code": "11230"
+},
+"goodprice-11260": {
+"stores": 78,
+"median": [
+37.59181,
+127.087697
+],
+"region_code": "11260"
+},
+"goodprice-11290": {
+"stores": 73,
+"median": [
+37.601883,
+127.018653
+],
+"region_code": "11290"
+},
+"goodprice-11305": {
+"stores": 44,
+"median": [
+37.635117,
+127.020765
+],
+"region_code": "11305"
+},
+"goodprice-11320": {
+"stores": 81,
+"median": [
+37.657389,
+127.039546
+],
+"region_code": "11320"
+},
+"goodprice-11350": {
+"stores": 62,
+"median": [
+37.651596,
+127.067339
+],
+"region_code": "11350"
+},
+"goodprice-11380": {
+"stores": 80,
+"median": [
+37.609167,
+126.920147
+],
+"region_code": "11380"
+},
+"goodprice-11410": {
+"stores": 115,
+"median": [
+37.578165,
+126.936902
+],
+"region_code": "11410"
+},
+"goodprice-11440": {
+"stores": 78,
+"median": [
+37.55575,
+126.918391
+],
+"region_code": "11440"
+},
+"goodprice-11470": {
+"stores": 53,
+"median": [
+37.523956,
+126.854249
+],
+"region_code": "11470"
+},
+"goodprice-11500": {
+"stores": 104,
+"median": [
+37.550837,
+126.842143
+],
+"region_code": "11500"
+},
+"goodprice-11530": {
+"stores": 123,
+"median": [
+37.493591,
+126.884047
+],
+"region_code": "11530"
+},
+"goodprice-11545": {
+"stores": 81,
+"median": [
+37.466643,
+126.89922
+],
+"region_code": "11545"
+},
+"goodprice-11560": {
+"stores": 107,
+"median": [
+37.513026,
+126.904461
+],
+"region_code": "11560"
+},
+"goodprice-11590": {
+"stores": 167,
+"median": [
+37.49866,
+126.945326
+],
+"region_code": "11590"
+},
+"goodprice-11620": {
+"stores": 174,
+"median": [
+37.480408,
+126.936211
+],
+"region_code": "11620"
+},
+"goodprice-11650": {
+"stores": 43,
+"median": [
+37.487109,
+127.020641
+],
+"region_code": "11650"
+},
+"goodprice-11680": {
+"stores": 103,
+"median": [
+37.499403,
+127.045261
+],
+"region_code": "11680"
+},
+"goodprice-11710": {
+"stores": 92,
+"median": [
+37.502686,
+127.120662
+],
+"region_code": "11710"
+},
+"goodprice-11740": {
+"stores": 55,
+"median": [
+37.536708,
+127.134307
+],
+"region_code": "11740"
+},
+"goodprice-26110": {
+"stores": 49,
+"median": [
+35.102287,
+129.032886
+],
+"region_code": "26110"
+},
+"goodprice-26140": {
+"stores": 74,
+"median": [
+35.098603,
+129.021042
+],
+"region_code": "26140"
+},
+"goodprice-26170": {
+"stores": 61,
+"median": [
+35.129105,
+129.045578
+],
+"region_code": "26170"
+},
+"goodprice-26200": {
+"stores": 105,
+"median": [
+35.088851,
+129.045542
+],
+"region_code": "26200"
+},
+"goodprice-26230": {
+"stores": 120,
+"median": [
+35.159991,
+129.058122
+],
+"region_code": "26230"
+},
+"goodprice-26260": {
+"stores": 142,
+"median": [
+35.202476,
+129.084234
+],
+"region_code": "26260"
+},
+"goodprice-26290": {
+"stores": 77,
+"median": [
+35.133899,
+129.09027
+],
+"region_code": "26290"
+},
+"goodprice-26320": {
+"stores": 83,
+"median": [
+35.211775,
+129.012393
+],
+"region_code": "26320"
+},
+"goodprice-26350": {
+"stores": 38,
+"median": [
+35.190437,
+129.152404
+],
+"region_code": "26350"
+},
+"goodprice-26380": {
+"stores": 61,
+"median": [
+35.097652,
+128.973936
+],
+"region_code": "26380"
+},
+"goodprice-26410": {
+"stores": 82,
+"median": [
+35.231136,
+129.089696
+],
+"region_code": "26410"
+},
+"goodprice-26440": {
+"stores": 33,
+"median": [
+35.115906,
+128.92525
+],
+"region_code": "26440"
+},
+"goodprice-26470": {
+"stores": 130,
+"median": [
+35.185621,
+129.083227
+],
+"region_code": "26470"
+},
+"goodprice-26500": {
+"stores": 77,
+"median": [
+35.159989,
+129.112451
+],
+"region_code": "26500"
+},
+"goodprice-26530": {
+"stores": 85,
+"median": [
+35.15969,
+128.986244
+],
+"region_code": "26530"
+},
+"goodprice-26710": {
+"stores": 75,
+"median": [
+35.247817,
+129.215644
+],
+"region_code": "26710"
+},
+"goodprice-27110": {
+"stores": 44,
+"median": [
+35.868121,
+128.593765
+],
+"region_code": "27110"
+},
+"goodprice-27140": {
+"stores": 73,
+"median": [
+35.884355,
+128.638714
+],
+"region_code": "27140"
+},
+"goodprice-27170": {
+"stores": 76,
+"median": [
+35.873454,
+128.561382
+],
+"region_code": "27170"
+},
+"goodprice-27200": {
+"stores": 45,
+"median": [
+35.846489,
+128.590407
+],
+"region_code": "27200"
+},
+"goodprice-27230": {
+"stores": 63,
+"median": [
+35.894642,
+128.589744
+],
+"region_code": "27230"
+},
+"goodprice-27260": {
+"stores": 84,
+"median": [
+35.841062,
+128.631583
+],
+"region_code": "27260"
+},
+"goodprice-27290": {
+"stores": 145,
+"median": [
+35.845287,
+128.529529
+],
+"region_code": "27290"
+},
+"goodprice-27710": {
+"stores": 59,
+"median": [
+35.798691,
+128.462362
+],
+"region_code": "27710"
+},
+"goodprice-27720": {
+"stores": 30,
+"median": [
+36.23719,
+128.567836
+],
+"region_code": "27720"
+},
+"goodprice-28110": {
+"stores": 13,
+"median": [
+37.49337,
+126.547837
+],
+"region_code": "28110"
+},
+"goodprice-28110-1": {
+"stores": 73,
+"median": [
+37.473432,
+126.631453
+],
+"region_code": "28110-1"
+},
+"goodprice-28177": {
+"stores": 70,
+"median": [
+37.460093,
+126.664199
+],
+"region_code": "28177"
+},
+"goodprice-28185": {
+"stores": 50,
+"median": [
+37.416713,
+126.672872
+],
+"region_code": "28185"
+},
+"goodprice-28200": {
+"stores": 93,
+"median": [
+37.450633,
+126.722066
+],
+"region_code": "28200"
+},
+"goodprice-28237": {
+"stores": 80,
+"median": [
+37.495763,
+126.724961
+],
+"region_code": "28237"
+},
+"goodprice-28245": {
+"stores": 57,
+"median": [
+37.540428,
+126.731582
+],
+"region_code": "28245"
+},
+"goodprice-28260": {
+"stores": 13,
+"median": [
+37.595417,
+126.670498
+],
+"region_code": "28260"
+},
+"goodprice-28260-1": {
+"stores": 74,
+"median": [
+37.512136,
+126.673526
+],
+"region_code": "28260-1"
+},
+"goodprice-28710": {
+"stores": 26,
+"median": [
+37.739381,
+126.485328
+],
+"region_code": "28710"
+},
+"goodprice-28720": {
+"stores": 5,
+"median": [
+37.662085,
+125.701937
+],
+"region_code": "28720"
+},
+"goodprice-30110": {
+"stores": 83,
+"median": [
+36.332679,
+127.441343
+],
+"region_code": "30110"
+},
+"goodprice-30140": {
+"stores": 115,
+"median": [
+36.323597,
+127.415111
+],
+"region_code": "30140"
+},
+"goodprice-30170": {
+"stores": 235,
+"median": [
+36.332262,
+127.377336
+],
+"region_code": "30170"
+},
+"goodprice-30200": {
+"stores": 67,
+"median": [
+36.361828,
+127.338064
+],
+"region_code": "30200"
+},
+"goodprice-30230": {
+"stores": 65,
+"median": [
+36.366414,
+127.426177
+],
+"region_code": "30230"
+},
+"goodprice-31110": {
+"stores": 36,
+"median": [
+35.555741,
+129.322097
+],
+"region_code": "31110"
+},
+"goodprice-31140": {
+"stores": 82,
+"median": [
+35.54118,
+129.312094
+],
+"region_code": "31140"
+},
+"goodprice-31170": {
+"stores": 38,
+"median": [
+35.502136,
+129.425193
+],
+"region_code": "31170"
+},
+"goodprice-31200": {
+"stores": 39,
+"median": [
+35.587017,
+129.363635
+],
+"region_code": "31200"
+},
+"goodprice-31710": {
+"stores": 56,
+"median": [
+35.492616,
+129.280195
+],
+"region_code": "31710"
+},
+"goodprice-36110": {
+"stores": 48,
+"median": [
+36.513765,
+127.281812
+],
+"region_code": "36110"
+},
+"goodprice-41111": {
+"stores": 49,
+"median": [
+37.29985,
+127.002742
+],
+"region_code": "41111"
+},
+"goodprice-41113": {
+"stores": 31,
+"median": [
+37.259232,
+127.012327
+],
+"region_code": "41113"
+},
+"goodprice-41115": {
+"stores": 55,
+"median": [
+37.277051,
+127.017572
+],
+"region_code": "41115"
+},
+"goodprice-41117": {
+"stores": 47,
+"median": [
+37.265071,
+127.05014
+],
+"region_code": "41117"
+},
+"goodprice-41131": {
+"stores": 29,
+"median": [
+37.441358,
+127.133228
+],
+"region_code": "41131"
+},
+"goodprice-41133": {
+"stores": 16,
+"median": [
+37.434837,
+127.152437
+],
+"region_code": "41133"
+},
+"goodprice-41135": {
+"stores": 21,
+"median": [
+37.3695,
+127.115784
+],
+"region_code": "41135"
+},
+"goodprice-41150": {
+"stores": 85,
+"median": [
+37.739532,
+127.047973
+],
+"region_code": "41150"
+},
+"goodprice-41171": {
+"stores": 41,
+"median": [
+37.398158,
+126.918922
+],
+"region_code": "41171"
+},
+"goodprice-41173": {
+"stores": 35,
+"median": [
+37.392313,
+126.958243
+],
+"region_code": "41173"
+},
+"goodprice-41190": {
+"stores": 63,
+"median": [
+37.489855,
+126.78248
+],
+"region_code": "41190"
+},
+"goodprice-41210": {
+"stores": 53,
+"median": [
+37.474097,
+126.856175
+],
+"region_code": "41210"
+},
+"goodprice-41220": {
+"stores": 76,
+"median": [
+37.002812,
+127.069413
+],
+"region_code": "41220"
+},
+"goodprice-41250": {
+"stores": 24,
+"median": [
+37.904321,
+127.05418
+],
+"region_code": "41250"
+},
+"goodprice-41271": {
+"stores": 60,
+"median": [
+37.296784,
+126.851436
+],
+"region_code": "41271"
+},
+"goodprice-41273": {
+"stores": 55,
+"median": [
+37.317159,
+126.827658
+],
+"region_code": "41273"
+},
+"goodprice-41281": {
+"stores": 44,
+"median": [
+37.643777,
+126.838072
+],
+"region_code": "41281"
+},
+"goodprice-41285": {
+"stores": 28,
+"median": [
+37.65925,
+126.779377
+],
+"region_code": "41285"
+},
+"goodprice-41287": {
+"stores": 24,
+"median": [
+37.675757,
+126.764529
+],
+"region_code": "41287"
+},
+"goodprice-41290": {
+"stores": 23,
+"median": [
+37.427328,
+126.992556
+],
+"region_code": "41290"
+},
+"goodprice-41310": {
+"stores": 49,
+"median": [
+37.595967,
+127.142531
+],
+"region_code": "41310"
+},
+"goodprice-41360": {
+"stores": 72,
+"median": [
+37.671579,
+127.203852
+],
+"region_code": "41360"
+},
+"goodprice-41370": {
+"stores": 35,
+"median": [
+37.152161,
+127.068449
+],
+"region_code": "41370"
+},
+"goodprice-41390": {
+"stores": 68,
+"median": [
+37.383188,
+126.785386
+],
+"region_code": "41390"
+},
+"goodprice-41410": {
+"stores": 39,
+"median": [
+37.360009,
+126.939442
+],
+"region_code": "41410"
+},
+"goodprice-41430": {
+"stores": 16,
+"median": [
+37.354726,
+126.973525
+],
+"region_code": "41430"
+},
+"goodprice-41450": {
+"stores": 22,
+"median": [
+37.540275,
+127.205171
+],
+"region_code": "41450"
+},
+"goodprice-41461": {
+"stores": 63,
+"median": [
+37.237657,
+127.214085
+],
+"region_code": "41461"
+},
+"goodprice-41463": {
+"stores": 35,
+"median": [
+37.276491,
+127.111404
+],
+"region_code": "41463"
+},
+"goodprice-41465": {
+"stores": 19,
+"median": [
+37.323861,
+127.09618
+],
+"region_code": "41465"
+},
+"goodprice-41480": {
+"stores": 82,
+"median": [
+37.762691,
+126.773829
+],
+"region_code": "41480"
+},
+"goodprice-41500": {
+"stores": 41,
+"median": [
+37.279046,
+127.441583
+],
+"region_code": "41500"
+},
+"goodprice-41550": {
+"stores": 37,
+"median": [
+37.006728,
+127.268816
+],
+"region_code": "41550"
+},
+"goodprice-41570": {
+"stores": 83,
+"median": [
+37.641224,
+126.677518
+],
+"region_code": "41570"
+},
+"goodprice-41590": {
+"stores": 122,
+"median": [
+37.207629,
+126.966328
+],
+"region_code": "41590"
+},
+"goodprice-41610": {
+"stores": 42,
+"median": [
+37.405868,
+127.256009
+],
+"region_code": "41610"
+},
+"goodprice-41630": {
+"stores": 40,
+"median": [
+37.819829,
+127.062238
+],
+"region_code": "41630"
+},
+"goodprice-41650": {
+"stores": 43,
+"median": [
+37.895742,
+127.202552
+],
+"region_code": "41650"
+},
+"goodprice-41670": {
+"stores": 21,
+"median": [
+37.297425,
+127.636729
+],
+"region_code": "41670"
+},
+"goodprice-41800": {
+"stores": 22,
+"median": [
+38.026993,
+127.069735
+],
+"region_code": "41800"
+},
+"goodprice-41820": {
+"stores": 28,
+"median": [
+37.825236,
+127.509498
+],
+"region_code": "41820"
+},
+"goodprice-41830": {
+"stores": 68,
+"median": [
+37.491386,
+127.492955
+],
+"region_code": "41830"
+},
+"goodprice-51110": {
+"stores": 115,
+"median": [
+37.873534,
+127.735536
+],
+"region_code": "51110"
+},
+"goodprice-51130": {
+"stores": 118,
+"median": [
+37.339926,
+127.949351
+],
+"region_code": "51130"
+},
+"goodprice-51150": {
+"stores": 87,
+"median": [
+37.75734,
+128.898666
+],
+"region_code": "51150"
+},
+"goodprice-51170": {
+"stores": 60,
+"median": [
+37.524585,
+129.110333
+],
+"region_code": "51170"
+},
+"goodprice-51190": {
+"stores": 20,
+"median": [
+37.161084,
+128.989012
+],
+"region_code": "51190"
+},
+"goodprice-51210": {
+"stores": 58,
+"median": [
+38.195778,
+128.584987
+],
+"region_code": "51210"
+},
+"goodprice-51230": {
+"stores": 36,
+"median": [
+37.444464,
+129.168509
+],
+"region_code": "51230"
+},
+"goodprice-51720": {
+"stores": 27,
+"median": [
+37.690431,
+127.884915
+],
+"region_code": "51720"
+},
+"goodprice-51730": {
+"stores": 26,
+"median": [
+37.489959,
+127.987478
+],
+"region_code": "51730"
+},
+"goodprice-51750": {
+"stores": 37,
+"median": [
+37.182814,
+128.46623
+],
+"region_code": "51750"
+},
+"goodprice-51760": {
+"stores": 18,
+"median": [
+37.36817,
+128.395265
+],
+"region_code": "51760"
+},
+"goodprice-51770": {
+"stores": 34,
+"median": [
+37.375367,
+128.72565
+],
+"region_code": "51770"
+},
+"goodprice-51780": {
+"stores": 22,
+"median": [
+38.185485,
+127.314646
+],
+"region_code": "51780"
+},
+"goodprice-51790": {
+"stores": 13,
+"median": [
+38.103956,
+127.705284
+],
+"region_code": "51790"
+},
+"goodprice-51800": {
+"stores": 19,
+"median": [
+38.10597,
+127.989264
+],
+"region_code": "51800"
+},
+"goodprice-51810": {
+"stores": 20,
+"median": [
+38.068047,
+128.169417
+],
+"region_code": "51810"
+},
+"goodprice-51820": {
+"stores": 27,
+"median": [
+38.379737,
+128.465619
+],
+"region_code": "51820"
+},
+"goodprice-51830": {
+"stores": 12,
+"median": [
+38.074449,
+128.622565
+],
+"region_code": "51830"
+},
+"goodprice-43111": {
+"stores": 57,
+"median": [
+36.630938,
+127.492841
+],
+"region_code": "43111"
+},
+"goodprice-43112": {
+"stores": 43,
+"median": [
+36.628213,
+127.468104
+],
+"region_code": "43112"
+},
+"goodprice-43113": {
+"stores": 43,
+"median": [
+36.634036,
+127.442064
+],
+"region_code": "43113"
+},
+"goodprice-43114": {
+"stores": 43,
+"median": [
+36.657725,
+127.487525
+],
+"region_code": "43114"
+},
+"goodprice-43130": {
+"stores": 55,
+"median": [
+36.975531,
+127.927208
+],
+"region_code": "43130"
+},
+"goodprice-43150": {
+"stores": 50,
+"median": [
+37.139671,
+128.210148
+],
+"region_code": "43150"
+},
+"goodprice-43720": {
+"stores": 22,
+"median": [
+36.484288,
+127.719256
+],
+"region_code": "43720"
+},
+"goodprice-43730": {
+"stores": 40,
+"median": [
+36.302513,
+127.568433
+],
+"region_code": "43730"
+},
+"goodprice-43740": {
+"stores": 20,
+"median": [
+36.174937,
+127.777105
+],
+"region_code": "43740"
+},
+"goodprice-43745": {
+"stores": 15,
+"median": [
+36.783028,
+127.582097
+],
+"region_code": "43745"
+},
+"goodprice-43750": {
+"stores": 36,
+"median": [
+36.857793,
+127.443307
+],
+"region_code": "43750"
+},
+"goodprice-43760": {
+"stores": 25,
+"median": [
+36.809059,
+127.795636
+],
+"region_code": "43760"
+},
+"goodprice-43770": {
+"stores": 31,
+"median": [
+36.977237,
+127.637508
+],
+"region_code": "43770"
+},
+"goodprice-43800": {
+"stores": 21,
+"median": [
+36.988328,
+128.353203
+],
+"region_code": "43800"
+},
+"goodprice-44131": {
+"stores": 78,
+"median": [
+36.802166,
+127.15075
+],
+"region_code": "44131"
+},
+"goodprice-44133": {
+"stores": 80,
+"median": [
+36.816605,
+127.124813
+],
+"region_code": "44133"
+},
+"goodprice-44150": {
+"stores": 40,
+"median": [
+36.456208,
+127.123755
+],
+"region_code": "44150"
+},
+"goodprice-44180": {
+"stores": 20,
+"median": [
+36.34894,
+126.598362
+],
+"region_code": "44180"
+},
+"goodprice-44200": {
+"stores": 67,
+"median": [
+36.782417,
+127.001849
+],
+"region_code": "44200"
+},
+"goodprice-44210": {
+"stores": 42,
+"median": [
+36.781772,
+126.453769
+],
+"region_code": "44210"
+},
+"goodprice-44230": {
+"stores": 36,
+"median": [
+36.191282,
+127.097875
+],
+"region_code": "44230"
+},
+"goodprice-44250": {
+"stores": 19,
+"median": [
+36.28643,
+127.239822
+],
+"region_code": "44250"
+},
+"goodprice-44270": {
+"stores": 45,
+"median": [
+36.894493,
+126.646987
+],
+"region_code": "44270"
+},
+"goodprice-44710": {
+"stores": 10,
+"median": [
+36.105026,
+127.489491
+],
+"region_code": "44710"
+},
+"goodprice-44760": {
+"stores": 15,
+"median": [
+36.281889,
+126.911918
+],
+"region_code": "44760"
+},
+"goodprice-44770": {
+"stores": 18,
+"median": [
+36.077592,
+126.69336
+],
+"region_code": "44770"
+},
+"goodprice-44790": {
+"stores": 10,
+"median": [
+36.444578,
+126.803097
+],
+"region_code": "44790"
+},
+"goodprice-44800": {
+"stores": 45,
+"median": [
+36.60081,
+126.657328
+],
+"region_code": "44800"
+},
+"goodprice-44810": {
+"stores": 27,
+"median": [
+36.681674,
+126.836356
+],
+"region_code": "44810"
+},
+"goodprice-44825": {
+"stores": 36,
+"median": [
+36.749654,
+126.298733
+],
+"region_code": "44825"
+},
+"goodprice-45111": {
+"stores": 41,
+"median": [
+35.813558,
+127.139318
+],
+"region_code": "45111"
+},
+"goodprice-45113": {
+"stores": 19,
+"median": [
+35.842529,
+127.132471
+],
+"region_code": "45113"
+},
+"goodprice-45130": {
+"stores": 62,
+"median": [
+35.974635,
+126.714378
+],
+"region_code": "45130"
+},
+"goodprice-45140": {
+"stores": 39,
+"median": [
+35.952434,
+126.959252
+],
+"region_code": "45140"
+},
+"goodprice-45180": {
+"stores": 37,
+"median": [
+35.566446,
+126.855479
+],
+"region_code": "45180"
+},
+"goodprice-45190": {
+"stores": 36,
+"median": [
+35.409008,
+127.384344
+],
+"region_code": "45190"
+},
+"goodprice-45210": {
+"stores": 40,
+"median": [
+35.80014,
+126.895355
+],
+"region_code": "45210"
+},
+"goodprice-45710": {
+"stores": 27,
+"median": [
+35.937953,
+127.16773
+],
+"region_code": "45710"
+},
+"goodprice-45720": {
+"stores": 17,
+"median": [
+35.792618,
+127.429494
+],
+"region_code": "45720"
+},
+"goodprice-45730": {
+"stores": 36,
+"median": [
+36.004651,
+127.658899
+],
+"region_code": "45730"
+},
+"goodprice-45740": {
+"stores": 26,
+"median": [
+35.730341,
+127.583027
+],
+"region_code": "45740"
+},
+"goodprice-45750": {
+"stores": 16,
+"median": [
+35.613359,
+127.282655
+],
+"region_code": "45750"
+},
+"goodprice-45770": {
+"stores": 18,
+"median": [
+35.378086,
+127.137678
+],
+"region_code": "45770"
+},
+"goodprice-45790": {
+"stores": 51,
+"median": [
+35.435448,
+126.696918
+],
+"region_code": "45790"
+},
+"goodprice-45800": {
+"stores": 67,
+"median": [
+35.700045,
+126.71048
+],
+"region_code": "45800"
+},
+"goodprice-29110": {
+"stores": 57,
+"median": [
+35.147351,
+126.924296
+],
+"region_code": "29110"
+},
+"goodprice-29140": {
+"stores": 69,
+"median": [
+35.150895,
+126.874221
+],
+"region_code": "29140"
+},
+"goodprice-29155": {
+"stores": 64,
+"median": [
+35.134377,
+126.904377
+],
+"region_code": "29155"
+},
+"goodprice-29170": {
+"stores": 114,
+"median": [
+35.177464,
+126.908421
+],
+"region_code": "29170"
+},
+"goodprice-29200": {
+"stores": 84,
+"median": [
+35.172001,
+126.809327
+],
+"region_code": "29200"
+},
+"goodprice-46110": {
+"stores": 48,
+"median": [
+34.802341,
+126.393294
+],
+"region_code": "46110"
+},
+"goodprice-46130": {
+"stores": 130,
+"median": [
+34.751588,
+127.707888
+],
+"region_code": "46130"
+},
+"goodprice-46150": {
+"stores": 71,
+"median": [
+34.958646,
+127.485102
+],
+"region_code": "46150"
+},
+"goodprice-46170": {
+"stores": 32,
+"median": [
+35.024036,
+126.72183
+],
+"region_code": "46170"
+},
+"goodprice-46230": {
+"stores": 79,
+"median": [
+34.951296,
+127.688527
+],
+"region_code": "46230"
+},
+"goodprice-46710": {
+"stores": 18,
+"median": [
+35.312818,
+126.982738
+],
+"region_code": "46710"
+},
+"goodprice-46720": {
+"stores": 24,
+"median": [
+35.274979,
+127.268375
+],
+"region_code": "46720"
+},
+"goodprice-46730": {
+"stores": 6,
+"median": [
+35.212173,
+127.467872
+],
+"region_code": "46730"
+},
+"goodprice-46770": {
+"stores": 18,
+"median": [
+34.590485,
+127.2823
+],
+"region_code": "46770"
+},
+"goodprice-46780": {
+"stores": 10,
+"median": [
+34.768435,
+127.078888
+],
+"region_code": "46780"
+},
+"goodprice-46790": {
+"stores": 19,
+"median": [
+35.059265,
+126.989593
+],
+"region_code": "46790"
+},
+"goodprice-46800": {
+"stores": 26,
+"median": [
+34.677172,
+126.907221
+],
+"region_code": "46800"
+},
+"goodprice-46810": {
+"stores": 18,
+"median": [
+34.638505,
+126.768909
+],
+"region_code": "46810"
+},
+"goodprice-46820": {
+"stores": 32,
+"median": [
+34.570431,
+126.599876
+],
+"region_code": "46820"
+},
+"goodprice-46830": {
+"stores": 18,
+"median": [
+34.799156,
+126.695793
+],
+"region_code": "46830"
+},
+"goodprice-46840": {
+"stores": 34,
+"median": [
+34.982919,
+126.463023
+],
+"region_code": "46840"
+},
+"goodprice-46860": {
+"stores": 18,
+"median": [
+35.064823,
+126.520877
+],
+"region_code": "46860"
+},
+"goodprice-46870": {
+"stores": 21,
+"median": [
+35.275937,
+126.49912
+],
+"region_code": "46870"
+},
+"goodprice-46880": {
+"stores": 12,
+"median": [
+35.28661,
+126.831752
+],
+"region_code": "46880"
+},
+"goodprice-46890": {
+"stores": 4,
+"median": [
+34.316619,
+126.745315
+],
+"region_code": "46890"
+},
+"goodprice-46900": {
+"stores": 16,
+"median": [
+34.480964,
+126.262053
+],
+"region_code": "46900"
+},
+"goodprice-46910": {
+"stores": 15,
+"median": [
+34.864724,
+126.258073
+],
+"region_code": "46910"
+},
+"goodprice-47111": {
+"stores": 144,
+"median": [
+36.010881,
+129.374243
+],
+"region_code": "47111"
+},
+"goodprice-47113": {
+"stores": 139,
+"median": [
+36.060228,
+129.365984
+],
+"region_code": "47113"
+},
+"goodprice-47130": {
+"stores": 46,
+"median": [
+35.853771,
+129.213705
+],
+"region_code": "47130"
+},
+"goodprice-47150": {
+"stores": 32,
+"median": [
+36.124075,
+128.11171
+],
+"region_code": "47150"
+},
+"goodprice-47170": {
+"stores": 42,
+"median": [
+36.563838,
+128.723105
+],
+"region_code": "47170"
+},
+"goodprice-47190": {
+"stores": 48,
+"median": [
+36.120841,
+128.345835
+],
+"region_code": "47190"
+},
+"goodprice-47210": {
+"stores": 62,
+"median": [
+36.820583,
+128.619545
+],
+"region_code": "47210"
+},
+"goodprice-47230": {
+"stores": 28,
+"median": [
+35.973488,
+128.93788
+],
+"region_code": "47230"
+},
+"goodprice-47250": {
+"stores": 23,
+"median": [
+36.421124,
+128.161418
+],
+"region_code": "47250"
+},
+"goodprice-47280": {
+"stores": 19,
+"median": [
+36.601017,
+128.197032
+],
+"region_code": "47280"
+},
+"goodprice-47290": {
+"stores": 40,
+"median": [
+35.822648,
+128.752645
+],
+"region_code": "47290"
+},
+"goodprice-47730": {
+"stores": 34,
+"median": [
+36.350317,
+128.683383
+],
+"region_code": "47730"
+},
+"goodprice-47750": {
+"stores": 2,
+"median": [
+36.362506,
+129.0337
+],
+"region_code": "47750"
+},
+"goodprice-47760": {
+"stores": 4,
+"median": [
+36.664453,
+129.11551
+],
+"region_code": "47760"
+},
+"goodprice-47770": {
+"stores": 10,
+"median": [
+36.411324,
+129.375054
+],
+"region_code": "47770"
+},
+"goodprice-47820": {
+"stores": 4,
+"median": [
+35.674799,
+128.778881
+],
+"region_code": "47820"
+},
+"goodprice-47830": {
+"stores": 7,
+"median": [
+35.730971,
+128.270494
+],
+"region_code": "47830"
+},
+"goodprice-47840": {
+"stores": 33,
+"median": [
+35.915944,
+128.284864
+],
+"region_code": "47840"
+},
+"goodprice-47850": {
+"stores": 21,
+"median": [
+36.001077,
+128.390159
+],
+"region_code": "47850"
+},
+"goodprice-47900": {
+"stores": 9,
+"median": [
+36.655296,
+128.454967
+],
+"region_code": "47900"
+},
+"goodprice-47920": {
+"stores": 25,
+"median": [
+36.934979,
+128.91016
+],
+"region_code": "47920"
+},
+"goodprice-47930": {
+"stores": 7,
+"median": [
+36.99232,
+129.404455
+],
+"region_code": "47930"
+},
+"goodprice-47940": {
+"stores": 17,
+"median": [
+37.485027,
+130.904739
+],
+"region_code": "47940"
+},
+"goodprice-48121": {
+"stores": 22,
+"median": [
+35.248943,
+128.68454
+],
+"region_code": "48121"
+},
+"goodprice-48123": {
+"stores": 34,
+"median": [
+35.219581,
+128.68338
+],
+"region_code": "48123"
+},
+"goodprice-48125": {
+"stores": 35,
+"median": [
+35.20118,
+128.565387
+],
+"region_code": "48125"
+},
+"goodprice-48127": {
+"stores": 38,
+"median": [
+35.238867,
+128.585091
+],
+"region_code": "48127"
+},
+"goodprice-48129": {
+"stores": 50,
+"median": [
+35.151485,
+128.689992
+],
+"region_code": "48129"
+},
+"goodprice-48170": {
+"stores": 75,
+"median": [
+35.186701,
+128.106845
+],
+"region_code": "48170"
+},
+"goodprice-48220": {
+"stores": 61,
+"median": [
+34.855273,
+128.422868
+],
+"region_code": "48220"
+},
+"goodprice-48240": {
+"stores": 40,
+"median": [
+35.062213,
+128.084363
+],
+"region_code": "48240"
+},
+"goodprice-48250": {
+"stores": 130,
+"median": [
+35.234263,
+128.868647
+],
+"region_code": "48250"
+},
+"goodprice-48270": {
+"stores": 58,
+"median": [
+35.49252,
+128.750215
+],
+"region_code": "48270"
+},
+"goodprice-48310": {
+"stores": 53,
+"median": [
+34.885471,
+128.637087
+],
+"region_code": "48310"
+},
+"goodprice-48330": {
+"stores": 68,
+"median": [
+35.341878,
+129.028841
+],
+"region_code": "48330"
+},
+"goodprice-48720": {
+"stores": 19,
+"median": [
+35.319588,
+128.261286
+],
+"region_code": "48720"
+},
+"goodprice-48730": {
+"stores": 17,
+"median": [
+35.277607,
+128.407766
+],
+"region_code": "48730"
+},
+"goodprice-48740": {
+"stores": 24,
+"median": [
+35.490574,
+128.498663
+],
+"region_code": "48740"
+},
+"goodprice-48820": {
+"stores": 20,
+"median": [
+34.97482,
+128.322549
+],
+"region_code": "48820"
+},
+"goodprice-48840": {
+"stores": 25,
+"median": [
+34.836757,
+127.894499
+],
+"region_code": "48840"
+},
+"goodprice-48850": {
+"stores": 17,
+"median": [
+35.026715,
+127.887653
+],
+"region_code": "48850"
+},
+"goodprice-48860": {
+"stores": 13,
+"median": [
+35.412963,
+127.875998
+],
+"region_code": "48860"
+},
+"goodprice-48870": {
+"stores": 21,
+"median": [
+35.518186,
+127.728819
+],
+"region_code": "48870"
+},
+"goodprice-48880": {
+"stores": 22,
+"median": [
+35.686862,
+127.914119
+],
+"region_code": "48880"
+},
+"goodprice-48890": {
+"stores": 47,
+"median": [
+35.566812,
+128.160659
+],
+"region_code": "48890"
+},
+"goodprice-50110": {
+"stores": 311,
+"median": [
+33.498047,
+126.520065
+],
+"region_code": "50110"
+},
+"goodprice-50130": {
+"stores": 121,
+"median": [
+33.255414,
+126.562571
+],
+"region_code": "50130"
+},
+"baeknyeon-11110": {
+"stores": 20,
+"median": [
+37.573354,
+126.985575
+],
+"region_code": "11110"
+},
+"baeknyeon-11140": {
+"stores": 14,
+"median": [
+37.561354,
+126.990963
+],
+"region_code": "11140"
+},
+"baeknyeon-11170": {
+"stores": 5,
+"median": [
+37.549688,
+126.970181
+],
+"region_code": "11170"
+},
+"baeknyeon-11200": {
+"stores": 6,
+"median": [
+37.567595,
+127.040151
+],
+"region_code": "11200"
+},
+"baeknyeon-11215": {
+"stores": 4,
+"median": [
+37.551571,
+127.083588
+],
+"region_code": "11215"
+},
+"baeknyeon-11230": {
+"stores": 7,
+"median": [
+37.573694,
+127.05781
+],
+"region_code": "11230"
+},
+"baeknyeon-11260": {
+"stores": 3,
+"median": [
+37.599159,
+127.083421
+],
+"region_code": "11260"
+},
+"baeknyeon-11290": {
+"stores": 7,
+"median": [
+37.594694,
+127.010787
+],
+"region_code": "11290"
+},
+"baeknyeon-11305": {
+"stores": 7,
+"median": [
+37.64103,
+127.020727
+],
+"region_code": "11305"
+},
+"baeknyeon-11320": {
+"stores": 4,
+"median": [
+37.667774,
+127.038855
+],
+"region_code": "11320"
+},
+"baeknyeon-11350": {
+"stores": 5,
+"median": [
+37.634884,
+127.065441
+],
+"region_code": "11350"
+},
+"baeknyeon-11380": {
+"stores": 10,
+"median": [
+37.611666,
+126.917514
+],
+"region_code": "11380"
+},
+"baeknyeon-11410": {
+"stores": 5,
+"median": [
+37.565962,
+126.962355
+],
+"region_code": "11410"
+},
+"baeknyeon-11440": {
+"stores": 6,
+"median": [
+37.54214,
+126.94548
+],
+"region_code": "11440"
+},
+"baeknyeon-11470": {
+"stores": 3,
+"median": [
+37.518786,
+126.863923
+],
+"region_code": "11470"
+},
+"baeknyeon-11500": {
+"stores": 3,
+"median": [
+37.567678,
+126.814124
+],
+"region_code": "11500"
+},
+"baeknyeon-11530": {
+"stores": 1,
+"median": [
+37.496998,
+126.864349
+],
+"region_code": "11530"
+},
+"baeknyeon-11545": {
+"stores": 6,
+"median": [
+37.452395,
+126.903586
+],
+"region_code": "11545"
+},
+"baeknyeon-11560": {
+"stores": 12,
+"median": [
+37.518797,
+126.907008
+],
+"region_code": "11560"
+},
+"baeknyeon-11590": {
+"stores": 5,
+"median": [
+37.499028,
+126.937414
+],
+"region_code": "11590"
+},
+"baeknyeon-11620": {
+"stores": 4,
+"median": [
+37.48323,
+126.929174
+],
+"region_code": "11620"
+},
+"baeknyeon-11650": {
+"stores": 5,
+"median": [
+37.491153,
+127.011591
+],
+"region_code": "11650"
+},
+"baeknyeon-11680": {
+"stores": 19,
+"median": [
+37.518307,
+127.035616
+],
+"region_code": "11680"
+},
+"baeknyeon-11710": {
+"stores": 14,
+"median": [
+37.505056,
+127.117016
+],
+"region_code": "11710"
+},
+"baeknyeon-11740": {
+"stores": 6,
+"median": [
+37.538956,
+127.132374
+],
+"region_code": "11740"
+},
+"baeknyeon-26110": {
+"stores": 11,
+"median": [
+35.101522,
+129.02999
+],
+"region_code": "26110"
+},
+"baeknyeon-26140": {
+"stores": 3,
+"median": [
+35.111949,
+129.015642
+],
+"region_code": "26140"
+},
+"baeknyeon-26170": {
+"stores": 4,
+"median": [
+35.129175,
+129.051051
+],
+"region_code": "26170"
+},
+"baeknyeon-26200": {
+"stores": 4,
+"median": [
+35.089888,
+129.040815
+],
+"region_code": "26200"
+},
+"baeknyeon-26230": {
+"stores": 10,
+"median": [
+35.15868,
+129.059666
+],
+"region_code": "26230"
+},
+"baeknyeon-26260": {
+"stores": 9,
+"median": [
+35.204013,
+129.085624
+],
+"region_code": "26260"
+},
+"baeknyeon-26290": {
+"stores": 10,
+"median": [
+35.134891,
+129.09168
+],
+"region_code": "26290"
+},
+"baeknyeon-26320": {
+"stores": 1,
+"median": [
+35.208841,
+129.003932
+],
+"region_code": "26320"
+},
+"baeknyeon-26350": {
+"stores": 6,
+"median": [
+35.163306,
+129.163818
+],
+"region_code": "26350"
+},
+"baeknyeon-26380": {
+"stores": 3,
+"median": [
+35.09977,
+128.968964
+],
+"region_code": "26380"
+},
+"baeknyeon-26410": {
+"stores": 5,
+"median": [
+35.237756,
+129.091819
+],
+"region_code": "26410"
+},
+"baeknyeon-26440": {
+"stores": 2,
+"median": [
+35.264333,
+129.072868
+],
+"region_code": "26440"
+},
+"baeknyeon-26470": {
+"stores": 1,
+"median": [
+35.187148,
+129.102488
+],
+"region_code": "26470"
+},
+"baeknyeon-26500": {
+"stores": 8,
+"median": [
+35.160237,
+129.11515
+],
+"region_code": "26500"
+},
+"baeknyeon-26530": {
+"stores": 9,
+"median": [
+35.155754,
+128.984609
+],
+"region_code": "26530"
+},
+"baeknyeon-26710": {
+"stores": 4,
+"median": [
+35.247731,
+129.215465
+],
+"region_code": "26710"
+},
+"baeknyeon-27110": {
+"stores": 17,
+"median": [
+35.870383,
+128.592489
+],
+"region_code": "27110"
+},
+"baeknyeon-27140": {
+"stores": 13,
+"median": [
+35.922927,
+128.632589
+],
+"region_code": "27140"
+},
+"baeknyeon-27170": {
+"stores": 2,
+"median": [
+35.861826,
+128.569182
+],
+"region_code": "27170"
+},
+"baeknyeon-27200": {
+"stores": 7,
+"median": [
+35.843874,
+128.588311
+],
+"region_code": "27200"
+},
+"baeknyeon-27230": {
+"stores": 13,
+"median": [
+35.88069,
+128.59691
+],
+"region_code": "27230"
+},
+"baeknyeon-27260": {
+"stores": 13,
+"median": [
+35.843118,
+128.61767
+],
+"region_code": "27260"
+},
+"baeknyeon-27290": {
+"stores": 6,
+"median": [
+35.840763,
+128.537845
+],
+"region_code": "27290"
+},
+"baeknyeon-27710": {
+"stores": 11,
+"median": [
+35.746671,
+128.451676
+],
+"region_code": "27710"
+},
+"baeknyeon-27720": {
+"stores": 1,
+"median": [
+36.150528,
+128.59477
+],
+"region_code": "27720"
+},
+"baeknyeon-28110": {
+"stores": 13,
+"median": [
+37.471338,
+126.62626
+],
+"region_code": "28110"
+},
+"baeknyeon-28140": {
+"stores": 6,
+"median": [
+37.47454,
+126.64016
+],
+"region_code": "28140"
+},
+"baeknyeon-28177": {
+"stores": 4,
+"median": [
+37.458365,
+126.651059
+],
+"region_code": "28177"
+},
+"baeknyeon-28185": {
+"stores": 2,
+"median": [
+37.417774,
+126.652516
+],
+"region_code": "28185"
+},
+"baeknyeon-28200": {
+"stores": 5,
+"median": [
+37.457113,
+126.722066
+],
+"region_code": "28200"
+},
+"baeknyeon-28237": {
+"stores": 11,
+"median": [
+37.494441,
+126.723836
+],
+"region_code": "28237"
+},
+"baeknyeon-28245": {
+"stores": 4,
+"median": [
+37.548399,
+126.724792
+],
+"region_code": "28245"
+},
+"baeknyeon-28710": {
+"stores": 8,
+"median": [
+37.742134,
+126.42941
+],
+"region_code": "28710"
+},
+"baeknyeon-28720": {
+"stores": 1,
+"median": [
+37.257752,
+126.484816
+],
+"region_code": "28720"
+},
+"baeknyeon-30110": {
+"stores": 10,
+"median": [
+36.332633,
+127.432264
+],
+"region_code": "30110"
+},
+"baeknyeon-30140": {
+"stores": 14,
+"median": [
+36.326017,
+127.423648
+],
+"region_code": "30140"
+},
+"baeknyeon-30170": {
+"stores": 3,
+"median": [
+36.359279,
+127.377337
+],
+"region_code": "30170"
+},
+"baeknyeon-30200": {
+"stores": 12,
+"median": [
+36.36646,
+127.336222
+],
+"region_code": "30200"
+},
+"baeknyeon-30230": {
+"stores": 9,
+"median": [
+36.358173,
+127.426062
+],
+"region_code": "30230"
+},
+"baeknyeon-31110": {
+"stores": 10,
+"median": [
+35.556719,
+129.321872
+],
+"region_code": "31110"
+},
+"baeknyeon-31140": {
+"stores": 11,
+"median": [
+35.542171,
+129.315845
+],
+"region_code": "31140"
+},
+"baeknyeon-31170": {
+"stores": 2,
+"median": [
+35.536262,
+129.440442
+],
+"region_code": "31170"
+},
+"baeknyeon-31200": {
+"stores": 1,
+"median": [
+35.58882,
+129.365826
+],
+"region_code": "31200"
+},
+"baeknyeon-31710": {
+"stores": 3,
+"median": [
+35.564818,
+129.125475
+],
+"region_code": "31710"
+},
+"baeknyeon-36110": {
+"stores": 8,
+"median": [
+36.556402,
+127.300593
+],
+"region_code": "36110"
+},
+"baeknyeon-41111": {
+"stores": 3,
+"median": [
+37.291671,
+127.013825
+],
+"region_code": "41111"
+},
+"baeknyeon-41113": {
+"stores": 4,
+"median": [
+37.26394,
+126.971548
+],
+"region_code": "41113"
+},
+"baeknyeon-41115": {
+"stores": 10,
+"median": [
+37.27735,
+127.019144
+],
+"region_code": "41115"
+},
+"baeknyeon-41117": {
+"stores": 3,
+"median": [
+37.27375,
+127.054825
+],
+"region_code": "41117"
+},
+"baeknyeon-41131": {
+"stores": 5,
+"median": [
+37.441246,
+127.145238
+],
+"region_code": "41131"
+},
+"baeknyeon-41133": {
+"stores": 13,
+"median": [
+37.430908,
+127.128008
+],
+"region_code": "41133"
+},
+"baeknyeon-41135": {
+"stores": 2,
+"median": [
+37.356746,
+127.115181
+],
+"region_code": "41135"
+},
+"baeknyeon-41150": {
+"stores": 8,
+"median": [
+37.740127,
+127.048875
+],
+"region_code": "41150"
+},
+"baeknyeon-41171": {
+"stores": 5,
+"median": [
+37.418411,
+126.920602
+],
+"region_code": "41171"
+},
+"baeknyeon-41173": {
+"stores": 2,
+"median": [
+37.391111,
+126.952954
+],
+"region_code": "41173"
+},
+"baeknyeon-41190": {
+"stores": 9,
+"median": [
+37.492326,
+126.781377
+],
+"region_code": "41190"
+},
+"baeknyeon-41190-1": {
+"stores": 1,
+"median": [
+37.502712,
+126.774234
+],
+"region_code": "41190-1"
+},
+"baeknyeon-41210": {
+"stores": 3,
+"median": [
+37.479956,
+126.856806
+],
+"region_code": "41210"
+},
+"baeknyeon-41220": {
+"stores": 8,
+"median": [
+36.99808,
+127.071043
+],
+"region_code": "41220"
+},
+"baeknyeon-41250": {
+"stores": 8,
+"median": [
+37.904453,
+127.053942
+],
+"region_code": "41250"
+},
+"baeknyeon-41271": {
+"stores": 3,
+"median": [
+37.299171,
+126.851088
+],
+"region_code": "41271"
+},
+"baeknyeon-41273": {
+"stores": 9,
+"median": [
+37.327191,
+126.803629
+],
+"region_code": "41273"
+},
+"baeknyeon-41281": {
+"stores": 11,
+"median": [
+37.632486,
+126.834688
+],
+"region_code": "41281"
+},
+"baeknyeon-41285": {
+"stores": 1,
+"median": [
+37.653972,
+126.789899
+],
+"region_code": "41285"
+},
+"baeknyeon-41287": {
+"stores": 6,
+"median": [
+37.685266,
+126.77034
+],
+"region_code": "41287"
+},
+"baeknyeon-41290": {
+"stores": 2,
+"median": [
+37.427909,
+126.992006
+],
+"region_code": "41290"
+},
+"baeknyeon-41310": {
+"stores": 3,
+"median": [
+37.59892,
+127.141251
+],
+"region_code": "41310"
+},
+"baeknyeon-41360": {
+"stores": 6,
+"median": [
+37.613721,
+127.217666
+],
+"region_code": "41360"
+},
+"baeknyeon-41370": {
+"stores": 3,
+"median": [
+37.153733,
+127.06911
+],
+"region_code": "41370"
+},
+"baeknyeon-41390": {
+"stores": 8,
+"median": [
+37.386444,
+126.788158
+],
+"region_code": "41390"
+},
+"baeknyeon-41410": {
+"stores": 5,
+"median": [
+37.357923,
+126.936864
+],
+"region_code": "41410"
+},
+"baeknyeon-41430": {
+"stores": 2,
+"median": [
+37.354685,
+126.972803
+],
+"region_code": "41430"
+},
+"baeknyeon-41450": {
+"stores": 1,
+"median": [
+37.534415,
+127.200902
+],
+"region_code": "41450"
+},
+"baeknyeon-41461": {
+"stores": 2,
+"median": [
+37.286602,
+127.2281
+],
+"region_code": "41461"
+},
+"baeknyeon-41465": {
+"stores": 4,
+"median": [
+37.358046,
+127.054719
+],
+"region_code": "41465"
+},
+"baeknyeon-41480": {
+"stores": 3,
+"median": [
+37.860602,
+126.819243
+],
+"region_code": "41480"
+},
+"baeknyeon-41500": {
+"stores": 5,
+"median": [
+37.280218,
+127.439191
+],
+"region_code": "41500"
+},
+"baeknyeon-41550": {
+"stores": 14,
+"median": [
+37.007417,
+127.268432
+],
+"region_code": "41550"
+},
+"baeknyeon-41570": {
+"stores": 4,
+"median": [
+37.650872,
+126.659685
+],
+"region_code": "41570"
+},
+"baeknyeon-41590": {
+"stores": 10,
+"median": [
+37.199952,
+126.963662
+],
+"region_code": "41590"
+},
+"baeknyeon-41610": {
+"stores": 5,
+"median": [
+37.459745,
+127.21612
+],
+"region_code": "41610"
+},
+"baeknyeon-41630": {
+"stores": 2,
+"median": [
+37.786384,
+126.946813
+],
+"region_code": "41630"
+},
+"baeknyeon-41650": {
+"stores": 1,
+"median": [
+37.886716,
+127.188668
+],
+"region_code": "41650"
+},
+"baeknyeon-41670": {
+"stores": 3,
+"median": [
+37.374391,
+127.573154
+],
+"region_code": "41670"
+},
+"baeknyeon-41830": {
+"stores": 5,
+"median": [
+37.490055,
+127.49323
+],
+"region_code": "41830"
+},
+"baeknyeon-51110": {
+"stores": 18,
+"median": [
+37.876001,
+127.726136
+],
+"region_code": "51110"
+},
+"baeknyeon-51130": {
+"stores": 14,
+"median": [
+37.348642,
+127.952614
+],
+"region_code": "51130"
+},
+"baeknyeon-51150": {
+"stores": 14,
+"median": [
+37.773452,
+128.898733
+],
+"region_code": "51150"
+},
+"baeknyeon-51170": {
+"stores": 6,
+"median": [
+37.539175,
+129.118082
+],
+"region_code": "51170"
+},
+"baeknyeon-51190": {
+"stores": 2,
+"median": [
+37.173659,
+128.9925
+],
+"region_code": "51190"
+},
+"baeknyeon-51210": {
+"stores": 15,
+"median": [
+38.201058,
+128.584063
+],
+"region_code": "51210"
+},
+"baeknyeon-51230": {
+"stores": 2,
+"median": [
+37.389622,
+129.201644
+],
+"region_code": "51230"
+},
+"baeknyeon-51720": {
+"stores": 4,
+"median": [
+37.691222,
+127.88703
+],
+"region_code": "51720"
+},
+"baeknyeon-51730": {
+"stores": 7,
+"median": [
+37.487909,
+128.002952
+],
+"region_code": "51730"
+},
+"baeknyeon-51750": {
+"stores": 3,
+"median": [
+37.182718,
+128.466787
+],
+"region_code": "51750"
+},
+"baeknyeon-51760": {
+"stores": 7,
+"median": [
+37.612014,
+128.378353
+],
+"region_code": "51760"
+},
+"baeknyeon-51770": {
+"stores": 3,
+"median": [
+37.382882,
+128.671638
+],
+"region_code": "51770"
+},
+"baeknyeon-51780": {
+"stores": 1,
+"median": [
+38.146004,
+127.308797
+],
+"region_code": "51780"
+},
+"baeknyeon-51800": {
+"stores": 1,
+"median": [
+38.061783,
+127.982654
+],
+"region_code": "51800"
+},
+"baeknyeon-51810": {
+"stores": 3,
+"median": [
+38.068557,
+128.218564
+],
+"region_code": "51810"
+},
+"baeknyeon-51820": {
+"stores": 1,
+"median": [
+38.420024,
+128.463351
+],
+"region_code": "51820"
+},
+"baeknyeon-51830": {
+"stores": 2,
+"median": [
+38.076522,
+128.644901
+],
+"region_code": "51830"
+},
+"baeknyeon-43111": {
+"stores": 13,
+"median": [
+36.63129,
+127.488611
+],
+"region_code": "43111"
+},
+"baeknyeon-43112": {
+"stores": 7,
+"median": [
+36.619677,
+127.471035
+],
+"region_code": "43112"
+},
+"baeknyeon-43113": {
+"stores": 4,
+"median": [
+36.642769,
+127.442791
+],
+"region_code": "43113"
+},
+"baeknyeon-43114": {
+"stores": 5,
+"median": [
+36.654481,
+127.486478
+],
+"region_code": "43114"
+},
+"baeknyeon-43130": {
+"stores": 17,
+"median": [
+36.974764,
+127.935105
+],
+"region_code": "43130"
+},
+"baeknyeon-43150": {
+"stores": 10,
+"median": [
+37.139327,
+128.208529
+],
+"region_code": "43150"
+},
+"baeknyeon-43720": {
+"stores": 5,
+"median": [
+36.485791,
+127.718895
+],
+"region_code": "43720"
+},
+"baeknyeon-43730": {
+"stores": 5,
+"median": [
+36.300561,
+127.58065
+],
+"region_code": "43730"
+},
+"baeknyeon-43740": {
+"stores": 3,
+"median": [
+36.17338,
+127.77553
+],
+"region_code": "43740"
+},
+"baeknyeon-43745": {
+"stores": 3,
+"median": [
+36.784057,
+127.581745
+],
+"region_code": "43745"
+},
+"baeknyeon-43750": {
+"stores": 11,
+"median": [
+36.881164,
+127.44227
+],
+"region_code": "43750"
+},
+"baeknyeon-43760": {
+"stores": 2,
+"median": [
+36.811265,
+127.916807
+],
+"region_code": "43760"
+},
+"baeknyeon-43770": {
+"stores": 2,
+"median": [
+36.965188,
+127.643471
+],
+"region_code": "43770"
+},
+"baeknyeon-43800": {
+"stores": 5,
+"median": [
+36.982038,
+128.370206
+],
+"region_code": "43800"
+},
+"baeknyeon-44131": {
+"stores": 4,
+"median": [
+36.813317,
+127.150588
+],
+"region_code": "44131"
+},
+"baeknyeon-44133": {
+"stores": 2,
+"median": [
+36.827038,
+127.132957
+],
+"region_code": "44133"
+},
+"baeknyeon-44150": {
+"stores": 9,
+"median": [
+36.465638,
+127.122862
+],
+"region_code": "44150"
+},
+"baeknyeon-44180": {
+"stores": 3,
+"median": [
+36.34769,
+126.598221
+],
+"region_code": "44180"
+},
+"baeknyeon-44200": {
+"stores": 6,
+"median": [
+36.782508,
+127.001192
+],
+"region_code": "44200"
+},
+"baeknyeon-44210": {
+"stores": 8,
+"median": [
+36.781337,
+126.453596
+],
+"region_code": "44210"
+},
+"baeknyeon-44230": {
+"stores": 10,
+"median": [
+36.159868,
+127.015826
+],
+"region_code": "44230"
+},
+"baeknyeon-44270": {
+"stores": 3,
+"median": [
+36.892822,
+126.633544
+],
+"region_code": "44270"
+},
+"baeknyeon-44710": {
+"stores": 5,
+"median": [
+36.10745,
+127.481608
+],
+"region_code": "44710"
+},
+"baeknyeon-44760": {
+"stores": 5,
+"median": [
+36.281991,
+126.908434
+],
+"region_code": "44760"
+},
+"baeknyeon-44770": {
+"stores": 1,
+"median": [
+36.154743,
+126.689256
+],
+"region_code": "44770"
+},
+"baeknyeon-44790": {
+"stores": 6,
+"median": [
+36.430366,
+126.797006
+],
+"region_code": "44790"
+},
+"baeknyeon-44800": {
+"stores": 7,
+"median": [
+36.520827,
+126.625981
+],
+"region_code": "44800"
+},
+"baeknyeon-44810": {
+"stores": 6,
+"median": [
+36.680823,
+126.847242
+],
+"region_code": "44810"
+},
+"baeknyeon-44825": {
+"stores": 2,
+"median": [
+36.593663,
+126.243964
+],
+"region_code": "44825"
+},
+"baeknyeon-45111": {
+"stores": 26,
+"median": [
+35.817484,
+127.144733
+],
+"region_code": "45111"
+},
+"baeknyeon-45113": {
+"stores": 6,
+"median": [
+35.841616,
+127.131175
+],
+"region_code": "45113"
+},
+"baeknyeon-45130": {
+"stores": 18,
+"median": [
+35.985293,
+126.711598
+],
+"region_code": "45130"
+},
+"baeknyeon-45140": {
+"stores": 14,
+"median": [
+35.954504,
+126.956304
+],
+"region_code": "45140"
+},
+"baeknyeon-45180": {
+"stores": 6,
+"median": [
+35.574779,
+126.85363
+],
+"region_code": "45180"
+},
+"baeknyeon-45190": {
+"stores": 8,
+"median": [
+35.408467,
+127.38687
+],
+"region_code": "45190"
+},
+"baeknyeon-45210": {
+"stores": 2,
+"median": [
+35.797897,
+126.889785
+],
+"region_code": "45210"
+},
+"baeknyeon-45730": {
+"stores": 1,
+"median": [
+36.003433,
+127.68336
+],
+"region_code": "45730"
+},
+"baeknyeon-45750": {
+"stores": 1,
+"median": [
+35.659167,
+127.160024
+],
+"region_code": "45750"
+},
+"baeknyeon-45770": {
+"stores": 1,
+"median": [
+35.373947,
+127.142152
+],
+"region_code": "45770"
+},
+"baeknyeon-45790": {
+"stores": 7,
+"median": [
+35.435536,
+126.697174
+],
+"region_code": "45790"
+},
+"baeknyeon-45800": {
+"stores": 3,
+"median": [
+35.590355,
+126.613211
+],
+"region_code": "45800"
+},
+"baeknyeon-29110": {
+"stores": 21,
+"median": [
+35.150898,
+126.915839
+],
+"region_code": "29110"
+},
+"baeknyeon-29140": {
+"stores": 17,
+"median": [
+35.151842,
+126.88053
+],
+"region_code": "29140"
+},
+"baeknyeon-29155": {
+"stores": 8,
+"median": [
+35.134418,
+126.902822
+],
+"region_code": "29155"
+},
+"baeknyeon-29170": {
+"stores": 9,
+"median": [
+35.171365,
+126.90995
+],
+"region_code": "29170"
+},
+"baeknyeon-29200": {
+"stores": 14,
+"median": [
+35.139888,
+126.794967
+],
+"region_code": "29200"
+},
+"baeknyeon-46110": {
+"stores": 10,
+"median": [
+34.790556,
+126.385527
+],
+"region_code": "46110"
+},
+"baeknyeon-46130": {
+"stores": 16,
+"median": [
+34.743574,
+127.731452
+],
+"region_code": "46130"
+},
+"baeknyeon-46150": {
+"stores": 19,
+"median": [
+34.944883,
+127.50225
+],
+"region_code": "46150"
+},
+"baeknyeon-46170": {
+"stores": 6,
+"median": [
+34.999585,
+126.710072
+],
+"region_code": "46170"
+},
+"baeknyeon-46230": {
+"stores": 2,
+"median": [
+34.956635,
+127.639189
+],
+"region_code": "46230"
+},
+"baeknyeon-46710": {
+"stores": 3,
+"median": [
+35.309352,
+126.976412
+],
+"region_code": "46710"
+},
+"baeknyeon-46730": {
+"stores": 2,
+"median": [
+35.243462,
+127.488043
+],
+"region_code": "46730"
+},
+"baeknyeon-46770": {
+"stores": 3,
+"median": [
+34.607691,
+127.28276
+],
+"region_code": "46770"
+},
+"baeknyeon-46780": {
+"stores": 1,
+"median": [
+34.837141,
+127.342498
+],
+"region_code": "46780"
+},
+"baeknyeon-46790": {
+"stores": 5,
+"median": [
+35.057623,
+126.988332
+],
+"region_code": "46790"
+},
+"baeknyeon-46800": {
+"stores": 2,
+"median": [
+34.675681,
+126.900851
+],
+"region_code": "46800"
+},
+"baeknyeon-46810": {
+"stores": 3,
+"median": [
+34.638431,
+126.772106
+],
+"region_code": "46810"
+},
+"baeknyeon-46820": {
+"stores": 4,
+"median": [
+34.572165,
+126.598894
+],
+"region_code": "46820"
+},
+"baeknyeon-46830": {
+"stores": 1,
+"median": [
+34.724762,
+126.567041
+],
+"region_code": "46830"
+},
+"baeknyeon-46840": {
+"stores": 2,
+"median": [
+34.97716,
+126.497705
+],
+"region_code": "46840"
+},
+"baeknyeon-46860": {
+"stores": 2,
+"median": [
+35.041003,
+126.52821
+],
+"region_code": "46860"
+},
+"baeknyeon-46870": {
+"stores": 2,
+"median": [
+35.316879,
+126.488668
+],
+"region_code": "46870"
+},
+"baeknyeon-47111": {
+"stores": 13,
+"median": [
+36.013516,
+129.374706
+],
+"region_code": "47111"
+},
+"baeknyeon-47113": {
+"stores": 20,
+"median": [
+36.038387,
+129.365624
+],
+"region_code": "47113"
+},
+"baeknyeon-47130": {
+"stores": 16,
+"median": [
+35.844199,
+129.209987
+],
+"region_code": "47130"
+},
+"baeknyeon-47150": {
+"stores": 5,
+"median": [
+36.119772,
+128.115397
+],
+"region_code": "47150"
+},
+"baeknyeon-47170": {
+"stores": 16,
+"median": [
+36.566102,
+128.731389
+],
+"region_code": "47170"
+},
+"baeknyeon-47190": {
+"stores": 17,
+"median": [
+36.117376,
+128.343267
+],
+"region_code": "47190"
+},
+"baeknyeon-47210": {
+"stores": 17,
+"median": [
+36.825541,
+128.624398
+],
+"region_code": "47210"
+},
+"baeknyeon-47230": {
+"stores": 9,
+"median": [
+35.963865,
+128.936241
+],
+"region_code": "47230"
+},
+"baeknyeon-47250": {
+"stores": 2,
+"median": [
+36.416467,
+128.161754
+],
+"region_code": "47250"
+},
+"baeknyeon-47280": {
+"stores": 3,
+"median": [
+36.643806,
+128.136462
+],
+"region_code": "47280"
+},
+"baeknyeon-47290": {
+"stores": 6,
+"median": [
+35.839206,
+128.756884
+],
+"region_code": "47290"
+},
+"baeknyeon-47730": {
+"stores": 4,
+"median": [
+36.367208,
+128.56671
+],
+"region_code": "47730"
+},
+"baeknyeon-47750": {
+"stores": 3,
+"median": [
+36.391941,
+129.119621
+],
+"region_code": "47750"
+},
+"baeknyeon-47820": {
+"stores": 1,
+"median": [
+35.637195,
+128.748725
+],
+"region_code": "47820"
+},
+"baeknyeon-47830": {
+"stores": 3,
+"median": [
+35.729831,
+128.26947
+],
+"region_code": "47830"
+},
+"baeknyeon-47840": {
+"stores": 1,
+"median": [
+35.970131,
+128.262492
+],
+"region_code": "47840"
+},
+"baeknyeon-47850": {
+"stores": 3,
+"median": [
+36.002877,
+128.579325
+],
+"region_code": "47850"
+},
+"baeknyeon-47900": {
+"stores": 5,
+"median": [
+36.657286,
+128.454106
+],
+"region_code": "47900"
+},
+"baeknyeon-47920": {
+"stores": 1,
+"median": [
+36.938431,
+128.914893
+],
+"region_code": "47920"
+},
+"baeknyeon-47930": {
+"stores": 1,
+"median": [
+37.058978,
+129.421816
+],
+"region_code": "47930"
+},
+"baeknyeon-48121": {
+"stores": 1,
+"median": [
+35.261106,
+128.617934
+],
+"region_code": "48121"
+},
+"baeknyeon-48123": {
+"stores": 5,
+"median": [
+35.227717,
+128.685594
+],
+"region_code": "48123"
+},
+"baeknyeon-48125": {
+"stores": 18,
+"median": [
+35.203818,
+128.576077
+],
+"region_code": "48125"
+},
+"baeknyeon-48127": {
+"stores": 5,
+"median": [
+35.236981,
+128.583453
+],
+"region_code": "48127"
+},
+"baeknyeon-48129": {
+"stores": 6,
+"median": [
+35.151681,
+128.663008
+],
+"region_code": "48129"
+},
+"baeknyeon-48170": {
+"stores": 17,
+"median": [
+35.192571,
+128.085598
+],
+"region_code": "48170"
+},
+"baeknyeon-48220": {
+"stores": 20,
+"median": [
+34.843182,
+128.424005
+],
+"region_code": "48220"
+},
+"baeknyeon-48240": {
+"stores": 6,
+"median": [
+35.003084,
+128.079638
+],
+"region_code": "48240"
+},
+"baeknyeon-48250": {
+"stores": 19,
+"median": [
+35.232314,
+128.884877
+],
+"region_code": "48250"
+},
+"baeknyeon-48270": {
+"stores": 5,
+"median": [
+35.493388,
+128.753416
+],
+"region_code": "48270"
+},
+"baeknyeon-48310": {
+"stores": 1,
+"median": [
+34.863425,
+128.729527
+],
+"region_code": "48310"
+},
+"baeknyeon-48330": {
+"stores": 9,
+"median": [
+35.35236,
+129.043892
+],
+"region_code": "48330"
+},
+"baeknyeon-48740": {
+"stores": 5,
+"median": [
+35.393161,
+128.482554
+],
+"region_code": "48740"
+},
+"baeknyeon-48820": {
+"stores": 1,
+"median": [
+34.97511,
+128.32612
+],
+"region_code": "48820"
+},
+"baeknyeon-48840": {
+"stores": 1,
+"median": [
+34.740372,
+127.984442
+],
+"region_code": "48840"
+},
+"baeknyeon-48850": {
+"stores": 1,
+"median": [
+35.068906,
+127.748862
+],
+"region_code": "48850"
+},
+"baeknyeon-48870": {
+"stores": 1,
+"median": [
+35.676583,
+127.772219
+],
+"region_code": "48870"
+},
+"baeknyeon-48880": {
+"stores": 4,
+"median": [
+35.689746,
+127.913291
+],
+"region_code": "48880"
+},
+"baeknyeon-48890": {
+"stores": 1,
+"median": [
+35.791162,
+128.087921
+],
+"region_code": "48890"
+},
+"baeknyeon-50110": {
+"stores": 16,
+"median": [
+33.491457,
+126.502923
+],
+"region_code": "50110"
+},
+"baeknyeon-50130": {
+"stores": 8,
+"median": [
+33.225247,
+126.280805
+],
+"region_code": "50130"
+},
+"exemplary-11110": {
+"stores": 62,
+"median": [
+37.573805,
+126.982822
+],
+"region_code": "11110"
+},
+"exemplary-11140": {
+"stores": 127,
+"median": [
+37.56354,
+126.983926
+],
+"region_code": "11140"
+},
+"exemplary-11170": {
+"stores": 127,
+"median": [
+37.53789,
+126.97317
+],
+"region_code": "11170"
+},
+"exemplary-11200": {
+"stores": 141,
+"median": [
+37.548678,
+127.043068
+],
+"region_code": "11200"
+},
+"exemplary-11215": {
+"stores": 104,
+"median": [
+37.542849,
+127.078863
+],
+"region_code": "11215"
+},
+"exemplary-11230": {
+"stores": 55,
+"median": [
+37.5746,
+127.057067
+],
+"region_code": "11230"
+},
+"exemplary-11260": {
+"stores": 76,
+"median": [
+37.593335,
+127.086867
+],
+"region_code": "11260"
+},
+"exemplary-11290": {
+"stores": 58,
+"median": [
+37.594477,
+127.018308
+],
+"region_code": "11290"
+},
+"exemplary-11305": {
+"stores": 96,
+"median": [
+37.637898,
+127.024684
+],
+"region_code": "11305"
+},
+"exemplary-11320": {
+"stores": 46,
+"median": [
+37.662495,
+127.041221
+],
+"region_code": "11320"
+},
+"exemplary-11350": {
+"stores": 105,
+"median": [
+37.654769,
+127.064943
+],
+"region_code": "11350"
+},
+"exemplary-11380": {
+"stores": 120,
+"median": [
+37.61025,
+126.920682
+],
+"region_code": "11380"
+},
+"exemplary-11410": {
+"stores": 103,
+"median": [
+37.566546,
+126.938443
+],
+"region_code": "11410"
+},
+"exemplary-11440": {
+"stores": 171,
+"median": [
+37.549805,
+126.939397
+],
+"region_code": "11440"
+},
+"exemplary-11470": {
+"stores": 61,
+"median": [
+37.525131,
+126.863621
+],
+"region_code": "11470"
+},
+"exemplary-11500": {
+"stores": 108,
+"median": [
+37.559133,
+126.836267
+],
+"region_code": "11500"
+},
+"exemplary-11530": {
+"stores": 48,
+"median": [
+37.495414,
+126.881555
+],
+"region_code": "11530"
+},
+"exemplary-11545": {
+"stores": 25,
+"median": [
+37.469678,
+126.89507
+],
+"region_code": "11545"
+},
+"exemplary-11560": {
+"stores": 78,
+"median": [
+37.521158,
+126.918647
+],
+"region_code": "11560"
+},
+"exemplary-11590": {
+"stores": 134,
+"median": [
+37.499304,
+126.945886
+],
+"region_code": "11590"
+},
+"exemplary-11620": {
+"stores": 130,
+"median": [
+37.480044,
+126.937848
+],
+"region_code": "11620"
+},
+"exemplary-11650": {
+"stores": 173,
+"median": [
+37.491153,
+127.013202
+],
+"region_code": "11650"
+},
+"exemplary-11680": {
+"stores": 311,
+"median": [
+37.507424,
+127.04269
+],
+"region_code": "11680"
+},
+"exemplary-11710": {
+"stores": 222,
+"median": [
+37.506461,
+127.115201
+],
+"region_code": "11710"
+},
+"exemplary-11740": {
+"stores": 51,
+"median": [
+37.540749,
+127.136824
+],
+"region_code": "11740"
+},
+"exemplary-26110": {
+"stores": 17,
+"median": [
+35.102557,
+129.03105
+],
+"region_code": "26110"
+},
+"exemplary-26140": {
+"stores": 9,
+"median": [
+35.108829,
+129.019521
+],
+"region_code": "26140"
+},
+"exemplary-26170": {
+"stores": 30,
+"median": [
+35.126374,
+129.045124
+],
+"region_code": "26170"
+},
+"exemplary-26200": {
+"stores": 3,
+"median": [
+35.071007,
+129.068729
+],
+"region_code": "26200"
+},
+"exemplary-26230": {
+"stores": 65,
+"median": [
+35.158888,
+129.056263
+],
+"region_code": "26230"
+},
+"exemplary-26260": {
+"stores": 16,
+"median": [
+35.203315,
+129.082732
+],
+"region_code": "26260"
+},
+"exemplary-26290": {
+"stores": 6,
+"median": [
+35.127756,
+129.103432
+],
+"region_code": "26290"
+},
+"exemplary-26350": {
+"stores": 25,
+"median": [
+35.162636,
+129.162165
+],
+"region_code": "26350"
+},
+"exemplary-26380": {
+"stores": 1,
+"median": [
+35.082301,
+128.969487
+],
+"region_code": "26380"
+},
+"exemplary-26410": {
+"stores": 61,
+"median": [
+35.246609,
+129.088522
+],
+"region_code": "26410"
+},
+"exemplary-26470": {
+"stores": 22,
+"median": [
+35.187061,
+129.078703
+],
+"region_code": "26470"
+},
+"exemplary-26500": {
+"stores": 14,
+"median": [
+35.150122,
+129.113011
+],
+"region_code": "26500"
+},
+"exemplary-26530": {
+"stores": 45,
+"median": [
+35.158748,
+128.98596
+],
+"region_code": "26530"
+},
+"exemplary-26710": {
+"stores": 16,
+"median": [
+35.245158,
+129.226882
+],
+"region_code": "26710"
+},
+"exemplary-27140": {
+"stores": 45,
+"median": [
+35.881051,
+128.639251
+],
+"region_code": "27140"
+},
+"exemplary-27710": {
+"stores": 75,
+"median": [
+35.770344,
+128.463005
+],
+"region_code": "27710"
+},
+"exemplary-27720": {
+"stores": 17,
+"median": [
+36.175399,
+128.584747
+],
+"region_code": "27720"
+},
+"exemplary-28110": {
+"stores": 2,
+"median": [
+37.493088,
+126.486773
+],
+"region_code": "28110"
+},
+"exemplary-28110-1": {
+"stores": 31,
+"median": [
+37.474031,
+126.627557
+],
+"region_code": "28110-1"
+},
+"exemplary-28177": {
+"stores": 65,
+"median": [
+37.458393,
+126.669852
+],
+"region_code": "28177"
+},
+"exemplary-28185": {
+"stores": 37,
+"median": [
+37.414064,
+126.654366
+],
+"region_code": "28185"
+},
+"exemplary-28200": {
+"stores": 41,
+"median": [
+37.45132,
+126.711268
+],
+"region_code": "28200"
+},
+"exemplary-28237": {
+"stores": 37,
+"median": [
+37.497449,
+126.721593
+],
+"region_code": "28237"
+},
+"exemplary-28245": {
+"stores": 20,
+"median": [
+37.535852,
+126.737142
+],
+"region_code": "28245"
+},
+"exemplary-28260": {
+"stores": 4,
+"median": [
+37.599598,
+126.680803
+],
+"region_code": "28260"
+},
+"exemplary-28260-1": {
+"stores": 22,
+"median": [
+37.541278,
+126.673863
+],
+"region_code": "28260-1"
+},
+"exemplary-28710": {
+"stores": 40,
+"median": [
+37.720908,
+126.472055
+],
+"region_code": "28710"
+},
+"exemplary-28720": {
+"stores": 8,
+"median": [
+37.542424,
+125.590571
+],
+"region_code": "28720"
+},
+"exemplary-30110": {
+"stores": 56,
+"median": [
+36.332906,
+127.444291
+],
+"region_code": "30110"
+},
+"exemplary-30140": {
+"stores": 47,
+"median": [
+36.321909,
+127.419952
+],
+"region_code": "30140"
+},
+"exemplary-30170": {
+"stores": 108,
+"median": [
+36.34789,
+127.380086
+],
+"region_code": "30170"
+},
+"exemplary-30200": {
+"stores": 53,
+"median": [
+36.360492,
+127.340134
+],
+"region_code": "30200"
+},
+"exemplary-30230": {
+"stores": 52,
+"median": [
+36.366319,
+127.431887
+],
+"region_code": "30230"
+},
+"exemplary-31110": {
+"stores": 6,
+"median": [
+35.572116,
+129.331481
+],
+"region_code": "31110"
+},
+"exemplary-31140": {
+"stores": 17,
+"median": [
+35.537312,
+129.331948
+],
+"region_code": "31140"
+},
+"exemplary-31170": {
+"stores": 6,
+"median": [
+35.498177,
+129.429518
+],
+"region_code": "31170"
+},
+"exemplary-31200": {
+"stores": 15,
+"median": [
+35.578322,
+129.357232
+],
+"region_code": "31200"
+},
+"exemplary-31710": {
+"stores": 21,
+"median": [
+35.52634,
+129.20011
+],
+"region_code": "31710"
+},
+"exemplary-41111": {
+"stores": 38,
+"median": [
+37.301058,
+127.001961
+],
+"region_code": "41111"
+},
+"exemplary-41113": {
+"stores": 31,
+"median": [
+37.25802,
+127.011755
+],
+"region_code": "41113"
+},
+"exemplary-41115": {
+"stores": 37,
+"median": [
+37.271141,
+127.025204
+],
+"region_code": "41115"
+},
+"exemplary-41117": {
+"stores": 42,
+"median": [
+37.252548,
+127.057176
+],
+"region_code": "41117"
+},
+"exemplary-41131": {
+"stores": 31,
+"median": [
+37.444854,
+127.139795
+],
+"region_code": "41131"
+},
+"exemplary-41133": {
+"stores": 50,
+"median": [
+37.433421,
+127.159292
+],
+"region_code": "41133"
+},
+"exemplary-41135": {
+"stores": 103,
+"median": [
+37.384281,
+127.115507
+],
+"region_code": "41135"
+},
+"exemplary-41150": {
+"stores": 77,
+"median": [
+37.740289,
+127.049428
+],
+"region_code": "41150"
+},
+"exemplary-41171": {
+"stores": 38,
+"median": [
+37.408503,
+126.915001
+],
+"region_code": "41171"
+},
+"exemplary-41173": {
+"stores": 50,
+"median": [
+37.397396,
+126.956247
+],
+"region_code": "41173"
+},
+"exemplary-41190-1": {
+"stores": 23,
+"median": [
+37.495049,
+126.774671
+],
+"region_code": "41190-1"
+},
+"exemplary-41190-2": {
+"stores": 9,
+"median": [
+37.481793,
+126.765441
+],
+"region_code": "41190-2"
+},
+"exemplary-41190-3": {
+"stores": 8,
+"median": [
+37.52025,
+126.806312
+],
+"region_code": "41190-3"
+},
+"exemplary-41210": {
+"stores": 44,
+"median": [
+37.474615,
+126.869489
+],
+"region_code": "41210"
+},
+"exemplary-41220": {
+"stores": 57,
+"median": [
+36.997348,
+127.064021
+],
+"region_code": "41220"
+},
+"exemplary-41250": {
+"stores": 9,
+"median": [
+37.905243,
+127.053807
+],
+"region_code": "41250"
+},
+"exemplary-41271": {
+"stores": 36,
+"median": [
+37.307092,
+126.849662
+],
+"region_code": "41271"
+},
+"exemplary-41273": {
+"stores": 46,
+"median": [
+37.314472,
+126.821161
+],
+"region_code": "41273"
+},
+"exemplary-41281": {
+"stores": 22,
+"median": [
+37.642073,
+126.84408
+],
+"region_code": "41281"
+},
+"exemplary-41285": {
+"stores": 41,
+"median": [
+37.667921,
+126.781285
+],
+"region_code": "41285"
+},
+"exemplary-41287": {
+"stores": 28,
+"median": [
+37.671842,
+126.750014
+],
+"region_code": "41287"
+},
+"exemplary-41290": {
+"stores": 2,
+"median": [
+37.433954,
+127.001508
+],
+"region_code": "41290"
+},
+"exemplary-41360": {
+"stores": 116,
+"median": [
+37.655939,
+127.213538
+],
+"region_code": "41360"
+},
+"exemplary-41370": {
+"stores": 22,
+"median": [
+37.156447,
+127.066444
+],
+"region_code": "41370"
+},
+"exemplary-41390": {
+"stores": 7,
+"median": [
+37.345192,
+126.736749
+],
+"region_code": "41390"
+},
+"exemplary-41410": {
+"stores": 38,
+"median": [
+37.35672,
+126.933947
+],
+"region_code": "41410"
+},
+"exemplary-41430": {
+"stores": 20,
+"median": [
+37.353681,
+126.97412
+],
+"region_code": "41430"
+},
+"exemplary-41450": {
+"stores": 23,
+"median": [
+37.545404,
+127.211276
+],
+"region_code": "41450"
+},
+"exemplary-41461": {
+"stores": 53,
+"median": [
+37.236288,
+127.206561
+],
+"region_code": "41461"
+},
+"exemplary-41463": {
+"stores": 38,
+"median": [
+37.271748,
+127.106884
+],
+"region_code": "41463"
+},
+"exemplary-41465": {
+"stores": 22,
+"median": [
+37.330249,
+127.078103
+],
+"region_code": "41465"
+},
+"exemplary-41480": {
+"stores": 32,
+"median": [
+37.777634,
+126.714939
+],
+"region_code": "41480"
+},
+"exemplary-41500": {
+"stores": 29,
+"median": [
+37.279627,
+127.44279
+],
+"region_code": "41500"
+},
+"exemplary-41550": {
+"stores": 20,
+"median": [
+37.016682,
+127.277146
+],
+"region_code": "41550"
+},
+"exemplary-41570": {
+"stores": 5,
+"median": [
+37.649831,
+126.589955
+],
+"region_code": "41570"
+},
+"exemplary-41590-1": {
+"stores": 34,
+"median": [
+37.197736,
+127.094829
+],
+"region_code": "41590-1"
+},
+"exemplary-41590-2": {
+"stores": 21,
+"median": [
+37.134595,
+126.879478
+],
+"region_code": "41590-2"
+},
+"exemplary-41590-3": {
+"stores": 20,
+"median": [
+37.207585,
+126.987163
+],
+"region_code": "41590-3"
+},
+"exemplary-41590-4": {
+"stores": 14,
+"median": [
+37.203581,
+126.946376
+],
+"region_code": "41590-4"
+},
+"exemplary-41610": {
+"stores": 35,
+"median": [
+37.394133,
+127.296189
+],
+"region_code": "41610"
+},
+"exemplary-41630": {
+"stores": 14,
+"median": [
+37.785374,
+127.046916
+],
+"region_code": "41630"
+},
+"exemplary-41650": {
+"stores": 50,
+"median": [
+37.896604,
+127.215851
+],
+"region_code": "41650"
+},
+"exemplary-41670": {
+"stores": 37,
+"median": [
+37.291811,
+127.635951
+],
+"region_code": "41670"
+},
+"exemplary-41800": {
+"stores": 24,
+"median": [
+38.025464,
+127.069315
+],
+"region_code": "41800"
+},
+"exemplary-41820": {
+"stores": 7,
+"median": [
+37.816031,
+127.503145
+],
+"region_code": "41820"
+},
+"exemplary-41830": {
+"stores": 34,
+"median": [
+37.511111,
+127.472945
+],
+"region_code": "41830"
+},
+"exemplary-51110": {
+"stores": 94,
+"median": [
+37.87148,
+127.738458
+],
+"region_code": "51110"
+},
+"exemplary-51130": {
+"stores": 173,
+"median": [
+37.338561,
+127.93924
+],
+"region_code": "51130"
+},
+"exemplary-51150": {
+"stores": 95,
+"median": [
+37.764862,
+128.895918
+],
+"region_code": "51150"
+},
+"exemplary-51170": {
+"stores": 18,
+"median": [
+37.521337,
+129.112501
+],
+"region_code": "51170"
+},
+"exemplary-51190": {
+"stores": 43,
+"median": [
+37.156134,
+128.988659
+],
+"region_code": "51190"
+},
+"exemplary-51210": {
+"stores": 93,
+"median": [
+38.19687,
+128.587535
+],
+"region_code": "51210"
+},
+"exemplary-51230": {
+"stores": 61,
+"median": [
+37.445997,
+129.166676
+],
+"region_code": "51230"
+},
+"exemplary-51720": {
+"stores": 52,
+"median": [
+37.693047,
+127.888254
+],
+"region_code": "51720"
+},
+"exemplary-51730": {
+"stores": 29,
+"median": [
+37.495434,
+128.054054
+],
+"region_code": "51730"
+},
+"exemplary-51750": {
+"stores": 46,
+"median": [
+37.182766,
+128.466377
+],
+"region_code": "51750"
+},
+"exemplary-51760": {
+"stores": 55,
+"median": [
+37.61479,
+128.453337
+],
+"region_code": "51760"
+},
+"exemplary-51770": {
+"stores": 36,
+"median": [
+37.378869,
+128.672266
+],
+"region_code": "51770"
+},
+"exemplary-51780": {
+"stores": 24,
+"median": [
+38.187506,
+127.301381
+],
+"region_code": "51780"
+},
+"exemplary-51790": {
+"stores": 31,
+"median": [
+38.103496,
+127.705395
+],
+"region_code": "51790"
+},
+"exemplary-51800": {
+"stores": 15,
+"median": [
+38.105126,
+127.98953
+],
+"region_code": "51800"
+},
+"exemplary-51810": {
+"stores": 29,
+"median": [
+38.069152,
+128.199016
+],
+"region_code": "51810"
+},
+"exemplary-51820": {
+"stores": 36,
+"median": [
+38.378611,
+128.47164
+],
+"region_code": "51820"
+},
+"exemplary-51830": {
+"stores": 29,
+"median": [
+38.07683,
+128.635418
+],
+"region_code": "51830"
+},
+"exemplary-43111": {
+"stores": 40,
+"median": [
+36.620455,
+127.510406
+],
+"region_code": "43111"
+},
+"exemplary-43112": {
+"stores": 14,
+"median": [
+36.610679,
+127.465162
+],
+"region_code": "43112"
+},
+"exemplary-43113": {
+"stores": 35,
+"median": [
+36.630022,
+127.430736
+],
+"region_code": "43113"
+},
+"exemplary-43114": {
+"stores": 37,
+"median": [
+36.671036,
+127.482481
+],
+"region_code": "43114"
+},
+"exemplary-43130": {
+"stores": 24,
+"median": [
+36.978285,
+127.940548
+],
+"region_code": "43130"
+},
+"exemplary-43150": {
+"stores": 40,
+"median": [
+37.140159,
+128.204867
+],
+"region_code": "43150"
+},
+"exemplary-43720": {
+"stores": 14,
+"median": [
+36.52994,
+127.820334
+],
+"region_code": "43720"
+},
+"exemplary-43730": {
+"stores": 41,
+"median": [
+36.307519,
+127.579104
+],
+"region_code": "43730"
+},
+"exemplary-43740": {
+"stores": 34,
+"median": [
+36.175781,
+127.78048
+],
+"region_code": "43740"
+},
+"exemplary-43745": {
+"stores": 31,
+"median": [
+36.780826,
+127.578378
+],
+"region_code": "43745"
+},
+"exemplary-43750": {
+"stores": 46,
+"median": [
+36.858892,
+127.442869
+],
+"region_code": "43750"
+},
+"exemplary-43760": {
+"stores": 33,
+"median": [
+36.805151,
+127.806434
+],
+"region_code": "43760"
+},
+"exemplary-43770": {
+"stores": 48,
+"median": [
+36.969437,
+127.618698
+],
+"region_code": "43770"
+},
+"exemplary-43800": {
+"stores": 33,
+"median": [
+36.983957,
+128.37011
+],
+"region_code": "43800"
+},
+"exemplary-44150": {
+"stores": 47,
+"median": [
+36.463898,
+127.136238
+],
+"region_code": "44150"
+},
+"exemplary-44180": {
+"stores": 40,
+"median": [
+36.347979,
+126.596659
+],
+"region_code": "44180"
+},
+"exemplary-44200": {
+"stores": 79,
+"median": [
+36.779858,
+127.002742
+],
+"region_code": "44200"
+},
+"exemplary-44210": {
+"stores": 41,
+"median": [
+36.779205,
+126.45338
+],
+"region_code": "44210"
+},
+"exemplary-44230": {
+"stores": 103,
+"median": [
+36.190351,
+127.100064
+],
+"region_code": "44230"
+},
+"exemplary-44250": {
+"stores": 11,
+"median": [
+36.28278,
+127.243572
+],
+"region_code": "44250"
+},
+"exemplary-44270": {
+"stores": 35,
+"median": [
+36.886556,
+126.639935
+],
+"region_code": "44270"
+},
+"exemplary-44710": {
+"stores": 17,
+"median": [
+36.10745,
+127.492596
+],
+"region_code": "44710"
+},
+"exemplary-44760": {
+"stores": 21,
+"median": [
+36.277848,
+126.911309
+],
+"region_code": "44760"
+},
+"exemplary-44770": {
+"stores": 15,
+"median": [
+36.023346,
+126.704155
+],
+"region_code": "44770"
+},
+"exemplary-44790": {
+"stores": 21,
+"median": [
+36.449755,
+126.801364
+],
+"region_code": "44790"
+},
+"exemplary-44800": {
+"stores": 23,
+"median": [
+36.598395,
+126.656663
+],
+"region_code": "44800"
+},
+"exemplary-44810": {
+"stores": 45,
+"median": [
+36.676578,
+126.70169
+],
+"region_code": "44810"
+},
+"exemplary-44825": {
+"stores": 28,
+"median": [
+36.74764,
+126.303095
+],
+"region_code": "44825"
+},
+"exemplary-45111": {
+"stores": 94,
+"median": [
+35.815309,
+127.118206
+],
+"region_code": "45111"
+},
+"exemplary-45113": {
+"stores": 69,
+"median": [
+35.855072,
+127.129564
+],
+"region_code": "45113"
+},
+"exemplary-45130": {
+"stores": 53,
+"median": [
+35.966702,
+126.713148
+],
+"region_code": "45130"
+},
+"exemplary-45140": {
+"stores": 43,
+"median": [
+35.959168,
+126.967168
+],
+"region_code": "45140"
+},
+"exemplary-45180": {
+"stores": 61,
+"median": [
+35.56819,
+126.862393
+],
+"region_code": "45180"
+},
+"exemplary-45190": {
+"stores": 39,
+"median": [
+35.406094,
+127.388246
+],
+"region_code": "45190"
+},
+"exemplary-45210": {
+"stores": 29,
+"median": [
+35.800034,
+126.903228
+],
+"region_code": "45210"
+},
+"exemplary-45710": {
+"stores": 42,
+"median": [
+35.914976,
+127.157415
+],
+"region_code": "45710"
+},
+"exemplary-45720": {
+"stores": 14,
+"median": [
+35.792189,
+127.417432
+],
+"region_code": "45720"
+},
+"exemplary-45730": {
+"stores": 25,
+"median": [
+35.90773,
+127.682317
+],
+"region_code": "45730"
+},
+"exemplary-45740": {
+"stores": 12,
+"median": [
+35.677238,
+127.531612
+],
+"region_code": "45740"
+},
+"exemplary-45750": {
+"stores": 13,
+"median": [
+35.616831,
+127.289436
+],
+"region_code": "45750"
+},
+"exemplary-45770": {
+"stores": 19,
+"median": [
+35.376285,
+127.140703
+],
+"region_code": "45770"
+},
+"exemplary-45790": {
+"stores": 70,
+"median": [
+35.436645,
+126.682897
+],
+"region_code": "45790"
+},
+"exemplary-45800": {
+"stores": 36,
+"median": [
+35.709104,
+126.667556
+],
+"region_code": "45800"
+},
+"exemplary-29110": {
+"stores": 23,
+"median": [
+35.149998,
+126.918705
+],
+"region_code": "29110"
+},
+"exemplary-29140": {
+"stores": 13,
+"median": [
+35.151088,
+126.853312
+],
+"region_code": "29140"
+},
+"exemplary-29155": {
+"stores": 4,
+"median": [
+35.125932,
+126.907998
+],
+"region_code": "29155"
+},
+"exemplary-29170": {
+"stores": 45,
+"median": [
+35.185173,
+126.897452
+],
+"region_code": "29170"
+},
+"exemplary-29200": {
+"stores": 21,
+"median": [
+35.185985,
+126.810926
+],
+"region_code": "29200"
+},
+"exemplary-46110": {
+"stores": 81,
+"median": [
+34.801617,
+126.422846
+],
+"region_code": "46110"
+},
+"exemplary-46130": {
+"stores": 138,
+"median": [
+34.747415,
+127.704156
+],
+"region_code": "46130"
+},
+"exemplary-46150": {
+"stores": 107,
+"median": [
+34.945535,
+127.515299
+],
+"region_code": "46150"
+},
+"exemplary-46170": {
+"stores": 56,
+"median": [
+35.02023,
+126.717126
+],
+"region_code": "46170"
+},
+"exemplary-46230": {
+"stores": 33,
+"median": [
+34.969406,
+127.60363
+],
+"region_code": "46230"
+},
+"exemplary-46710": {
+"stores": 67,
+"median": [
+35.309103,
+126.981971
+],
+"region_code": "46710"
+},
+"exemplary-46720": {
+"stores": 44,
+"median": [
+35.265934,
+127.29165
+],
+"region_code": "46720"
+},
+"exemplary-46730": {
+"stores": 47,
+"median": [
+35.215085,
+127.467988
+],
+"region_code": "46730"
+},
+"exemplary-46770": {
+"stores": 46,
+"median": [
+34.599031,
+127.278166
+],
+"region_code": "46770"
+},
+"exemplary-46780": {
+"stores": 26,
+"median": [
+34.769256,
+127.089607
+],
+"region_code": "46780"
+},
+"exemplary-46790": {
+"stores": 26,
+"median": [
+35.046315,
+126.96979
+],
+"region_code": "46790"
+},
+"exemplary-46800": {
+"stores": 30,
+"median": [
+34.6758,
+126.908099
+],
+"region_code": "46800"
+},
+"exemplary-46810": {
+"stores": 23,
+"median": [
+34.63844,
+126.772428
+],
+"region_code": "46810"
+},
+"exemplary-46820": {
+"stores": 40,
+"median": [
+34.571365,
+126.600836
+],
+"region_code": "46820"
+},
+"exemplary-46830": {
+"stores": 38,
+"median": [
+34.782671,
+126.644596
+],
+"region_code": "46830"
+},
+"exemplary-46840": {
+"stores": 93,
+"median": [
+34.9608,
+126.463766
+],
+"region_code": "46840"
+},
+"exemplary-46860": {
+"stores": 16,
+"median": [
+35.075371,
+126.523794
+],
+"region_code": "46860"
+},
+"exemplary-46870": {
+"stores": 18,
+"median": [
+35.277023,
+126.499893
+],
+"region_code": "46870"
+},
+"exemplary-46880": {
+"stores": 26,
+"median": [
+35.303891,
+126.784474
+],
+"region_code": "46880"
+},
+"exemplary-46890": {
+"stores": 38,
+"median": [
+34.318195,
+126.749171
+],
+"region_code": "46890"
+},
+"exemplary-46910": {
+"stores": 15,
+"median": [
+34.864097,
+126.176998
+],
+"region_code": "46910"
+},
+"exemplary-47111": {
+"stores": 42,
+"median": [
+36.012812,
+129.362289
+],
+"region_code": "47111"
+},
+"exemplary-47113": {
+"stores": 40,
+"median": [
+36.064755,
+129.376249
+],
+"region_code": "47113"
+},
+"exemplary-47130": {
+"stores": 99,
+"median": [
+35.845041,
+129.2267
+],
+"region_code": "47130"
+},
+"exemplary-47150": {
+"stores": 45,
+"median": [
+36.119871,
+128.117678
+],
+"region_code": "47150"
+},
+"exemplary-47170": {
+"stores": 99,
+"median": [
+36.564495,
+128.727589
+],
+"region_code": "47170"
+},
+"exemplary-47190": {
+"stores": 87,
+"median": [
+36.1228,
+128.344056
+],
+"region_code": "47190"
+},
+"exemplary-47210": {
+"stores": 9,
+"median": [
+36.819383,
+128.621226
+],
+"region_code": "47210"
+},
+"exemplary-47230": {
+"stores": 43,
+"median": [
+35.97349,
+128.936703
+],
+"region_code": "47230"
+},
+"exemplary-47250": {
+"stores": 72,
+"median": [
+36.417359,
+128.158301
+],
+"region_code": "47250"
+},
+"exemplary-47280": {
+"stores": 71,
+"median": [
+36.59865,
+128.182052
+],
+"region_code": "47280"
+},
+"exemplary-47290": {
+"stores": 87,
+"median": [
+35.824619,
+128.761434
+],
+"region_code": "47290"
+},
+"exemplary-47730": {
+"stores": 54,
+"median": [
+36.350258,
+128.694814
+],
+"region_code": "47730"
+},
+"exemplary-47750": {
+"stores": 2,
+"median": [
+36.408378,
+129.030028
+],
+"region_code": "47750"
+},
+"exemplary-47760": {
+"stores": 9,
+"median": [
+36.663057,
+129.113072
+],
+"region_code": "47760"
+},
+"exemplary-47820": {
+"stores": 50,
+"median": [
+35.651527,
+128.738267
+],
+"region_code": "47820"
+},
+"exemplary-47830": {
+"stores": 23,
+"median": [
+35.7288,
+128.270258
+],
+"region_code": "47830"
+},
+"exemplary-47840": {
+"stores": 29,
+"median": [
+35.917331,
+128.280654
+],
+"region_code": "47840"
+},
+"exemplary-47850": {
+"stores": 47,
+"median": [
+36.0007,
+128.418605
+],
+"region_code": "47850"
+},
+"exemplary-47900": {
+"stores": 53,
+"median": [
+36.655555,
+128.453731
+],
+"region_code": "47900"
+},
+"exemplary-47920": {
+"stores": 12,
+"median": [
+36.890709,
+128.757388
+],
+"region_code": "47920"
+},
+"exemplary-47930": {
+"stores": 26,
+"median": [
+36.967469,
+129.403784
+],
+"region_code": "47930"
+},
+"exemplary-48121": {
+"stores": 40,
+"median": [
+35.257501,
+128.624234
+],
+"region_code": "48121"
+},
+"exemplary-48123": {
+"stores": 40,
+"median": [
+35.220885,
+128.681187
+],
+"region_code": "48123"
+},
+"exemplary-48125": {
+"stores": 32,
+"median": [
+35.20217,
+128.573011
+],
+"region_code": "48125"
+},
+"exemplary-48127": {
+"stores": 22,
+"median": [
+35.2348,
+128.57915
+],
+"region_code": "48127"
+},
+"exemplary-48129": {
+"stores": 25,
+"median": [
+35.148556,
+128.706344
+],
+"region_code": "48129"
+},
+"exemplary-48170": {
+"stores": 25,
+"median": [
+35.183125,
+128.095751
+],
+"region_code": "48170"
+},
+"exemplary-48220": {
+"stores": 26,
+"median": [
+34.858958,
+128.423068
+],
+"region_code": "48220"
+},
+"exemplary-48240": {
+"stores": 27,
+"median": [
+34.979237,
+128.065868
+],
+"region_code": "48240"
+},
+"exemplary-48250": {
+"stores": 22,
+"median": [
+35.233813,
+128.899929
+],
+"region_code": "48250"
+},
+"exemplary-48270": {
+"stores": 25,
+"median": [
+35.497404,
+128.75159
+],
+"region_code": "48270"
+},
+"exemplary-48310": {
+"stores": 32,
+"median": [
+34.886547,
+128.633982
+],
+"region_code": "48310"
+},
+"exemplary-48330": {
+"stores": 6,
+"median": [
+35.3646,
+129.045278
+],
+"region_code": "48330"
+},
+"exemplary-48730": {
+"stores": 19,
+"median": [
+35.276392,
+128.417844
+],
+"region_code": "48730"
+},
+"exemplary-48740": {
+"stores": 75,
+"median": [
+35.457421,
+128.505149
+],
+"region_code": "48740"
+},
+"exemplary-48820": {
+"stores": 24,
+"median": [
+34.981818,
+128.32522
+],
+"region_code": "48820"
+},
+"exemplary-48840": {
+"stores": 46,
+"median": [
+34.811224,
+127.950012
+],
+"region_code": "48840"
+},
+"exemplary-48850": {
+"stores": 29,
+"median": [
+35.069943,
+127.769667
+],
+"region_code": "48850"
+},
+"exemplary-48860": {
+"stores": 19,
+"median": [
+35.342587,
+127.867675
+],
+"region_code": "48860"
+},
+"exemplary-48870": {
+"stores": 27,
+"median": [
+35.521263,
+127.726443
+],
+"region_code": "48870"
+},
+"exemplary-48880": {
+"stores": 40,
+"median": [
+35.689249,
+127.910994
+],
+"region_code": "48880"
+},
+"exemplary-48890": {
+"stores": 30,
+"median": [
+35.567982,
+128.138175
+],
+"region_code": "48890"
+},
+"exemplary-50110": {
+"stores": 207,
+"median": [
+33.491491,
+126.505911
+],
+"region_code": "50110"
+},
+"exemplary-50130": {
+"stores": 190,
+"median": [
+33.25514,
+126.559343
+],
+"region_code": "50130"
+},
+"parking-11110": {
+"stores": 32,
+"median": [
+37.569746,
+126.993032
+],
+"region_code": "11110"
+},
+"parking-11140": {
+"stores": 60,
+"median": [
+37.562083,
+126.996942
+],
+"region_code": "11140"
+},
+"parking-11170": {
+"stores": 26,
+"median": [
+37.534066,
+126.971281
+],
+"region_code": "11170"
+},
+"parking-11200": {
+"stores": 1,
+"median": [
+37.542192,
+127.017077
+],
+"region_code": "11200"
+},
+"parking-11215": {
+"stores": 18,
+"median": [
+37.546188,
+127.082721
+],
+"region_code": "11215"
+},
+"parking-11230": {
+"stores": 22,
+"median": [
+37.5787,
+127.045681
+],
+"region_code": "11230"
+},
+"parking-11260": {
+"stores": 25,
+"median": [
+37.5919,
+127.089122
+],
+"region_code": "11260"
+},
+"parking-11290": {
+"stores": 12,
+"median": [
+37.603068,
+127.021521
+],
+"region_code": "11290"
+},
+"parking-11305": {
+"stores": 36,
+"median": [
+37.628261,
+127.020433
+],
+"region_code": "11305"
+},
+"parking-11320": {
+"stores": 44,
+"median": [
+37.666532,
+127.040087
+],
+"region_code": "11320"
+},
+"parking-11350": {
+"stores": 26,
+"median": [
+37.651466,
+127.065189
+],
+"region_code": "11350"
+},
+"parking-11380": {
+"stores": 14,
+"median": [
+37.608169,
+126.921859
+],
+"region_code": "11380"
+},
+"parking-11410": {
+"stores": 32,
+"median": [
+37.577846,
+126.935289
+],
+"region_code": "11410"
+},
+"parking-11440": {
+"stores": 31,
+"median": [
+37.555536,
+126.920762
+],
+"region_code": "11440"
+},
+"parking-11470": {
+"stores": 60,
+"median": [
+37.529466,
+126.862605
+],
+"region_code": "11470"
+},
+"parking-11500": {
+"stores": 37,
+"median": [
+37.54432,
+126.844636
+],
+"region_code": "11500"
+},
+"parking-11530": {
+"stores": 65,
+"median": [
+37.494605,
+126.87472
+],
+"region_code": "11530"
+},
+"parking-11545": {
+"stores": 50,
+"median": [
+37.469418,
+126.898924
+],
+"region_code": "11545"
+},
+"parking-11560": {
+"stores": 41,
+"median": [
+37.516205,
+126.903016
+],
+"region_code": "11560"
+},
+"parking-11590": {
+"stores": 18,
+"median": [
+37.499267,
+126.940595
+],
+"region_code": "11590"
+},
+"parking-11620": {
+"stores": 52,
+"median": [
+37.479168,
+126.926573
+],
+"region_code": "11620"
+},
+"parking-11650": {
+"stores": 39,
+"median": [
+37.489003,
+127.010446
+],
+"region_code": "11650"
+},
+"parking-11680": {
+"stores": 68,
+"median": [
+37.501632,
+127.051447
+],
+"region_code": "11680"
+},
+"parking-11710": {
+"stores": 25,
+"median": [
+37.505959,
+127.117345
+],
+"region_code": "11710"
+},
+"parking-11740": {
+"stores": 23,
+"median": [
+37.544789,
+127.133713
+],
+"region_code": "11740"
+},
+"parking-26110": {
+"stores": 26,
+"median": [
+35.103261,
+129.03301
+],
+"region_code": "26110"
+},
+"parking-26140": {
+"stores": 43,
+"median": [
+35.092962,
+129.020515
+],
+"region_code": "26140"
+},
+"parking-26170": {
+"stores": 59,
+"median": [
+35.130596,
+129.047053
+],
+"region_code": "26170"
+},
+"parking-26200": {
+"stores": 31,
+"median": [
+35.089099,
+129.056842
+],
+"region_code": "26200"
+},
+"parking-26230": {
+"stores": 9,
+"median": [
+35.150727,
+129.048417
+],
+"region_code": "26230"
+},
+"parking-26260": {
+"stores": 12,
+"median": [
+35.211957,
+129.079087
+],
+"region_code": "26260"
+},
+"parking-26290": {
+"stores": 7,
+"median": [
+35.124951,
+129.118408
+],
+"region_code": "26290"
+},
+"parking-26320": {
+"stores": 29,
+"median": [
+35.210484,
+129.009813
+],
+"region_code": "26320"
+},
+"parking-26350": {
+"stores": 166,
+"median": [
+35.178643,
+129.157451
+],
+"region_code": "26350"
+},
+"parking-26380": {
+"stores": 32,
+"median": [
+35.092248,
+128.971127
+],
+"region_code": "26380"
+},
+"parking-26410": {
+"stores": 28,
+"median": [
+35.220675,
+129.095013
+],
+"region_code": "26410"
+},
+"parking-26440": {
+"stores": 97,
+"median": [
+35.175661,
+128.951962
+],
+"region_code": "26440"
+},
+"parking-26470": {
+"stores": 14,
+"median": [
+35.184535,
+129.090826
+],
+"region_code": "26470"
+},
+"parking-26500": {
+"stores": 7,
+"median": [
+35.154806,
+129.116095
+],
+"region_code": "26500"
+},
+"parking-26530": {
+"stores": 32,
+"median": [
+35.153285,
+128.987152
+],
+"region_code": "26530"
+},
+"parking-26710": {
+"stores": 61,
+"median": [
+35.261924,
+129.219547
+],
+"region_code": "26710"
+},
+"parking-27110": {
+"stores": 151,
+"median": [
+35.869301,
+128.593626
+],
+"region_code": "27110"
+},
+"parking-27140": {
+"stores": 59,
+"median": [
+35.878898,
+128.636291
+],
+"region_code": "27140"
+},
+"parking-27170": {
+"stores": 85,
+"median": [
+35.877272,
+128.558945
+],
+"region_code": "27170"
+},
+"parking-27200": {
+"stores": 40,
+"median": [
+35.843013,
+128.588271
+],
+"region_code": "27200"
+},
+"parking-27230": {
+"stores": 295,
+"median": [
+35.893302,
+128.589005
+],
+"region_code": "27230"
+},
+"parking-27260": {
+"stores": 45,
+"median": [
+35.841931,
+128.636605
+],
+"region_code": "27260"
+},
+"parking-27290": {
+"stores": 121,
+"median": [
+35.835851,
+128.541916
+],
+"region_code": "27290"
+},
+"parking-27710": {
+"stores": 233,
+"median": [
+35.732685,
+128.455089
+],
+"region_code": "27710"
+},
+"parking-27720": {
+"stores": 61,
+"median": [
+36.195015,
+128.585439
+],
+"region_code": "27720"
+},
+"parking-28110": {
+"stores": 183,
+"median": [
+37.470424,
+126.624515
+],
+"region_code": "28110"
+},
+"parking-28110-1": {
+"stores": 65,
+"median": [
+37.476841,
+126.630539
+],
+"region_code": "28110-1"
+},
+"parking-28177": {
+"stores": 164,
+"median": [
+37.454362,
+126.663776
+],
+"region_code": "28177"
+},
+"parking-28185": {
+"stores": 77,
+"median": [
+37.418305,
+126.662715
+],
+"region_code": "28185"
+},
+"parking-28200": {
+"stores": 250,
+"median": [
+37.452314,
+126.724714
+],
+"region_code": "28200"
+},
+"parking-28237": {
+"stores": 87,
+"median": [
+37.496083,
+126.721146
+],
+"region_code": "28237"
+},
+"parking-28245": {
+"stores": 73,
+"median": [
+37.540233,
+126.730704
+],
+"region_code": "28245"
+},
+"parking-28260": {
+"stores": 2,
+"median": [
+37.510257,
+126.659633
+],
+"region_code": "28260"
+},
+"parking-28260-1": {
+"stores": 17,
+"median": [
+37.51193,
+126.675012
+],
+"region_code": "28260-1"
+},
+"parking-28710": {
+"stores": 61,
+"median": [
+37.743183,
+126.481709
+],
+"region_code": "28710"
+},
+"parking-28720": {
+"stores": 48,
+"median": [
+37.272525,
+126.244941
+],
+"region_code": "28720"
+},
+"parking-30110": {
+"stores": 96,
+"median": [
+36.335112,
+127.442177
+],
+"region_code": "30110"
+},
+"parking-30140": {
+"stores": 185,
+"median": [
+36.315362,
+127.411455
+],
+"region_code": "30140"
+},
+"parking-30170": {
+"stores": 116,
+"median": [
+36.328616,
+127.372934
+],
+"region_code": "30170"
+},
+"parking-30200": {
+"stores": 145,
+"median": [
+36.361327,
+127.338006
+],
+"region_code": "30200"
+},
+"parking-30230": {
+"stores": 27,
+"median": [
+36.363665,
+127.43772
+],
+"region_code": "30230"
+},
+"parking-31110": {
+"stores": 31,
+"median": [
+35.556259,
+129.322538
+],
+"region_code": "31110"
+},
+"parking-31140": {
+"stores": 58,
+"median": [
+35.536571,
+129.309352
+],
+"region_code": "31140"
+},
+"parking-31170": {
+"stores": 114,
+"median": [
+35.500633,
+129.425554
+],
+"region_code": "31170"
+},
+"parking-31200": {
+"stores": 115,
+"median": [
+35.625378,
+129.364116
+],
+"region_code": "31200"
+},
+"parking-31710": {
+"stores": 86,
+"median": [
+35.50842,
+129.244309
+],
+"region_code": "31710"
+},
+"parking-36110": {
+"stores": 102,
+"median": [
+36.584437,
+127.290442
+],
+"region_code": "36110"
+},
+"parking-41111": {
+"stores": 14,
+"median": [
+37.297577,
+126.999113
+],
+"region_code": "41111"
+},
+"parking-41113": {
+"stores": 13,
+"median": [
+37.250188,
+127.018825
+],
+"region_code": "41113"
+},
+"parking-41115": {
+"stores": 17,
+"median": [
+37.278922,
+127.020079
+],
+"region_code": "41115"
+},
+"parking-41117": {
+"stores": 15,
+"median": [
+37.277697,
+127.050213
+],
+"region_code": "41117"
+},
+"parking-41131": {
+"stores": 54,
+"median": [
+37.449678,
+127.141458
+],
+"region_code": "41131"
+},
+"parking-41133": {
+"stores": 89,
+"median": [
+37.438968,
+127.157614
+],
+"region_code": "41133"
+},
+"parking-41135": {
+"stores": 21,
+"median": [
+37.384261,
+127.11221
+],
+"region_code": "41135"
+},
+"parking-41150": {
+"stores": 72,
+"median": [
+37.742538,
+127.051605
+],
+"region_code": "41150"
+},
+"parking-41171": {
+"stores": 80,
+"median": [
+37.400569,
+126.91351
+],
+"region_code": "41171"
+},
+"parking-41173": {
+"stores": 45,
+"median": [
+37.393649,
+126.958038
+],
+"region_code": "41173"
+},
+"parking-41190-1": {
+"stores": 62,
+"median": [
+37.499726,
+126.772179
+],
+"region_code": "41190-1"
+},
+"parking-41190-2": {
+"stores": 24,
+"median": [
+37.480227,
+126.789097
+],
+"region_code": "41190-2"
+},
+"parking-41190-3": {
+"stores": 23,
+"median": [
+37.526699,
+126.796142
+],
+"region_code": "41190-3"
+},
+"parking-41210": {
+"stores": 28,
+"median": [
+37.47585,
+126.868486
+],
+"region_code": "41210"
+},
+"parking-41220": {
+"stores": 161,
+"median": [
+37.003036,
+127.061383
+],
+"region_code": "41220"
+},
+"parking-41250": {
+"stores": 64,
+"median": [
+37.904932,
+127.056041
+],
+"region_code": "41250"
+},
+"parking-41271": {
+"stores": 199,
+"median": [
+37.303028,
+126.861282
+],
+"region_code": "41271"
+},
+"parking-41273": {
+"stores": 674,
+"median": [
+37.317799,
+126.788394
+],
+"region_code": "41273"
+},
+"parking-41281": {
+"stores": 35,
+"median": [
+37.62324,
+126.834984
+],
+"region_code": "41281"
+},
+"parking-41285": {
+"stores": 35,
+"median": [
+37.660701,
+126.779898
+],
+"region_code": "41285"
+},
+"parking-41287": {
+"stores": 18,
+"median": [
+37.685086,
+126.766145
+],
+"region_code": "41287"
+},
+"parking-41290": {
+"stores": 98,
+"median": [
+37.430351,
+126.998534
+],
+"region_code": "41290"
+},
+"parking-41310": {
+"stores": 15,
+"median": [
+37.599615,
+127.144072
+],
+"region_code": "41310"
+},
+"parking-41360": {
+"stores": 168,
+"median": [
+37.652056,
+127.197018
+],
+"region_code": "41360"
+},
+"parking-41370": {
+"stores": 44,
+"median": [
+37.156071,
+127.064263
+],
+"region_code": "41370"
+},
+"parking-41390": {
+"stores": 199,
+"median": [
+37.376589,
+126.784619
+],
+"region_code": "41390"
+},
+"parking-41410": {
+"stores": 80,
+"median": [
+37.355622,
+126.941903
+],
+"region_code": "41410"
+},
+"parking-41430": {
+"stores": 55,
+"median": [
+37.358747,
+126.975704
+],
+"region_code": "41430"
+},
+"parking-41450": {
+"stores": 35,
+"median": [
+37.537754,
+127.203219
+],
+"region_code": "41450"
+},
+"parking-41461": {
+"stores": 93,
+"median": [
+37.235785,
+127.208376
+],
+"region_code": "41461"
+},
+"parking-41463": {
+"stores": 82,
+"median": [
+37.274284,
+127.109069
+],
+"region_code": "41463"
+},
+"parking-41465": {
+"stores": 39,
+"median": [
+37.325666,
+127.094686
+],
+"region_code": "41465"
+},
+"parking-41480": {
+"stores": 155,
+"median": [
+37.765249,
+126.779615
+],
+"region_code": "41480"
+},
+"parking-41500": {
+"stores": 115,
+"median": [
+37.279439,
+127.443193
+],
+"region_code": "41500"
+},
+"parking-41550": {
+"stores": 52,
+"median": [
+37.007,
+127.265486
+],
+"region_code": "41550"
+},
+"parking-41570": {
+"stores": 50,
+"median": [
+37.625468,
+126.70723
+],
+"region_code": "41570"
+},
+"parking-41590-1": {
+"stores": 52,
+"median": [
+37.20089,
+127.088041
+],
+"region_code": "41590-1"
+},
+"parking-41590-2": {
+"stores": 44,
+"median": [
+37.160654,
+126.828225
+],
+"region_code": "41590-2"
+},
+"parking-41590-3": {
+"stores": 18,
+"median": [
+37.20686,
+127.027971
+],
+"region_code": "41590-3"
+},
+"parking-41590-4": {
+"stores": 13,
+"median": [
+37.225271,
+126.946747
+],
+"region_code": "41590-4"
+},
+"parking-41610": {
+"stores": 55,
+"median": [
+37.407169,
+127.256286
+],
+"region_code": "41610"
+},
+"parking-41630": {
+"stores": 86,
+"median": [
+37.820999,
+127.056616
+],
+"region_code": "41630"
+},
+"parking-41650": {
+"stores": 82,
+"median": [
+37.895039,
+127.200689
+],
+"region_code": "41650"
+},
+"parking-41670": {
+"stores": 40,
+"median": [
+37.295322,
+127.636167
+],
+"region_code": "41670"
+},
+"parking-41800": {
+"stores": 10,
+"median": [
+38.02728,
+127.067952
+],
+"region_code": "41800"
+},
+"parking-41820": {
+"stores": 49,
+"median": [
+37.826688,
+127.50502
+],
+"region_code": "41820"
+},
+"parking-41830": {
+"stores": 51,
+"median": [
+37.518147,
+127.485114
+],
+"region_code": "41830"
+},
+"parking-51110": {
+"stores": 89,
+"median": [
+37.875689,
+127.728242
+],
+"region_code": "51110"
+},
+"parking-51130": {
+"stores": 118,
+"median": [
+37.347432,
+127.947656
+],
+"region_code": "51130"
+},
+"parking-51150": {
+"stores": 170,
+"median": [
+37.756527,
+128.893743
+],
+"region_code": "51150"
+},
+"parking-51170": {
+"stores": 24,
+"median": [
+37.521102,
+129.112036
+],
+"region_code": "51170"
+},
+"parking-51190": {
+"stores": 69,
+"median": [
+37.167137,
+128.99047
+],
+"region_code": "51190"
+},
+"parking-51210": {
+"stores": 24,
+"median": [
+38.201543,
+128.585578
+],
+"region_code": "51210"
+},
+"parking-51230": {
+"stores": 13,
+"median": [
+37.443888,
+129.165265
+],
+"region_code": "51230"
+},
+"parking-51720": {
+"stores": 65,
+"median": [
+37.691812,
+127.884997
+],
+"region_code": "51720"
+},
+"parking-51730": {
+"stores": 63,
+"median": [
+37.490829,
+127.988682
+],
+"region_code": "51730"
+},
+"parking-51750": {
+"stores": 153,
+"median": [
+37.184523,
+128.46808
+],
+"region_code": "51750"
+},
+"parking-51760": {
+"stores": 179,
+"median": [
+37.501192,
+128.454052
+],
+"region_code": "51760"
+},
+"parking-51770": {
+"stores": 57,
+"median": [
+37.253164,
+128.775002
+],
+"region_code": "51770"
+},
+"parking-51780": {
+"stores": 42,
+"median": [
+38.208075,
+127.262587
+],
+"region_code": "51780"
+},
+"parking-51790": {
+"stores": 38,
+"median": [
+38.103743,
+127.705436
+],
+"region_code": "51790"
+},
+"parking-51800": {
+"stores": 53,
+"median": [
+38.105288,
+127.989359
+],
+"region_code": "51800"
+},
+"parking-51810": {
+"stores": 32,
+"median": [
+38.069789,
+128.1773
+],
+"region_code": "51810"
+},
+"parking-51820": {
+"stores": 124,
+"median": [
+38.380477,
+128.464983
+],
+"region_code": "51820"
+},
+"parking-51830": {
+"stores": 103,
+"median": [
+38.073965,
+128.630665
+],
+"region_code": "51830"
+},
+"parking-43111": {
+"stores": 89,
+"median": [
+36.634894,
+127.495964
+],
+"region_code": "43111"
+},
+"parking-43112": {
+"stores": 73,
+"median": [
+36.630934,
+127.473279
+],
+"region_code": "43112"
+},
+"parking-43113": {
+"stores": 154,
+"median": [
+36.641014,
+127.437355
+],
+"region_code": "43113"
+},
+"parking-43114": {
+"stores": 122,
+"median": [
+36.662066,
+127.483863
+],
+"region_code": "43114"
+},
+"parking-43130": {
+"stores": 7,
+"median": [
+36.981817,
+127.930916
+],
+"region_code": "43130"
+},
+"parking-43150": {
+"stores": 22,
+"median": [
+37.137817,
+128.211531
+],
+"region_code": "43150"
+},
+"parking-43720": {
+"stores": 22,
+"median": [
+36.485975,
+127.720193
+],
+"region_code": "43720"
+},
+"parking-43730": {
+"stores": 21,
+"median": [
+36.301699,
+127.568999
+],
+"region_code": "43730"
+},
+"parking-43740": {
+"stores": 86,
+"median": [
+36.173044,
+127.779018
+],
+"region_code": "43740"
+},
+"parking-43745": {
+"stores": 35,
+"median": [
+36.783281,
+127.582234
+],
+"region_code": "43745"
+},
+"parking-43750": {
+"stores": 16,
+"median": [
+36.854893,
+127.435764
+],
+"region_code": "43750"
+},
+"parking-43770": {
+"stores": 29,
+"median": [
+36.967073,
+127.589063
+],
+"region_code": "43770"
+},
+"parking-43800": {
+"stores": 29,
+"median": [
+37.028641,
+128.307601
+],
+"region_code": "43800"
+},
+"parking-44131": {
+"stores": 59,
+"median": [
+36.801225,
+127.153829
+],
+"region_code": "44131"
+},
+"parking-44133": {
+"stores": 50,
+"median": [
+36.817765,
+127.135486
+],
+"region_code": "44133"
+},
+"parking-44150": {
+"stores": 184,
+"median": [
+36.45707,
+127.123958
+],
+"region_code": "44150"
+},
+"parking-44180": {
+"stores": 53,
+"median": [
+36.344106,
+126.590069
+],
+"region_code": "44180"
+},
+"parking-44200": {
+"stores": 71,
+"median": [
+36.780595,
+127.011727
+],
+"region_code": "44200"
+},
+"parking-44210": {
+"stores": 223,
+"median": [
+36.779365,
+126.45122
+],
+"region_code": "44210"
+},
+"parking-44230": {
+"stores": 129,
+"median": [
+36.196509,
+127.09166
+],
+"region_code": "44230"
+},
+"parking-44250": {
+"stores": 22,
+"median": [
+36.272483,
+127.255242
+],
+"region_code": "44250"
+},
+"parking-44270": {
+"stores": 10,
+"median": [
+36.894229,
+126.631606
+],
+"region_code": "44270"
+},
+"parking-44710": {
+"stores": 36,
+"median": [
+36.103705,
+127.49088
+],
+"region_code": "44710"
+},
+"parking-44760": {
+"stores": 72,
+"median": [
+36.277823,
+126.908406
+],
+"region_code": "44760"
+},
+"parking-44770": {
+"stores": 28,
+"median": [
+36.076291,
+126.690413
+],
+"region_code": "44770"
+},
+"parking-44790": {
+"stores": 25,
+"median": [
+36.448418,
+126.80467
+],
+"region_code": "44790"
+},
+"parking-44800": {
+"stores": 78,
+"median": [
+36.59913,
+126.661546
+],
+"region_code": "44800"
+},
+"parking-44825": {
+"stores": 37,
+"median": [
+36.750035,
+126.298785
+],
+"region_code": "44825"
+},
+"parking-45111": {
+"stores": 63,
+"median": [
+35.817223,
+127.11445
+],
+"region_code": "45111"
+},
+"parking-45113": {
+"stores": 54,
+"median": [
+35.845429,
+127.125259
+],
+"region_code": "45113"
+},
+"parking-45130": {
+"stores": 177,
+"median": [
+35.975857,
+126.714091
+],
+"region_code": "45130"
+},
+"parking-45140": {
+"stores": 68,
+"median": [
+35.946961,
+126.956685
+],
+"region_code": "45140"
+},
+"parking-45180": {
+"stores": 26,
+"median": [
+35.56768,
+126.853389
+],
+"region_code": "45180"
+},
+"parking-45190": {
+"stores": 54,
+"median": [
+35.408147,
+127.383242
+],
+"region_code": "45190"
+},
+"parking-45210": {
+"stores": 36,
+"median": [
+35.800374,
+126.890287
+],
+"region_code": "45210"
+},
+"parking-45710": {
+"stores": 37,
+"median": [
+35.910028,
+127.127475
+],
+"region_code": "45710"
+},
+"parking-45720": {
+"stores": 10,
+"median": [
+35.792023,
+127.425642
+],
+"region_code": "45720"
+},
+"parking-45730": {
+"stores": 42,
+"median": [
+36.005501,
+127.662321
+],
+"region_code": "45730"
+},
+"parking-45740": {
+"stores": 31,
+"median": [
+35.728586,
+127.580815
+],
+"region_code": "45740"
+},
+"parking-45750": {
+"stores": 48,
+"median": [
+35.614822,
+127.279506
+],
+"region_code": "45750"
+},
+"parking-45770": {
+"stores": 36,
+"median": [
+35.374461,
+127.141816
+],
+"region_code": "45770"
+},
+"parking-45790": {
+"stores": 37,
+"median": [
+35.435476,
+126.699077
+],
+"region_code": "45790"
+},
+"parking-45800": {
+"stores": 37,
+"median": [
+35.72431,
+126.73125
+],
+"region_code": "45800"
+},
+"parking-29110": {
+"stores": 254,
+"median": [
+35.150175,
+126.919399
+],
+"region_code": "29110"
+},
+"parking-29140": {
+"stores": 70,
+"median": [
+35.152403,
+126.877062
+],
+"region_code": "29140"
+},
+"parking-29155": {
+"stores": 27,
+"median": [
+35.137032,
+126.904291
+],
+"region_code": "29155"
+},
+"parking-29170": {
+"stores": 85,
+"median": [
+35.179152,
+126.904975
+],
+"region_code": "29170"
+},
+"parking-29200": {
+"stores": 63,
+"median": [
+35.181548,
+126.797731
+],
+"region_code": "29200"
+},
+"parking-46110": {
+"stores": 60,
+"median": [
+34.799036,
+126.393962
+],
+"region_code": "46110"
+},
+"parking-46130": {
+"stores": 37,
+"median": [
+34.744773,
+127.717499
+],
+"region_code": "46130"
+},
+"parking-46150": {
+"stores": 26,
+"median": [
+34.952163,
+127.518246
+],
+"region_code": "46150"
+},
+"parking-46170": {
+"stores": 84,
+"median": [
+35.02403,
+126.715598
+],
+"region_code": "46170"
+},
+"parking-46230": {
+"stores": 560,
+"median": [
+34.963668,
+127.690702
+],
+"region_code": "46230"
+},
+"parking-46710": {
+"stores": 52,
+"median": [
+35.318066,
+126.983907
+],
+"region_code": "46710"
+},
+"parking-46720": {
+"stores": 149,
+"median": [
+35.276693,
+127.285075
+],
+"region_code": "46720"
+},
+"parking-46730": {
+"stores": 33,
+"median": [
+35.209786,
+127.465049
+],
+"region_code": "46730"
+},
+"parking-46770": {
+"stores": 33,
+"median": [
+34.607877,
+127.283871
+],
+"region_code": "46770"
+},
+"parking-46780": {
+"stores": 72,
+"median": [
+34.770357,
+127.113165
+],
+"region_code": "46780"
+},
+"parking-46790": {
+"stores": 10,
+"median": [
+35.060169,
+126.986485
+],
+"region_code": "46790"
+},
+"parking-46800": {
+"stores": 13,
+"median": [
+34.679965,
+126.905658
+],
+"region_code": "46800"
+},
+"parking-46810": {
+"stores": 8,
+"median": [
+34.640304,
+126.771332
+],
+"region_code": "46810"
+},
+"parking-46820": {
+"stores": 47,
+"median": [
+34.571985,
+126.598994
+],
+"region_code": "46820"
+},
+"parking-46830": {
+"stores": 49,
+"median": [
+34.800044,
+126.693292
+],
+"region_code": "46830"
+},
+"parking-46840": {
+"stores": 3,
+"median": [
+34.987772,
+126.477173
+],
+"region_code": "46840"
+},
+"parking-46860": {
+"stores": 12,
+"median": [
+35.061464,
+126.521375
+],
+"region_code": "46860"
+},
+"parking-46870": {
+"stores": 76,
+"median": [
+35.281501,
+126.496844
+],
+"region_code": "46870"
+},
+"parking-46880": {
+"stores": 70,
+"median": [
+35.300818,
+126.781993
+],
+"region_code": "46880"
+},
+"parking-46890": {
+"stores": 36,
+"median": [
+34.314617,
+126.754985
+],
+"region_code": "46890"
+},
+"parking-46900": {
+"stores": 74,
+"median": [
+34.481918,
+126.263559
+],
+"region_code": "46900"
+},
+"parking-46910": {
+"stores": 171,
+"median": [
+34.848081,
+126.139967
+],
+"region_code": "46910"
+},
+"parking-47111": {
+"stores": 233,
+"median": [
+36.014736,
+129.365993
+],
+"region_code": "47111"
+},
+"parking-47113": {
+"stores": 220,
+"median": [
+36.039241,
+129.365941
+],
+"region_code": "47113"
+},
+"parking-47130": {
+"stores": 178,
+"median": [
+35.843733,
+129.211426
+],
+"region_code": "47130"
+},
+"parking-47150": {
+"stores": 34,
+"median": [
+36.122487,
+128.121152
+],
+"region_code": "47150"
+},
+"parking-47170": {
+"stores": 132,
+"median": [
+36.565604,
+128.724605
+],
+"region_code": "47170"
+},
+"parking-47190": {
+"stores": 245,
+"median": [
+36.12328,
+128.348982
+],
+"region_code": "47190"
+},
+"parking-47210": {
+"stores": 94,
+"median": [
+36.823228,
+128.62155
+],
+"region_code": "47210"
+},
+"parking-47230": {
+"stores": 119,
+"median": [
+35.970378,
+128.935175
+],
+"region_code": "47230"
+},
+"parking-47250": {
+"stores": 26,
+"median": [
+36.414184,
+128.160146
+],
+"region_code": "47250"
+},
+"parking-47280": {
+"stores": 59,
+"median": [
+36.595359,
+128.19786
+],
+"region_code": "47280"
+},
+"parking-47290": {
+"stores": 208,
+"median": [
+35.829524,
+128.757207
+],
+"region_code": "47290"
+},
+"parking-47730": {
+"stores": 62,
+"median": [
+36.351187,
+128.696037
+],
+"region_code": "47730"
+},
+"parking-47750": {
+"stores": 28,
+"median": [
+36.434773,
+129.04612
+],
+"region_code": "47750"
+},
+"parking-47760": {
+"stores": 25,
+"median": [
+36.661414,
+129.114104
+],
+"region_code": "47760"
+},
+"parking-47770": {
+"stores": 6,
+"median": [
+36.411773,
+129.368956
+],
+"region_code": "47770"
+},
+"parking-47820": {
+"stores": 52,
+"median": [
+35.648106,
+128.73725
+],
+"region_code": "47820"
+},
+"parking-47830": {
+"stores": 39,
+"median": [
+35.729922,
+128.269182
+],
+"region_code": "47830"
+},
+"parking-47840": {
+"stores": 20,
+"median": [
+35.918568,
+128.283758
+],
+"region_code": "47840"
+},
+"parking-47850": {
+"stores": 138,
+"median": [
+35.992399,
+128.403179
+],
+"region_code": "47850"
+},
+"parking-47900": {
+"stores": 20,
+"median": [
+36.65604,
+128.455556
+],
+"region_code": "47900"
+},
+"parking-47920": {
+"stores": 52,
+"median": [
+36.890532,
+128.742491
+],
+"region_code": "47920"
+},
+"parking-47930": {
+"stores": 62,
+"median": [
+36.961107,
+129.414342
+],
+"region_code": "47930"
+},
+"parking-47940": {
+"stores": 4,
+"median": [
+37.48405,
+130.908699
+],
+"region_code": "47940"
+},
+"parking-48121": {
+"stores": 18,
+"median": [
+35.247644,
+128.643013
+],
+"region_code": "48121"
+},
+"parking-48123": {
+"stores": 33,
+"median": [
+35.227523,
+128.680802
+],
+"region_code": "48123"
+},
+"parking-48125": {
+"stores": 22,
+"median": [
+35.205948,
+128.576212
+],
+"region_code": "48125"
+},
+"parking-48127": {
+"stores": 10,
+"median": [
+35.233468,
+128.577148
+],
+"region_code": "48127"
+},
+"parking-48129": {
+"stores": 7,
+"median": [
+35.150675,
+128.666485
+],
+"region_code": "48129"
+},
+"parking-48170": {
+"stores": 62,
+"median": [
+35.184397,
+128.087101
+],
+"region_code": "48170"
+},
+"parking-48220": {
+"stores": 49,
+"median": [
+34.844646,
+128.423792
+],
+"region_code": "48220"
+},
+"parking-48240": {
+"stores": 9,
+"median": [
+34.931914,
+128.084786
+],
+"region_code": "48240"
+},
+"parking-48250": {
+"stores": 102,
+"median": [
+35.236347,
+128.854973
+],
+"region_code": "48250"
+},
+"parking-48270": {
+"stores": 28,
+"median": [
+35.492039,
+128.752416
+],
+"region_code": "48270"
+},
+"parking-48310": {
+"stores": 39,
+"median": [
+34.890696,
+128.626885
+],
+"region_code": "48310"
+},
+"parking-48330": {
+"stores": 103,
+"median": [
+35.347364,
+129.03804
+],
+"region_code": "48330"
+},
+"parking-48720": {
+"stores": 96,
+"median": [
+35.353192,
+128.262542
+],
+"region_code": "48720"
+},
+"parking-48730": {
+"stores": 31,
+"median": [
+35.279816,
+128.408155
+],
+"region_code": "48730"
+},
+"parking-48740": {
+"stores": 113,
+"median": [
+35.518106,
+128.4988
+],
+"region_code": "48740"
+},
+"parking-48820": {
+"stores": 15,
+"median": [
+34.974649,
+128.324187
+],
+"region_code": "48820"
+},
+"parking-48840": {
+"stores": 62,
+"median": [
+34.832651,
+127.894901
+],
+"region_code": "48840"
+},
+"parking-48850": {
+"stores": 60,
+"median": [
+35.071474,
+127.745302
+],
+"region_code": "48850"
+},
+"parking-48860": {
+"stores": 233,
+"median": [
+35.411609,
+127.876164
+],
+"region_code": "48860"
+},
+"parking-48870": {
+"stores": 56,
+"median": [
+35.520022,
+127.723225
+],
+"region_code": "48870"
+},
+"parking-48880": {
+"stores": 74,
+"median": [
+35.688105,
+127.913189
+],
+"region_code": "48880"
+},
+"parking-48890": {
+"stores": 186,
+"median": [
+35.564719,
+128.158991
+],
+"region_code": "48890"
+},
+"parking-50110": {
+"stores": 1543,
+"median": [
+33.497632,
+126.5265
+],
+"region_code": "50110"
+},
+"parking-50130": {
+"stores": 114,
+"median": [
+33.254282,
+126.561733
+],
+"region_code": "50130"
+},
+"tongkeun-41131": {
+"stores": 754,
+"median": [
+37.453963,
+127.133444
+],
+"region_code": "41131"
+},
+"tongkeun-41133": {
+"stores": 375,
+"median": [
+37.430901,
+127.141992
+],
+"region_code": "41133"
+},
+"tongkeun-41135": {
+"stores": 2544,
+"median": [
+37.370708,
+127.110387
+],
+"region_code": "41135"
+},
+"tongkeun-41310": {
+"stores": 1871,
+"median": [
+37.599626,
+127.139472
+],
+"region_code": "41310"
+}
+}
+}
