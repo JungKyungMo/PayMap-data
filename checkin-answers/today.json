@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T08:09:00+09:00",
+  "updated_at": "2026-12-26T12:09:00+09:00",
   "items": [
     {
       "app_key": "toss",
@@ -55,6 +55,15 @@
       "answer": "헬멧",
       "note": "퀴즈코리아(08:02 확인) 단일 출처 · 앱 화면 글자 수·힌트 확인 권장",
       "source": "https://answer.quizbells.com/kakaobank/today/answer"
+    },
+    {
+      "app_key": "kakaobank",
+      "app_name": "카카오뱅크",
+      "quiz_title": "AI 퀴즈 (낮 12시)",
+      "question": "금융 관련 이모지 보고 퀴즈 풀기",
+      "answer": "핀테크",
+      "note": "퀴즈코리아(12:04 확인)·오정답 2곳 일치 · 초성 ㅍㅌㅋ",
+      "source": "https://answer.quizbells.com/kakaobank/today/answer · https://pro-gramming.tistory.com/entry/%EC%B9%B4%EC%B9%B4%EC%98%A4%EB%B1%85%ED%81%AC-AI-%EC%9D%B4%EB%AA%A8%EC%A7%80-%ED%80%B4%EC%A6%88-%EC%A0%95%EB%8B%B5-%EC%98%A4%EB%8A%98"
     },
     {
       "app_key": "kakaobank",
