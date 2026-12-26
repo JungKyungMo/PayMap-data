@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-26",
-  "updated_at": "2026-12-26T16:53:00+09:00",
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T07:40:00+09:00",
   "items": [
     {
       "app_key": "toss",
       "app_name": "토스",
       "quiz_title": "두근두근 1등 찍기 (오전)",
-      "question": "지금 당장 내 책상 위에 있었으면 하는 상품은?",
-      "answer": "파테크 초고출력 드라이어",
-      "note": "1위 예상 · 블로그 10곳 집계(quiz.soshop) · 투표라 확정 정답 아님 · 오전 00:00~11:59",
-      "source": "https://quiz.soshop.kr/a/toss/ · https://catchwon.com/toss-1st/ · https://www.tipistip.com/toss-1st"
+      "question": "5년 후 나에게 선물하고 싶은 상품은?",
+      "answer": "대성축산 한우 소곱창 세트",
+      "note": "1위 예상 · 블로그 12곳 집계(quiz.soshop) · 00:10 하트 소곱창 16,694 vs 다리베개 4,638로 소곱창 우세(블루워터) · 도희맘은 다리베개 예상(이견) · 투표라 확정 정답 아님 · 오전 00:00~11:59",
+      "source": "https://quiz.soshop.kr/a/toss/ · https://www.tipistip.com/toss-1st · https://catchwon.com/toss-1st/ · https://quiz.jjyu.co.kr/today/"
     },
     {
       "app_key": "toss",
       "app_name": "토스",
       "quiz_title": "두근두근 1등 찍기 (오후)",
-      "question": "지금 당장 내 책상 위에 있었으면 하는 상품은?",
-      "answer": "유닉스 헤어 스타일러",
-      "note": "1위 예상 · 5곳 일치(팁is팁·quizforkakao·quiz.jjyu·pro-gramming·wise-life-tip) · 투표라 확정 정답 아님 · 오후 12:00~23:59",
-      "source": "https://www.tipistip.com/toss-1st · https://quizforkakao.tistory.com/40 · https://quiz.jjyu.co.kr/today/"
+      "question": "5년 후 나에게 선물하고 싶은 상품은?",
+      "answer": "수면도감 다리베개",
+      "note": "12:00 공개 전 · 블로그 예상(팁is팁·QUIZDAY·nnnsize·포인트로그) · 투표라 확정 정답 아님 · 오후 12:00~23:59",
+      "source": "https://www.tipistip.com/bbs/board.php?bo_table=quiz&wr_id=82280 · https://quiz.jjyu.co.kr/quiz/toss-lucky/2026-12-27/2/ · https://nnnsize.tistory.com/574"
     },
     {
       "app_key": "toss",
       "app_name": "토스",
       "quiz_title": "토스 행운퀴즈",
-      "question": "제조업 종사자의 평균 대출액이 가장 많다. / 직장인의 평균 대출금은 약 5150만원이다.",
+      "question": "",
       "answer": "",
-      "note": "단일 출처 1곳(quiz.soshop 확인 중) · 미확정 · 공개 답은 X / 미확인",
-      "source": "https://quiz.soshop.kr/a/toss/"
+      "note": "07:2x 기준 미출제·확인 안 됨",
+      "source": "https://quiz.soshop.kr/a/toss/ · https://karmas.tistory.com/40"
     },
     {
       "app_key": "shinhan_sol",
       "app_name": "신한 슈퍼SOL",
       "quiz_title": "쏠야구 쏠퀴즈",
-      "question": "2026년 12월 KT 위즈가 총액 100만 달러에 영입을 발표한 메이저리그 올스타 출신 우완 투수는 누구일까요?",
-      "answer": "마이클 로렌젠",
-      "note": "4지선다 ③ · 힌트: 2023년 MLB 노히트노런 · 여러 출처 일치",
-      "source": "https://www.bntnews.co.kr/article/view/bnt202612250241 · https://www.wikitree.co.kr/articles/1186464 · https://catchwon.com/shinhan-sol-baseball-quiz/"
+      "question": "2026시즌 종료 후 FA 계약으로 팀을 옮기지 않은 선수는 누구일까요?",
+      "answer": "양의지",
+      "note": "여러 출처 일치 · 블로그 22곳 집계(quiz.soshop) · bnt뉴스·위키트리·캐치원·QUIZDAY",
+      "source": "https://www.bntnews.co.kr/article/view/bnt202612260144 · https://www.wikitree.co.kr/articles/1186620 · https://catchwon.com/shinhan-sol-baseball-quiz/"
     },
     {
       "app_key": "shinhan_sol",
       "app_name": "신한 슈퍼SOL",
       "quiz_title": "슈퍼SOL 출석퀴즈",
-      "question": "오늘의 Mini 게임에서 할 수 없는 게임은?",
-      "answer": "과일 스매시",
-      "note": "quiz.soshop 블로그 8곳 일치 · 12/6 같은 문항과 유사해 앱 화면 문구 확인 권장 (언론·모음 사이트 07:2x 미갱신)",
-      "source": "https://quiz.soshop.kr/a/bank/"
+      "question": "신한 슈퍼SOL 급여클럽+에서 봉투 모으기 미션이 아닌 것은?",
+      "answer": "③ 신용카드 가입",
+      "note": "quiz.soshop 블로그 6곳 일치 단일 집계(언론·모음 사이트 07:2x 미갱신) · 10/28·11/9·11/25 같은 문항·같은 답(신용카드 가입) · 앱테크허브는 잘못된 값(양의지) 표기",
+      "source": "https://quiz.soshop.kr/a/bank/ · https://quiz.jjyu.co.kr/quiz/shinhan-sol/2026-11-25/3/"
+    },
+    {
+      "app_key": "shinhan_sol",
+      "app_name": "신한 슈퍼SOL",
+      "quiz_title": "슈퍼SOL 밸런스게임",
+      "question": "",
+      "answer": "",
+      "note": "일요일 미운영(월~금 평일 1회 출제, 5승 시 포인트 분배)",
+      "source": ""
     },
     {
       "app_key": "kakaobank",
       "app_name": "카카오뱅크",
       "quiz_title": "AI 퀴즈 (오전 8시)",
-      "question": "운송수단 관련 이모지 보고 퀴즈 풀기",
-      "answer": "헬멧",
-      "note": "퀴즈코리아(08:02 확인) 단일 출처 · 앱 화면 글자 수·힌트 확인 권장",
-      "source": "https://answer.quizbells.com/kakaobank/today/answer"
-    },
-    {
-      "app_key": "kakaobank",
-      "app_name": "카카오뱅크",
-      "quiz_title": "AI 퀴즈 (낮 12시)",
-      "question": "금융 관련 이모지 보고 퀴즈 풀기",
-      "answer": "핀테크",
-      "note": "퀴즈코리아(12:04 확인)·오정답 2곳 일치 · 초성 ㅍㅌㅋ",
-      "source": "https://answer.quizbells.com/kakaobank/today/answer · https://pro-gramming.tistory.com/entry/%EC%B9%B4%EC%B9%B4%EC%98%A4%EB%B1%85%ED%81%AC-AI-%EC%9D%B4%EB%AA%A8%EC%A7%80-%ED%80%B4%EC%A6%88-%EC%A0%95%EB%8B%B5-%EC%98%A4%EB%8A%98"
+      "question": "",
+      "answer": "",
+      "note": "08:00 오픈 전 · 07:2x 기준 미등록 · 예고 주제 '음식 관련 이모지'는 jhs5399 단일 출처, pro-gramming은 어제 값(운송수단/헬멧) 그대로라 미확정",
+      "source": "https://jhs5399.tistory.com/entry/%EC%B9%B4%EC%B9%B4%EC%98%A4%EB%B1%85%ED%81%AC-AI-%EC%9D%B4%EB%AA%A8%EC%A7%80-%ED%80%B4%EC%A6%88-%EC%A0%95%EB%8B%B5-%EA%B3%B5%EA%B0%9C-%EC%B5%9C%EB%8C%80-1000%EC%9B%90-%EB%B0%9B%EA%B8%B0"
     },
     {
       "app_key": "kakaobank",
       "app_name": "카카오뱅크",
       "quiz_title": "OX 퀴즈",
-      "question": "Apple Pay로 결제하면 카카오뱅크 체크카드도 할부 결제를 할 수 있다.",
-      "answer": "X",
-      "note": "교차 확인 3곳",
-      "source": "https://quiz.jjyu.co.kr/quiz/kakaobank-ox/ · https://apptech.spacexai.workers.dev/quiz/kakaobank-ox · https://pro-gramming.tistory.com/entry/%EC%B9%B4%EC%B9%B4%EC%98%A4%EB%B1%85%ED%81%AC-OX-%ED%80%B4%EC%A6%88-%EC%A0%95%EB%8B%B5-%EC%98%A4%EB%8A%98"
+      "question": "Apple Pay에 추가한 카카오뱅크 카드는 해외에서도 별도 설정 없이 쓸 수 있다. (국내 전용 카드 제외)",
+      "answer": "O",
+      "note": "여러 출처 일치 · 블로그 14곳 집계(quiz.soshop) · QUIZDAY·캐치원·앱테크킹",
+      "source": "https://quiz.jjyu.co.kr/quiz/kakaobank-ox/ · https://catchwon.com/kakaobank-ox-quiz/ · https://apptechking.com/quiz/kakaobank"
     },
     {
       "app_key": "kbstar",
       "app_name": "KB스타뱅킹",
       "quiz_title": "스타퀴즈",
-      "question": "펫보험 가입 대상이 아닌 것은 무엇일까요?",
-      "answer": "3번 반려새",
-      "note": "4지선다 ③ · 블로그 26곳 일치(quiz.soshop)",
-      "source": "https://quizbells.com/quiz/kbstar/today/answer · https://www.wikitree.co.kr/articles/1186466 · https://catchwon.com/kb-star-bangking-star-quiz/"
+      "question": "내가 원하는 정보만 골라서 받아들이는 경향을 무엇이라고 할까요?",
+      "answer": "4번 확증편향",
+      "note": "4지선다 ④ · 블로그 23곳 집계(quiz.soshop) · 위키트리·퀴즈벨·캐치원",
+      "source": "https://www.wikitree.co.kr/articles/1186621 · https://quizbells.com/quiz/kbstar/today/answer · https://catchwon.com/kb-star-bangking-star-quiz/"
     },
     {
       "app_key": "kbstar",
       "app_name": "KB스타뱅킹",
       "quiz_title": "한국사 매일 퀴즈",
-      "question": "1909년 하얼빈역에서 이토 히로부미를 저격한 인물은?",
-      "answer": "1번 안중근",
-      "note": "4지선다 ① · 블로그 9곳 일치(quiz.soshop)",
-      "source": "https://quiz.soshop.kr/a/bank/ · https://quiz.jjyu.co.kr/quiz/kb-star/"
+      "question": "한국사 매일 퀴즈 4지선다 (문항 원문 미공개)",
+      "answer": "4번 신흥 강습소",
+      "note": "4지선다 ④ · 블로그 4곳 이상 일치(quiz.soshop·QUIZDAY·팁is팁·karmas) · 문항 원문은 집계 채널에 미공개",
+      "source": "https://quiz.soshop.kr/a/bank/ · https://quiz.jjyu.co.kr/quiz/kb-star/2026-12-27/1/ · https://www.tipistip.com/bbs/board.php?bo_table=quiz&wr_id=82271"
     },
     {
       "app_key": "kbstar",
@@ -105,10 +105,10 @@
       "app_key": "shinhan_card",
       "app_name": "신한카드 SOL페이",
       "quiz_title": "SOL페이 퀴즈팡팡",
-      "question": "CU 매장에서 신한 슈퍼SOL/SOL페이로 결제 시, get 핫아메리카노L 500원 할인 혜택을 받을 수 있는 타임할인 운영 시간은 언제일까요?",
-      "answer": "오전 6시 ~ 오전 10시",
-      "note": "여러 출처 일치 · quiz.jjyu만 '오전 7시~11시'로 다름",
-      "source": "https://www.wikitree.co.kr/articles/1186464 · https://www.bntnews.co.kr/article/view/bnt202612250241 · https://catchwon.com/shinhan-quiz-pangpang/"
+      "question": "카드 발급 없이 계좌로 결제할 수 있는 이 서비스의 이름은 무엇일까요?",
+      "answer": "오픈뱅킹",
+      "note": "여러 출처 일치 · 블로그 25곳 집계(quiz.soshop) · bnt뉴스·위키트리·캐치원",
+      "source": "https://www.bntnews.co.kr/article/view/bnt202612260144 · https://www.wikitree.co.kr/articles/1186620 · https://catchwon.com/shinhan-quiz-pangpang/"
     },
     {
       "app_key": "okcashbag",
@@ -116,8 +116,8 @@
       "quiz_title": "OK캐쉬백 퀴즈(오퀴즈)",
       "question": "",
       "answer": "",
-      "note": "07:2x 기준 미등록 (시간대별 출제)",
-      "source": ""
+      "note": "07:2x 기준 미등록 (시간대별 출제, 첫 회차 보통 08:30 이후)",
+      "source": "https://oneulquiz.com/quiz/okcashbag · https://quizbells.com/quiz/okcashbag/today"
     }
   ]
 }
