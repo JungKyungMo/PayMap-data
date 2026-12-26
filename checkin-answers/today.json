@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T07:20:00+09:00",
+  "updated_at": "2026-12-27T08:10:00+09:00",
   "items": [
     {
       "app_key": "toss",
@@ -60,10 +60,10 @@
       "app_key": "kakaobank",
       "app_name": "카카오뱅크",
       "quiz_title": "AI 퀴즈 (오전 8시)",
-      "question": "",
-      "answer": "",
-      "note": "08:00 오픈 전 · 07:2x 기준 미등록 · 예고 주제 '음식 관련 이모지'는 jhs5399 단일 출처, pro-gramming은 어제 값(운송수단/헬멧) 그대로라 미확정",
-      "source": "https://jhs5399.tistory.com/entry/%EC%B9%B4%EC%B9%B4%EC%98%A4%EB%B1%85%ED%81%AC-AI-%EC%9D%B4%EB%AA%A8%EC%A7%80-%ED%80%B4%EC%A6%88-%EC%A0%95%EB%8B%B5-%EA%B3%B5%EA%B0%9C-%EC%B5%9C%EB%8C%80-1000%EC%9B%90-%EB%B0%9B%EA%B8%B0"
+      "question": "음식 관련 이모지 보고 퀴즈 풀기",
+      "answer": "꽃등심",
+      "note": "2곳 일치 (퀴즈벨·퀴즈코리아 08:02 확인)",
+      "source": "https://quizbells.com/quiz/kakaobank/weekly/answer, https://answer.quizbells.com/kakaobank/today/answer"
     },
     {
       "app_key": "kakaobank",
