@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T07:22:00+09:00",
+  "updated_at": "2026-12-28T08:11:18+09:00",
   "items": [
     {
       "app_key": "toss",
@@ -43,6 +43,12 @@
       "app_name": "신한카드 SOL페이",
       "quiz_title": "SOL페이 퀴즈팡팡",
       "answer": "2만P"
+    },
+    {
+      "app_key": "kakaobank",
+      "app_name": "카카오뱅크",
+      "quiz_title": "AI 이모지 퀴즈 (오전 8시)",
+      "answer": "플랫폼"
     }
   ]
 }
