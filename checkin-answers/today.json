@@ -1,132 +1,66 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T12:11:00+09:00",
+  "updated_at": "2026-12-27T12:25:00+09:00",
   "items": [
     {
       "app_key": "toss",
       "app_name": "토스",
       "quiz_title": "두근두근 1등 찍기 (오전)",
-      "question": "5년 후 나에게 선물하고 싶은 상품은?",
-      "answer": "대성축산 한우 소곱창 세트",
-      "note": "1위 예상 · 블로그 12곳 집계(quiz.soshop) · 00:10 하트 소곱창 16,694 vs 다리베개 4,638로 소곱창 우세(블루워터) · 도희맘은 다리베개 예상(이견) · 투표라 확정 정답 아님 · 오전 00:00~11:59",
-      "source": "https://quiz.soshop.kr/a/toss/ · https://www.tipistip.com/toss-1st · https://catchwon.com/toss-1st/ · https://quiz.jjyu.co.kr/today/"
+      "answer": "대성축산 한우 소곱창 세트"
     },
     {
       "app_key": "toss",
       "app_name": "토스",
       "quiz_title": "두근두근 1등 찍기 (오후)",
-      "question": "5년 후 나에게 선물하고 싶은 상품은?",
-      "answer": "수면도감 다리베개",
-      "note": "12:00 공개 전 · 블로그 예상(팁is팁·QUIZDAY·nnnsize·포인트로그) · 투표라 확정 정답 아님 · 오후 12:00~23:59",
-      "source": "https://www.tipistip.com/bbs/board.php?bo_table=quiz&wr_id=82280 · https://quiz.jjyu.co.kr/quiz/toss-lucky/2026-12-27/2/ · https://nnnsize.tistory.com/574"
-    },
-    {
-      "app_key": "toss",
-      "app_name": "토스",
-      "quiz_title": "토스 행운퀴즈",
-      "question": "",
-      "answer": "",
-      "note": "07:2x 기준 미출제·확인 안 됨",
-      "source": "https://quiz.soshop.kr/a/toss/ · https://karmas.tistory.com/40"
+      "answer": "수면도감 다리베개"
     },
     {
       "app_key": "shinhan_sol",
       "app_name": "신한 슈퍼SOL",
       "quiz_title": "쏠야구 쏠퀴즈",
-      "question": "2026시즌 종료 후 FA 계약으로 팀을 옮기지 않은 선수는 누구일까요?",
-      "answer": "양의지",
-      "note": "여러 출처 일치 · 블로그 22곳 집계(quiz.soshop) · bnt뉴스·위키트리·캐치원·QUIZDAY",
-      "source": "https://www.bntnews.co.kr/article/view/bnt202612260144 · https://www.wikitree.co.kr/articles/1186620 · https://catchwon.com/shinhan-sol-baseball-quiz/"
+      "answer": "양의지"
     },
     {
       "app_key": "shinhan_sol",
       "app_name": "신한 슈퍼SOL",
       "quiz_title": "슈퍼SOL 출석퀴즈",
-      "question": "신한 슈퍼SOL 급여클럽+에서 봉투 모으기 미션이 아닌 것은?",
-      "answer": "③ 신용카드 가입",
-      "note": "quiz.soshop 블로그 6곳 일치 단일 집계(언론·모음 사이트 07:2x 미갱신) · 10/28·11/9·11/25 같은 문항·같은 답(신용카드 가입) · 앱테크허브는 잘못된 값(양의지) 표기",
-      "source": "https://quiz.soshop.kr/a/bank/ · https://quiz.jjyu.co.kr/quiz/shinhan-sol/2026-11-25/3/"
-    },
-    {
-      "app_key": "shinhan_sol",
-      "app_name": "신한 슈퍼SOL",
-      "quiz_title": "슈퍼SOL 밸런스게임",
-      "question": "",
-      "answer": "",
-      "note": "일요일 미운영(월~금 평일 1회 출제, 5승 시 포인트 분배)",
-      "source": ""
+      "answer": "③ 신용카드 가입"
     },
     {
       "app_key": "kakaobank",
       "app_name": "카카오뱅크",
       "quiz_title": "AI 퀴즈 (오전 8시)",
-      "question": "음식 관련 이모지 보고 퀴즈 풀기",
-      "answer": "꽃등심",
-      "note": "2곳 일치 (퀴즈벨·퀴즈코리아 08:02 확인)",
-      "source": "https://quizbells.com/quiz/kakaobank/weekly/answer, https://answer.quizbells.com/kakaobank/today/answer"
+      "answer": "꽃등심"
     },
     {
       "app_key": "kakaobank",
       "app_name": "카카오뱅크",
       "quiz_title": "AI 퀴즈 (낮 12시)",
-      "question": "금융 관련 이모지 보고 퀴즈 풀기",
-      "answer": "경기지표",
-      "note": "2곳 일치 (퀴즈벨·퀴즈코리아 12:04 확인 · 같은 계열 사이트, 다른 블로그 미업데이트 시점)",
-      "source": "https://quizbells.com/quiz/kakaobank/today/answer, https://answer.quizbells.com/kakaobank/today/answer"
+      "answer": "경기지표"
     },
     {
       "app_key": "kakaobank",
       "app_name": "카카오뱅크",
       "quiz_title": "OX 퀴즈",
-      "question": "Apple Pay에 추가한 카카오뱅크 카드는 해외에서도 별도 설정 없이 쓸 수 있다. (국내 전용 카드 제외)",
-      "answer": "O",
-      "note": "여러 출처 일치 · 블로그 14곳 집계(quiz.soshop) · QUIZDAY·캐치원·앱테크킹",
-      "source": "https://quiz.jjyu.co.kr/quiz/kakaobank-ox/ · https://catchwon.com/kakaobank-ox-quiz/ · https://apptechking.com/quiz/kakaobank"
+      "answer": "O"
     },
     {
       "app_key": "kbstar",
       "app_name": "KB스타뱅킹",
       "quiz_title": "스타퀴즈",
-      "question": "내가 원하는 정보만 골라서 받아들이는 경향을 무엇이라고 할까요?",
-      "answer": "4번 확증편향",
-      "note": "4지선다 ④ · 블로그 23곳 집계(quiz.soshop) · 위키트리·퀴즈벨·캐치원",
-      "source": "https://www.wikitree.co.kr/articles/1186621 · https://quizbells.com/quiz/kbstar/today/answer · https://catchwon.com/kb-star-bangking-star-quiz/"
+      "answer": "4번 확증편향"
     },
     {
       "app_key": "kbstar",
       "app_name": "KB스타뱅킹",
       "quiz_title": "한국사 매일 퀴즈",
-      "question": "한국사 매일 퀴즈 4지선다 (문항 원문 미공개)",
-      "answer": "4번 신흥 강습소",
-      "note": "4지선다 ④ · 블로그 4곳 이상 일치(quiz.soshop·QUIZDAY·팁is팁·karmas) · 문항 원문은 집계 채널에 미공개",
-      "source": "https://quiz.soshop.kr/a/bank/ · https://quiz.jjyu.co.kr/quiz/kb-star/2026-12-27/1/ · https://www.tipistip.com/bbs/board.php?bo_table=quiz&wr_id=82271"
-    },
-    {
-      "app_key": "kbstar",
-      "app_name": "KB스타뱅킹",
-      "quiz_title": "KB Pay 오늘의 퀴즈",
-      "question": "",
-      "answer": "",
-      "note": "10:00 오픈 전",
-      "source": ""
+      "answer": "4번 신흥 강습소"
     },
     {
       "app_key": "shinhan_card",
       "app_name": "신한카드 SOL페이",
       "quiz_title": "SOL페이 퀴즈팡팡",
-      "question": "카드 발급 없이 계좌로 결제할 수 있는 이 서비스의 이름은 무엇일까요?",
-      "answer": "오픈뱅킹",
-      "note": "여러 출처 일치 · 블로그 25곳 집계(quiz.soshop) · bnt뉴스·위키트리·캐치원",
-      "source": "https://www.bntnews.co.kr/article/view/bnt202612260144 · https://www.wikitree.co.kr/articles/1186620 · https://catchwon.com/shinhan-quiz-pangpang/"
-    },
-    {
-      "app_key": "okcashbag",
-      "app_name": "OK캐쉬백",
-      "quiz_title": "OK캐쉬백 퀴즈(오퀴즈)",
-      "question": "",
-      "answer": "",
-      "note": "07:2x 기준 미등록 (시간대별 출제, 첫 회차 보통 08:30 이후)",
-      "source": "https://oneulquiz.com/quiz/okcashbag · https://quizbells.com/quiz/okcashbag/today"
+      "answer": "오픈뱅킹"
     }
   ]
 }
