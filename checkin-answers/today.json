@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T08:10:00+09:00",
+  "updated_at": "2026-12-27T12:11:00+09:00",
   "items": [
     {
       "app_key": "toss",
@@ -64,6 +64,15 @@
       "answer": "꽃등심",
       "note": "2곳 일치 (퀴즈벨·퀴즈코리아 08:02 확인)",
       "source": "https://quizbells.com/quiz/kakaobank/weekly/answer, https://answer.quizbells.com/kakaobank/today/answer"
+    },
+    {
+      "app_key": "kakaobank",
+      "app_name": "카카오뱅크",
+      "quiz_title": "AI 퀴즈 (낮 12시)",
+      "question": "금융 관련 이모지 보고 퀴즈 풀기",
+      "answer": "경기지표",
+      "note": "2곳 일치 (퀴즈벨·퀴즈코리아 12:04 확인 · 같은 계열 사이트, 다른 블로그 미업데이트 시점)",
+      "source": "https://quizbells.com/quiz/kakaobank/today/answer, https://answer.quizbells.com/kakaobank/today/answer"
     },
     {
       "app_key": "kakaobank",
