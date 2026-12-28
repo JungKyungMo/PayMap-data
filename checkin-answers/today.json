@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T07:22:00+09:00",
+  "updated_at": "2026-12-29T08:08:00+09:00",
   "items": [
     {
       "app_key": "toss",
@@ -43,6 +43,12 @@
       "app_name": "KB스타뱅킹",
       "quiz_title": "한국사 매일 퀴즈",
       "answer": "3. 나운규"
+    },
+    {
+      "app_key": "kakaobank",
+      "app_name": "카카오뱅크",
+      "quiz_title": "AI 퀴즈 (오전 8시)",
+      "answer": "반죽"
     }
   ]
 }
