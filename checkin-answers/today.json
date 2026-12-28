@@ -1,66 +1,48 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28T17:24:00+09:00",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T07:22:00+09:00",
   "items": [
     {
       "app_key": "toss",
       "app_name": "토스",
       "quiz_title": "두근두근 1등 찍기 (오전)",
-      "answer": "툴스피아 다목적 공구함"
-    },
-    {
-      "app_key": "toss",
-      "app_name": "토스",
-      "quiz_title": "두근두근 1등 찍기 (오후)",
-      "answer": "홈플래닛 고속충전기"
+      "answer": "오랄비 전동칫솔"
     },
     {
       "app_key": "shinhan_sol",
       "app_name": "신한 슈퍼SOL",
       "quiz_title": "쏠야구 쏠퀴즈",
-      "answer": "닛폰햄 파이터스"
+      "answer": "뉴욕 메츠"
     },
     {
       "app_key": "shinhan_sol",
       "app_name": "신한 슈퍼SOL",
       "quiz_title": "슈퍼SOL 출석퀴즈",
-      "answer": "② 결제금액의 1% 포인트 적립"
-    },
-    {
-      "app_key": "kakaobank",
-      "app_name": "카카오뱅크",
-      "quiz_title": "OX 퀴즈",
-      "answer": "O"
-    },
-    {
-      "app_key": "kbstar",
-      "app_name": "KB스타뱅킹",
-      "quiz_title": "스타퀴즈",
-      "answer": "4번 휴머노이드"
-    },
-    {
-      "app_key": "kbstar",
-      "app_name": "KB스타뱅킹",
-      "quiz_title": "한국사 매일 퀴즈",
       "answer": "O"
     },
     {
       "app_key": "shinhan_card",
       "app_name": "신한카드 SOL페이",
       "quiz_title": "SOL페이 퀴즈팡팡",
-      "answer": "2만P"
+      "answer": "해외 혜택"
     },
     {
       "app_key": "kakaobank",
       "app_name": "카카오뱅크",
-      "quiz_title": "AI 이모지 퀴즈 (오전 8시)",
-      "answer": "플랫폼"
+      "quiz_title": "OX 퀴즈",
+      "answer": "X"
     },
     {
-      "app_key": "kakaobank",
-      "app_name": "카카오뱅크",
-      "quiz_title": "AI 이모지 퀴즈 (낮 12시)",
-      "answer": "명세서"
+      "app_key": "kbstar",
+      "app_name": "KB스타뱅킹",
+      "quiz_title": "스타퀴즈",
+      "answer": "② 노령연금"
+    },
+    {
+      "app_key": "kbstar",
+      "app_name": "KB스타뱅킹",
+      "quiz_title": "한국사 매일 퀴즈",
+      "answer": "3. 나운규"
     }
   ]
 }
