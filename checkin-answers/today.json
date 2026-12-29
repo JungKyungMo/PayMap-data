@@ -1,12 +1,18 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T12:08:00+09:00",
+  "updated_at": "2026-12-29T15:41:00+09:00",
   "items": [
     {
       "app_key": "toss",
       "app_name": "토스",
       "quiz_title": "두근두근 1등 찍기 (오전)",
       "answer": "오랄비 전동칫솔"
+    },
+    {
+      "app_key": "toss",
+      "app_name": "토스",
+      "quiz_title": "두근두근 1등 찍기 (오후)",
+      "answer": "네오젠 볼륨컬 마스카라"
     },
     {
       "app_key": "shinhan_sol",
