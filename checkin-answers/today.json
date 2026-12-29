@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T08:08:00+09:00",
+  "updated_at": "2026-12-29T12:08:00+09:00",
   "items": [
     {
       "app_key": "toss",
@@ -49,6 +49,12 @@
       "app_name": "카카오뱅크",
       "quiz_title": "AI 퀴즈 (오전 8시)",
       "answer": "반죽"
+    },
+    {
+      "app_key": "kakaobank",
+      "app_name": "카카오뱅크",
+      "quiz_title": "AI 퀴즈 (낮 12시)",
+      "answer": "에누리"
     }
   ]
 }
