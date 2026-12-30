@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T07:25:00+09:00",
+  "updated_at": "2026-12-31T08:13:12+09:00",
   "items": [
     {
       "app_key": "toss",
@@ -43,6 +43,12 @@
       "app_name": "KB스타뱅킹",
       "quiz_title": "한국사 매일 퀴즈",
       "answer": "① 공출을 독려하는 애국반 반장"
+    },
+    {
+      "app_key": "kakaobank",
+      "app_name": "카카오뱅크",
+      "quiz_title": "AI 퀴즈 (오전 8시)",
+      "answer": "수상"
     }
   ]
 }
