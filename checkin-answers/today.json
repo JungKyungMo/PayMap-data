@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T07:20:35+09:00",
+  "updated_at": "2027-01-01T08:14:10+09:00",
   "items": [
     {
       "app_key": "toss",
@@ -43,6 +43,18 @@
       "app_name": "KB스타뱅킹",
       "quiz_title": "한국사 매일 퀴즈",
       "answer": "② 주로 동굴과 막집에서 거주하였다"
+    },
+    {
+      "app_key": "kakaobank",
+      "app_name": "카카오뱅크",
+      "quiz_title": "AI 퀴즈 (오전 8시)",
+      "answer": "외환"
+    },
+    {
+      "app_key": "shinhan_sol",
+      "app_name": "신한 슈퍼SOL",
+      "quiz_title": "슈퍼SOL 밸런스게임",
+      "answer": "새해 복"
     }
   ]
 }
