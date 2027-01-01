@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T08:14:10+09:00",
+  "updated_at": "2027-01-01T12:12:39+09:00",
   "items": [
     {
       "app_key": "toss",
@@ -49,6 +49,12 @@
       "app_name": "카카오뱅크",
       "quiz_title": "AI 퀴즈 (오전 8시)",
       "answer": "외환"
+    },
+    {
+      "app_key": "kakaobank",
+      "app_name": "카카오뱅크",
+      "quiz_title": "AI 퀴즈 (낮 12시)",
+      "answer": "조경"
     },
     {
       "app_key": "shinhan_sol",
