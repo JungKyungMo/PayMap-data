@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02T07:20:46+09:00",
+  "updated_at": "2027-01-02T08:11:17+09:00",
   "items": [
     {
       "app_key": "toss",
@@ -43,6 +43,12 @@
       "app_name": "KB스타뱅킹",
       "quiz_title": "한국사 매일 퀴즈",
       "answer": "① 지배층의 무덤으로 고인돌을 축조하였다"
+    },
+    {
+      "app_key": "kakaobank",
+      "app_name": "카카오뱅크",
+      "quiz_title": "AI 퀴즈 (오전 8시)",
+      "answer": "변동금리"
     }
   ]
 }
